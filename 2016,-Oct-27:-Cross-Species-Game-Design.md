@@ -9,7 +9,7 @@ _Workshop leader: <a href="https://twitter.com/idamarietoft">Ida Marie Toft</a>,
 - “controllers for plants” — Ida is using antennaes that she’s putting through Arduino, then interpreting the data of plants, crystals, etc. as a way to think about them as controllers, as if plants are playing
 - discourse on plants: documents on plants about “what they like and how they like to grow”
 - Mary Flanagan’s game design cards “Grow Game”
-	> human words are interesting: trust, peace, tradition, privacy
+	* human words are interesting: trust, peace, tradition, privacy
 - only add onto things, don’t destroy
 - crystals have electrical properties; you can hear this by hooking them up to an amplifier
 
