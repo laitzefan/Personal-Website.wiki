@@ -1,8 +1,6 @@
-# October 27: Workshop on Cross-Species Game Design (Concordia University, Canada)
+<a href="https://www.eventbrite.com/e/workshop-on-cross-species-game-design-tickets-28533981908">_**Link to workshop description**_</a>
 
-<a href="https://www.eventbrite.com/e/workshop-on-cross-species-game-design-tickets-28533981908">**Link to workshop description**</a>
-
-Workshop leader: <a href="https://twitter.com/idamarietoft">Ida Marie Toft</a>, PhD Candidate at Concordia University
+_Workshop leader: <a href="https://twitter.com/idamarietoft">Ida Marie Toft</a>, PhD Candidate at Concordia University_
 
 <br>
 
