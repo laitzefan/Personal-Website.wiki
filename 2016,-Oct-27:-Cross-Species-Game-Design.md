@@ -45,7 +45,7 @@ _Workshop leader: <a href="https://twitter.com/idamarietoft">Ida Marie Toft</a>,
 # Discussion points
 - we all had difficulty knowing or considering what the plants want
 - a lot of our games were based around touch instead of other stuff like light
-- Ida Q: so many things we don’t know about the plant, what did we consider?
+- Ida Q: "so many things we don’t know about the plant, what did we consider?"
 - common issue: the scale of time
 	* Kalervo: pleasure for checking over months and months
 	* plants and deep time in game play
