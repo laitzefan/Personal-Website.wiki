@@ -57,7 +57,7 @@ _Workshop leader: <a href="https://twitter.com/idamarietoft">Ida Marie Toft</a>,
 	* the idea that they only care about survival has been used to make the argument that animals, for instance, lack intelligence or any kind of rational consciousness
 
 > Ida: “Do plants care if they die?”
-	<br>* we’re not looking for answers, but our thoughts about the plants are projections of our own humanness
-	<br>* opens a space for us to dehumanize
+	<br>- we’re not looking for answers, but our thoughts about the plants are projections of our own humanness
+	<br>- opens a space for us to dehumanize
 
 - we’re so worried to harm the plants, but we don’t think about how we harm humans when we make them hunch over computers, etc.
