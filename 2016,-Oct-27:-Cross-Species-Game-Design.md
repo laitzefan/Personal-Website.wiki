@@ -45,7 +45,9 @@ _Workshop leader: <a href="https://twitter.com/idamarietoft">Ida Marie Toft</a>,
 # Discussion points
 - we all had difficulty knowing or considering what the plants want
 - a lot of our games were based around touch instead of other stuff like light
-- Ida Q: "so many things we don’t know about the plant, what did we consider?"
+
+> Ida Q: "so many things we don’t know about the plant, what did we consider?"
+
 - common issue: the scale of time
 	* Kalervo: pleasure for checking over months and months
 	* plants and deep time in game play
@@ -53,7 +55,9 @@ _Workshop leader: <a href="https://twitter.com/idamarietoft">Ida Marie Toft</a>,
 - a lot of our focus has been on communication
 	* food, sun, water are the limited ways in which we think about plants and if they’re doing well; sometimes smell
 	* the idea that they only care about survival has been used to make the argument that animals, for instance, lack intelligence or any kind of rational consciousness
-- Ida: “Do plants care if they die?”
-	* we’re not looking for answers, but our thoughts about the plants are projections of our own humanness
-	* opens a space for us to dehumanize
+
+> Ida: “Do plants care if they die?”
+	<br>* we’re not looking for answers, but our thoughts about the plants are projections of our own humanness
+	<br>* opens a space for us to dehumanize
+
 - we’re so worried to harm the plants, but we don’t think about how we harm humans when we make them hunch over computers, etc.
