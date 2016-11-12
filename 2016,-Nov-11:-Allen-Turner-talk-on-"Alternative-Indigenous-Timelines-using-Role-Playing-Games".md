@@ -70,6 +70,11 @@
 > "Even in our fantasies we are set up to be erased."<br>
 > "Our magic and our ways are not good enough."
 
+- didn't want to give permission to play Indian
+- no more of an attempt at historical accuracy than "Lord of the Rings" or the "Wheel of Time"
+
+
+
 
 
 
