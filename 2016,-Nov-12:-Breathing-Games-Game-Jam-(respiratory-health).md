@@ -38,8 +38,7 @@
 - children must be able to have knowledge of asthma
 - it must be helpful for clinicians and researchers
 
-<img src="https://pbs.twimg.com/media/CxEoBX8XAAAnw9J.jpg" width="300" height="450">
-
+<img src="https://pbs.twimg.com/media/CxEoBX8XAAAnw9J.jpg" width="300" height="475">
 - Tamagochi idea: child identifies themselves with a "pet lung"
 	* improve medication adherence; keeping the lung healthy gives an incentive for children to maintain medication use
 	* crisis mode of lung, a blue pump is rescue medication (a puffer)
@@ -137,10 +136,7 @@
 - Sameer suggests: two-layered data feedback, one specifically for the kids that is more simple, like changing colours or more or less hearts
 	* as instant and easily accessible feedback
 
-
-# Presentation
-
-## Group B: Lung Launcher
+## Group B's Presentation: Lung Launcher
 <img src="https://cloud.githubusercontent.com/assets/23364064/20239649/f7d545f2-a8d2-11e6-8c19-f3832c6f88d5.JPG" width="500px" height="375px">
 - new accounts will be opened with either a doctor or an adult
 - will start with peak flow, on a launching pad
@@ -153,12 +149,24 @@
 	* just simple questions that are quickly answered
 	* maybe finish with a badge
 
+## Interface and Interaction Design
+<img src="https://cloud.githubusercontent.com/assets/23364064/20240228/360a4dfa-a8e1-11e6-9a45-8e13bbff26fc.JPG" width="500px" height="400px">
+- our early plans for the game
 
+<u>**PROCESS**</u>
+- Assistant Avatar introduces how to play the game, including the "Villains," the Triggers (viruses, irritants, and allergens)
+- Assistant Avatar launches the player into the Lung Map
+- game starts: explore the space while encountering Triggers
+	* must slash Triggers in the style of Fruit Ninja
+	* for every Trigger missed, will lose one of their hearts (3 - 5)
+	* prompting the Assistant Avatar to offer a "Did You Know?" educational fact about asthma
+- should update the "Did You Know?" notes by the season through app updates
+- Lung Map colour according to score and Action Plan
+- Call to Action
 
-
-
-
-
+- release the game in two ways:
+	* Stage 1: during the Winter holidays for a public release without a preform to fill in
+	* Stage 2: for St. Justine Hospital release, will offer a preform filled in by doctors and/or parents
 
 
 
