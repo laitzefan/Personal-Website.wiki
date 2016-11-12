@@ -95,6 +95,9 @@
 	<br>- It's not about you trying to play Native, but playing people; trying to connect
 	<br>- the truth of your group (and experiences) are most important here
 
-- Q from Rilla: how does this make people think about representation?
-	> AT: makes people ask about POC; people in Ehdrigohr don't have to justify things like race, but can just talk about their experiences through things like Winter Counts
+- Q from <a href="https://twitter.com/rillakhaled">Rilla Khaled</a>: how does this make people think about representation?
+	>- AT: makes people ask about POC; people in Ehdrigohr don't have to justify things like race, but can just talk about their experiences through things like Winter Counts
 	<br>- players seemed to be moved by this; starting with what you know and moving on with that
+
+- it's a horror game, but Turner wants you to feel like you can win
+	>- AT: "It's about overcoming, not about being overcome."
