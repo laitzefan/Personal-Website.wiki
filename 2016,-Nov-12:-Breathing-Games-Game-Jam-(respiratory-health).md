@@ -48,24 +48,34 @@
 	* it is likely that the parents will be the ones entering the data
 	* Q: could it be possible to send notifications to parents/children? Stars, Likes, and feedback for parents, especially an alert if things are not going well
 
-# Discussion Period of Goals
+## Discussion Period of Goals
 - age group: 6 to 11-year-olds
 
 - peak flow test: by itself is not a game
 - discussion of different ways to get child to engage with peak flow
 	* should be measured once a day--ideally at the same time every day (discussion of habit developing)
 	* maybe to unlock the game, they have to do their peak flow first
-- want to be able to detect if they have a drop in the peak flow base line
+- want to be able to detect if they have a drop in the peak flow base line (via calibration tests)
 - could peak flow be used to unlock other games?
 
 - idea of colour-coded system: Red, Green, Yellow, etc.
 	* "Red Zone" signals that there is an issue
 
-- maybe an online community for people to engage with each other (discussion boards, etc.)
+- maybe: online community for people to engage with each other (discussion boards, etc.)
 	* with suggestions of what to do when in the "Red Zone"
+	* <em>note: do consider background resources: server and community management/upkeep</em>
 
+## Stylistic Themes
+- stylistic theme that is consistent among the games?
+- is there something neutral that could appeal to different ages?
+	* geometric games, glass outlines (whatever) that grow in complexity as you breathe, as peak flow is more efficient
+	* but pick a stylistic theme that relates to the kid's everyday surroundings?
+- but the educational value still has to be there: is should still be a trigger
+- the visuals has to go with the nature of the peak blow, which cannot be sustained; it's one big blow
 
-
-
-
+**APP**
+	<br>-> settings
+	<br>-> peak flow
+	<br>-> Lung Launcher
+	<br>-> feedback
 
