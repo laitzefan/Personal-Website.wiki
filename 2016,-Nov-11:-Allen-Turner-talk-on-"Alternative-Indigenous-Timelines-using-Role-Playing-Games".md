@@ -8,7 +8,7 @@
 - introduced by Skawennati and Jason Lewis (sp?), Concordia
 
 
-
+<img src="https://cloud.githubusercontent.com/assets/23364064/20234234/a01eb53c-a846-11e6-9d6c-fd41636f05f7.JPG" width="400px" height="450px">
 
 #Allen Turner on Ehdrigohr (pronounced: *eh-drig-gor*)
 
@@ -17,6 +17,9 @@
 	* also, a bunch of Marvel games for a Marvel gaming universe (and the narrative of this universe)
 
 ## Ehdrigohr
+
+<img src="https://cloud.githubusercontent.com/assets/23364064/20234197/4eb3b026-a846-11e6-90b9-1ded0dc4b5c0.jpg" width="450px" height="350px">
+
 - his own creations: Ehdrigohr--a game of post-cataclysmic Tribal horror
 - in this game, aspect of going into a tomb as a sacred place that his players seemed apprehensive about
 	* game's feeling of being heroic for taking, ransacking--and how people saw it as problematic
@@ -33,8 +36,10 @@
 ## Human-centric world
 	* divided into nine nations
 	* idea that humans are special, "humanity is special"--and this is part of the magic of the world
+
+<img src="https://cloud.githubusercontent.com/assets/23364064/20234200/530b28d4-a846-11e6-94b1-49e3dc0777d4.JPG" width="450px" height="350px">
 - there are spirits, creatures, monsters, etc.
-	* he's really into spiders
+	* he's really into spiders, which help to shape the magic of the world
 - the main "villains" are the Shivers--all they do is feed, and they only come out at night
 	* but with winter, the nights get longer so the Shivers are stronger and the people have less time to prepare during the days
 	* because of this cycle, people count their histories by the winters they have survived (years = "Winter Counts")
@@ -50,6 +55,9 @@
 	* provided physical ritual that really metabolized the experience
 
 ## The Who of You
+
+<img src="https://cloud.githubusercontent.com/assets/23364064/20234202/55084acc-a846-11e6-85cc-4365b5b83571.JPG" width="450px" height="350px">
+
 - Turner's incentive behind this was to think about "the Who of You"
 - wanted to connect players to their world, not their items
 - "When something changes your narrative, that's profound ... It's never about how much you have, it's about who you are and where you've been"
@@ -72,6 +80,14 @@
 
 - didn't want to give permission to play Indian
 - no more of an attempt at historical accuracy than "Lord of the Rings" or the "Wheel of Time"
+
+## Personal Connections
+- idea that there's very little you can do to you without implicating others around you
+- The Shivers are representative of Turners' anxieties, sorrows
+- especially while interacting with children and Native people, encountered a lot of sorrow
+	* fighting the force of sorrow in the game as an undercurent theme of depression
+	* ideas that you can't and can't be motivated
+
 
 
 
