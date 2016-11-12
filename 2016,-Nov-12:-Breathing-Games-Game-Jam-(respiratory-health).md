@@ -75,7 +75,11 @@
 
 **APP**
 	<br>-> settings
-	<br>-> peak flow
-	<br>-> Lung Launcher
+	<br>-> peak flow -- data tool
+	<br>-> Lung Launcher -- educational tool about asthma triggers
 	<br>-> feedback
+- will break up into two working groups:
+	* A: settings, peak flow, feedback
+	* B: Lung Launcher
+
 
