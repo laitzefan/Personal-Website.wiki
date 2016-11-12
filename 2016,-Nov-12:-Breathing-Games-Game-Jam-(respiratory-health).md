@@ -1,5 +1,7 @@
 # November 12: Breathing Games Game Jam (Concordia University)
 
+<em>- These notes will updated in real time through the weekend game jam.</em>
+
 <a href="http://breathinggames.net/?q=en">breathinggames.net</a>
 <br><a href="https://twitter.com/breathinggames">@breathinggames</a>
 
