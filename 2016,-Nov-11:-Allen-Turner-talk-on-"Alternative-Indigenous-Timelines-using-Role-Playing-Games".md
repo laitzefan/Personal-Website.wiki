@@ -91,7 +91,7 @@
 ## Question Period
 - someone mentions that there is a healing aspect of the narrative interaction in games
 - Q: how to play this with non-Indigenous people?
-	> AT: reach into some of the cultures and histories that you're familiar with and that resonate with you
+	>- AT: reach into some of the cultures and histories that you're familiar with and that resonate with you
 	<br>- It's not about you trying to play Native, but playing people; trying to connect
 	<br>- the truth of your group (and experiences) are most important here
 
