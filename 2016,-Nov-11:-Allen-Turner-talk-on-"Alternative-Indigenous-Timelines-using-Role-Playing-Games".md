@@ -88,17 +88,13 @@
 	* fighting the force of sorrow in the game as an undercurent theme of depression
 	* ideas that you can't and can't be motivated
 
+## Question Period
+- someone mentions that there is a healing aspect of the narrative interaction in games
+- Q: how to play this with non-Indigenous people?
+	> AT: reach into some of the cultures and histories that you're familiar with and that resonate with you
+	<br>- It's not about you trying to play Native, but playing people; trying to connect
+	<br>- the truth of your group (and experiences) are most important here
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+- Q from Rilla: how does this make people think about representation?
+	> AT: makes people ask about POC; people in Ehdrigohr don't have to justify things like race, but can just talk about their experiences through things like Winter Counts
+	<br>- players seemed to be moved by this; starting with what you know and moving on with that
