@@ -3,3 +3,81 @@
 (Concordia University, Canada)
 
 <a href="https://milieux.concordia.ca/event/ehdrigohr-designing-alternative-indigenous-timelines-using-role-playing-games">_**Talk description**_</a>
+
+###Introduction: *Future Imaginary Lecture Series*
+- introduced by Skawennati and Jason Lewis (sp?), Concordia
+
+
+
+
+#Allen Turner on Ehdrigohr (pronounced: *eh-drig-gor*)
+
+- talks about his background as a storyteller, gamer, dancer, situated in Chicago
+	* games he's worked on: Stubbs the Zombie; Hail to the Chimp; and Guilty Party (Disney for Wii)
+	* also, a bunch of Marvel games for a Marvel gaming universe (and the narrative of this universe)
+
+## Ehdrigohr
+- his own creations: Ehdrigohr--a game of post-cataclysmic Tribal horror
+- in this game, aspect of going into a tomb as a sacred place that his players seemed apprehensive about
+	* game's feeling of being heroic for taking, ransacking--and how people saw it as problematic
+	* made him realize how gaming culture and experience had conditioned him
+
+- while day is normal in the game, at night, survival is the point of the game
+- draws from Lakota lens: on relationships, narrative, tribalism as the norm, survival as resistance, rites of passage, names, poetry, change
+	* other cultures might do them, but these are higher on Lakota cultural list than others, perhaps
+	* mixed with other native cultures, because "Native" doesn't mean one thing
+		* compares it to thinking of Europeans: French and Germans are different, for example
+		* results in a feeling of familiarity, yet with more digging, becomes more alien
+	* ex. of other influences: Wiitjaasa confederated nation
+
+## Human-centric world
+	* divided into nine nations
+	* idea that humans are special, "humanity is special"--and this is part of the magic of the world
+- there are spirits, creatures, monsters, etc.
+	* he's really into spiders
+- the main "villains" are the Shivers--all they do is feed, and they only come out at night
+	* but with winter, the nights get longer so the Shivers are stronger and the people have less time to prepare during the days
+	* because of this cycle, people count their histories by the winters they have survived (years = "Winter Counts")
+- character building through number of Winter Counts
+	* they shape character's history, personality, memories, etc.
+
+## Dread & Jenga
+- briefly discusses inspiration by the horror game Dread
+- introduced using a Jenga tower to resolved tasks as opposed to traditional dice or cards
+	* every time you want to do an action, you have to pull a block, and if you dropped it, you'd die
+	* the more you did, the more rickety the Jenga tower; so the more you do, the easier it was to die
+		* so you'd become trapped by your own fear/inhibition/paralysis to not make actions
+	* provided physical ritual that really metabolized the experience
+
+## The Who of You
+- Turner's incentive behind this was to think about "the Who of You"
+- wanted to connect players to their world, not their items
+- "When something changes your narrative, that's profound ... It's never about how much you have, it's about who you are and where you've been"
+	* when you make a character, you must dictate six winters that the character has already survived through
+	* Winter Count as a tool that makes you move forward
+	* questions: where were you as a child, what was the part of your childhood that made you strong enough to choose to go on?
+		* i.e. how did you get to earn your Winter Counts?
+
+- Winter Counts traditionally used among Lakotans--tracked years through harsh winters
+- how often people survived, did they survive--tracked through a tiyospaye
+	* bands of a life; sometimes a spiral; "It's a significant calendar of you."
+
+## GOAL: no colonization
+- esp when looking at how Natives are represented in games: weaker people, need to be saved, another group coming in and the Natives are being revealed (as exotic other)
+	* can't be there for yourself, always defined by colonizer
+- colonizer gets to decide what makes you Indian, what makes you powerful, your skills, weapons, magic, and it's never as powerful as what the colonizer has
+
+> "Even in our fantasies we are set up to be erased."<br>
+> "Our magic and our ways are not good enough."
+
+
+
+
+
+
+
+
+
+
+
+
