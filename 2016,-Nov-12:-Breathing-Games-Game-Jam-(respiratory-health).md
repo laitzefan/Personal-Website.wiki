@@ -1,5 +1,4 @@
 # November 12: Breathing Games Game Jam (Concordia University)
-*- these notes will be updated in real time throughout the weekend*
 
 <a href="http://breathinggames.net/?q=en">breathinggames.net</a>
 <br><a href="https://twitter.com/breathinggames">@breathinggames</a>
@@ -9,16 +8,17 @@
 <em>Note to self: see Google Drive for Breathing Games project documents
 	* especially file in "BG-3 Events" folder</em>
 
-#Introductory Discussion
+## Introductory Discussion
 - a lot of people affected by respiratory diseases
 - health games as fun learning show promising results in changing behaviours and influencing health
 - meant to be be shared and widely accessible
 	* using different licenses; contributors must share
 
 - first games were in cystic fibrosis
-	* ex. 1: could do peak flow assessment: exercise to breathe out as fast as possible in order to access lung function capacity
-		* measure of airway obstruction
-		* second part of game about catching asthma triggers
+	* ex. 1: could do peak flow assessment
+- "PEAK FLOW": exercise to breathe out as fast as possible in order to access lung function capacity
+	* measure of airway obstruction
+	* second part of game about catching asthma triggers
 	* ex. 2: another game: Tamagochi style--taking care of an animated lung
 
 - earlier games on health Switzerland required too many resources, so they switched to asthma focus
@@ -31,7 +31,7 @@
 	* also aiming to develop a bluetooth peak flow meter
 	* eventually test in randomized control research
 
-#Visual Explanation of Goals
+## Visual Explanation of Goals
 - first objective: create a visual representation of the game 
 - children must be able to have knowledge of asthma
 - it must be helpful for clinicians and researchers
@@ -48,8 +48,21 @@
 	* it is likely that the parents will be the ones entering the data
 	* Q: could it be possible to send notifications to parents/children? Stars, Likes, and feedback for parents, especially an alert if things are not going well
 
+# Discussion Period of Goals
+- age group: 6 to 11-year-olds
 
+- peak flow test: by itself is not a game
+- discussion of different ways to get child to engage with peak flow
+	* should be measured once a day--ideally at the same time every day (discussion of habit developing)
+	* maybe to unlock the game, they have to do their peak flow first
+- want to be able to detect if they have a drop in the peak flow base line
+- could peak flow be used to unlock other games?
 
+- idea of colour-coded system: Red, Green, Yellow, etc.
+	* "Red Zone" signals that there is an issue
+
+- maybe an online community for people to engage with each other (discussion boards, etc.)
+	* with suggestions of what to do when in the "Red Zone"
 
 
 
