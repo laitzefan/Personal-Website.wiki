@@ -1,6 +1,6 @@
-# November 12: Breathing Games Game Jam (Concordia University)
+# November 12 -- 13: Breathing Games Game Jam (Concordia University)
 
-<em>- These notes will updated in real time through the weekend game jam.</em>
+<em>- these notes will updated in real time through the weekend game jam</em>
 
 <a href="http://breathinggames.net/?q=en">breathinggames.net</a>
 <br><a href="https://twitter.com/breathinggames">@breathinggames</a>
@@ -37,6 +37,8 @@
 - first objective: create a visual representation of the game 
 - children must be able to have knowledge of asthma
 - it must be helpful for clinicians and researchers
+
+<img src="https://pbs.twimg.com/media/CxEoBX8XAAAnw9J.jpg" width="300" height="450">
 
 - Tamagochi idea: child identifies themselves with a "pet lung"
 	* improve medication adherence; keeping the lung healthy gives an incentive for children to maintain medication use
@@ -81,7 +83,83 @@
 	<br>-> Lung Launcher -- educational tool about asthma triggers
 	<br>-> feedback
 - will break up into two working groups:
-	* A: settings, peak flow, feedback
+	* A: peak flow
 	* B: Lung Launcher
+	* C: funding of research
+
+- additional info about research and data: see Google Drive document "BG-3-8b GameJam Montreal research"
+
+
+### <em>I've joined group A, working on Peak Flow</em>
+
+<hr />
+
+# Peak Flow Group
+
+## Foci/Objectives
+- get data for setting (Maria, Breathing App)
+- improve the interface
+- interaction data--PEF
+- visuals/story/game play
+- create feedback form
+
+## Discussion 
+- we'll use Unity for multi-platform app design
+- mobile-specific app
+
+- should we look into research for what, say, six-year-olds find interesting
+	* will lose attention very quickly for certain age groups
+	* so will want to validate through focus groups
+- about the length of a commercial: 30 seconds
+	* any stimulation could be useful
+- triggers could change with season
+	* asthma is more triggered by allergies, colds, etc.
+	* depends on the child's type of asthma
+
+- perhaps the interface can be themed based on lung engagement: dancing, swimming, hiking, whatever
+- peak flow requires three blows for best accuracy
+- they may have to do the peak flow test in order to unlock a new location/level
+
+- landing page with information ("How to play the game") with instructive video on how to properly do peak flow test
+- Help Section? With contact information, How To, and Peak Flow video that can be accesssed as needed
+
+- interaction?: breathing and haptics (touch)
+- concern that the child will have no incentive to keep playing
+
+- we should start with what information we would like to extract for the doctors/researchers/clinicians
+	* final goal: feedback is shown to physician and to child/family
+
+<img src="https://cloud.githubusercontent.com/assets/23364064/20239351/71e3befc-a8cc-11e6-82f3-d56224d0026c.JPG" width="600" height="350">
+- idea: line graph with colour-coded background that is child- and adult-literate
+	* convert data (data visualization) into line graphs
+	* instead of numbers, percentages would be better so that it's personalized for children
+	* blowing 500 or 600 could both be 100%, because this will change depending on child's personal factors--base line, age, etc.
+- Sameer suggests: two-layered data feedback, one specifically for the kids that is more simple, like changing colours or more or less hearts
+	* as instant and easily accessible feedback
+
+
+# Presentation
+
+## Group B: Lung Launcher
+<img src="https://cloud.githubusercontent.com/assets/23364064/20239649/f7d545f2-a8d2-11e6-8c19-f3832c6f88d5.JPG" width="500px" height="375px">
+- new accounts will be opened with either a doctor or an adult
+- will start with peak flow, on a launching pad
+	* peak flow can launch the avatar to start the game
+- will arrive at a new place on a map--a lunch
+- there will be a description between the lung and the avatar
+- after every stage, there will be a pop-up with an update and an action plan (now you need to do x, y, z)
+
+- instead of a series of questions, just a quick little "how is your asthma today"
+	* just simple questions that are quickly answered
+	* maybe finish with a badge
+
+
+
+
+
+
+
+
+
 
 
