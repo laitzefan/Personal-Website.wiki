@@ -101,3 +101,7 @@
 
 - it's a horror game, but Turner wants you to feel like you can win
 	>- AT: "It's about overcoming, not about being overcome."
+
+- Turner discusses the importance of bringing snacks to role-playing game sessions!
+	>- AT: "Hold on. He ain't got no snacks!"
+	<br>- but three young children stayed to listen, but the gaming language he was using (even with children) wasn't resonating
