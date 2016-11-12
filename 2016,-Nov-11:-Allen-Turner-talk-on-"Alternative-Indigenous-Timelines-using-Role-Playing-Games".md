@@ -105,4 +105,4 @@
 - Turner discusses the importance of bringing snacks to role-playing game sessions!
 	>- AT: "Hold on. He ain't got no snacks!"
 	<br>- but three young children stayed to listen, but the gaming language he was using (even with children) wasn't resonating; "Other people don't speak Gamer."
-		<br>* ended up relying on a fourth child to be his interpreter by making references to Harry Potter and Percy Jackson
+		<br>- ended up relying on a fourth child to be his interpreter by making references to Harry Potter and Percy Jackson
