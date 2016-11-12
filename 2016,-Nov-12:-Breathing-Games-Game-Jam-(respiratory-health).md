@@ -75,7 +75,7 @@
 - but the educational value still has to be there: is should still be a trigger
 - the visuals has to go with the nature of the peak blow, which cannot be sustained; it's one big blow
 
-**APP**
+<u>**APP**</u>
 	<br>-> settings
 	<br>-> peak flow -- data tool
 	<br>-> Lung Launcher -- educational tool about asthma triggers
