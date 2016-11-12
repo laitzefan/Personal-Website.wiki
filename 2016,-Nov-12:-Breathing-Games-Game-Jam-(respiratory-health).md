@@ -5,6 +5,10 @@
 
 <img src="https://cloud.githubusercontent.com/assets/23364064/20238469/76a742ea-a8ba-11e6-9efe-160d91fc475c.JPG" width="475" height="400">
 
+<em>Note to self: see Google Drive for Breathing Games project documents
+	* especially file in "BG-3 Events" folder</em>
+
+#Introductory Discussion
 - a lot of people affected by respiratory diseases
 - health games as fun learning show promising results in changing behaviours and influencing health
 - meant to be be shared and widely accessible
@@ -25,3 +29,29 @@
 	* short-term goal to develop mobile app in childhood asthma: knowledge transfer and self-assessment of symptoms and lung function
 	* also aiming to develop a bluetooth peak flow meter
 	* eventually test in randomized control research
+
+#Visual Explanation of Goals
+- first objective: create a visual representation of the game 
+- children must be able to have knowledge of asthma
+- it must be helpful for clinicians and researchers
+
+- Tamagochi idea: child identifies themselves with a "pet lung"
+	* improve medication adherence; keeping the lung healthy gives an incentive for children to maintain medication use
+	* crisis mode of lung, a blue pump is rescue medication (a puffer)
+	* indicator of how often medication is taken
+	* can be a feedback tool for doctors
+
+- peak flow focus is to offer personalization for the children
+- they would like to increase emphasis on the family and family participation
+	* parents' participation can help for data entry
+	* it is likely that the parents will be the ones entering the data
+	* Q: could it be possible to send notifications to parents/children? Stars, Likes, and feedback for parents, especially an alert if things are not going well
+
+
+
+
+
+
+
+
+
