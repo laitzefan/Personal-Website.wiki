@@ -170,6 +170,9 @@
 	* Stage 1: during the Winter holidays for a public release without a preform to fill in
 	* Stage 2: for St. Justine Hospital release, will offer a preform filled in by doctors and/or parents
 
+<em>Thanks for a fun day, team!</em>
+<img src="https://pbs.twimg.com/media/CxFWpu5WQAAkQaI.jpg" width="500px" height="400px">
+
 
 <hr />
 <hr />
@@ -181,18 +184,21 @@
 	* similar to having the Star in Mario: maybe makes player invincible for 10-15 seconds, or gives them extra hearts or something
 - design plan: potentially personalize the Triggers so that the child specifically choose to avoid their specific triggers
 
+## Discussion of Next Events
+- mid-December update meetup
+- mid-January game jam
+
 ## Discussion of Funding Opportunities
 - discussion of developing a SSHRC Connection Grant and a CIHR Research Grant
 - discussion of research students that could be hired to work on the project
 	* can be allocated grant budgets
 	* they can also finish their term with a review of their work
 
-- Concordia Sustainable Reaction fund
+- Concordia Sustainable Action Fund proposal
 	* finished first version of the document
-- SSHRC: discussing collaborative nature
 
-## Discussion of Next Events
-- mid-December update meetup
-- mid-January game jam
-
-
+# Concluding Statements
+- drawing from my experience with academic grant writing, I will spend the rest of the afternoon editing the Concordia Sustainable Action Fund proposal
+- I have also agreed to start and develop a SSHRC Connections Grant proposal for the next series of game jams for the Breathing Games common
+	* I will be listed as a co-applicant for this proposal
+- my specific focus for these proposals is on foregrounding the relationship of the project's open-source intiative in relation to efforts of sustainability, especially as they pertain to Concordia University's larger community and short-term goals for sustainable action
