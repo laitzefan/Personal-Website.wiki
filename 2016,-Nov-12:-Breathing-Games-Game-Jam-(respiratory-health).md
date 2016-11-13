@@ -1,14 +1,12 @@
 # November 12 -- 13: Breathing Games Game Jam (Concordia University)
 
-<em>- these notes will updated in real time through the weekend game jam</em>
-
 <a href="http://breathinggames.net/?q=en">breathinggames.net</a>
 <br><a href="https://twitter.com/breathinggames">@breathinggames</a>
 
 <img src="https://pbs.twimg.com/media/CxFVdifW8AIdKfg.jpg" width="500px" height="400px">
 
 <em>Note to self: see Google Drive for Breathing Games project documents
-	* especially file in "BG-3 Events" folder</em>
+<br>* especially file in "BG-3 Events" folder</em>
 
 ## Introductory Discussion
 - a lot of people affected by respiratory diseases
