@@ -5,7 +5,7 @@
 <a href="http://breathinggames.net/?q=en">breathinggames.net</a>
 <br><a href="https://twitter.com/breathinggames">@breathinggames</a>
 
-<img src="https://cloud.githubusercontent.com/assets/23364064/20238469/76a742ea-a8ba-11e6-9efe-160d91fc475c.JPG" width="475" height="400">
+<img src="https://pbs.twimg.com/media/CxFVdifW8AIdKfg.jpg" width="500px" height="400px">
 
 <em>Note to self: see Google Drive for Breathing Games project documents
 	* especially file in "BG-3 Events" folder</em>
@@ -22,6 +22,8 @@
 	* measure of airway obstruction
 	* second part of game about catching asthma triggers
 	* ex. 2: another game: Tamagochi style--taking care of an animated lung
+
+<img src="https://cloud.githubusercontent.com/assets/23364064/20238469/76a742ea-a8ba-11e6-9efe-160d91fc475c.JPG" width="475" height="400">
 
 - earlier games on health Switzerland required too many resources, so they switched to asthma focus
 	* 2015: early prestudy focused on gamification
@@ -167,6 +169,20 @@
 - release the game in two ways:
 	* Stage 1: during the Winter holidays for a public release without a preform to fill in
 	* Stage 2: for St. Justine Hospital release, will offer a preform filled in by doctors and/or parents
+
+
+<hr />
+<hr />
+
+# DAY TWO
+## Early Notes
+- need incentive for kids to do the peak flow test
+- idea: use the three peak flow measures to fill up an Energy Bar that can be used later in the Lung Launcher game as a tool
+	* similar to having the Star in Mario: maybe makes player invincible for 10-15 seconds, or gives them extra hearts or something
+- design plan: potentially personalize the Triggers so that the child specifically choose to avoid their specific triggers
+
+## Discussion of Funding Opportunities
+- discussion of developing a SSHRC Connection Grant and a CIHR Research Grant
 
 
 
