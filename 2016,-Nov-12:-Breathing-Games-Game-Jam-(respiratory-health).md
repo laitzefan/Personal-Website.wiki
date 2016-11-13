@@ -183,7 +183,16 @@
 
 ## Discussion of Funding Opportunities
 - discussion of developing a SSHRC Connection Grant and a CIHR Research Grant
+- discussion of research students that could be hired to work on the project
+	* can be allocated grant budgets
+	* they can also finish their term with a review of their work
 
+- Concordia Sustainable Reaction fund
+	* finished first version of the document
+- SSHRC: discussing collaborative nature
 
+## Discussion of Next Events
+- mid-December update meetup
+- mid-January game jam
 
 
