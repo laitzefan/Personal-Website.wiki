@@ -18,7 +18,7 @@
 - Mobileyes: NYC project on theory and software on how HR people can co-witness through live stream technologies
 	* themes of solidarity and alliance 
 
-##Interventionist Research
+## Interventionist Research
 - worked with Challenge for Change for five years: addressing their issues in a digital age
 - from working with paramedics to at-risk patients such as homeless pregnant women
 	* specifically: address issues of health services
@@ -27,3 +27,21 @@
 - project: NFB Filmmaker-in-Residence trailer
 	* see: <a href="www.nfb.ca/filmmakerinresidence">www.nfb.ca/filmmakerinresidence</a>
 	* effort to make the first web-native feature-length documentary
+
+## <i>Out My Window</i> documentary
+- 360-interactive project on highrises in 13 cities around the world
+	* working with local photographers and journalists
+- 2006 project using flash: not an open system, but very accessible bc every computer had it
+	* less elitist in issues
+- looked at the trailer; really get an idea of the spatial dimensions of the apartments and lives
+
+> LF Q: what technology did you use to document the 360 perspective of <i>Out My Window</i>?
+<br>- street-view camera from Holland that was adopted
+<br>- later adopted for an installation
+
+- worked with six residents in Toronto to provide perspective of what it was like to live there
+- had an event featuring these six residents, like a poetry slam with photos and for anyone interested in the nature of the city
+	* bridges between residents and architects interested in renovating these spaces
+	* resulted in <i>One Million Tower</i>
+
+- <i>One Million Tower</i> as a project to bridge them together
