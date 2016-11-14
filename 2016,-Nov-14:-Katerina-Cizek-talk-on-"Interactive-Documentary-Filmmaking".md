@@ -69,4 +69,15 @@
 
 - now working at MIT on co-creation studio: MIT Open Documentary Lab
 
+<hr />
+
+# Question Period
+- Kalervo asks about possibility of obsolescence for platforms and software for some of these project
+	* Flash being the example that Cizek mentioned herself
+> A: these projects already owned by the NFB (National Film Board), and they're looking into it
+
+
+
+
+
 
