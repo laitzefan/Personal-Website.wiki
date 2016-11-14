@@ -78,23 +78,53 @@
 # Question Period
 - <a href="https://twitter.com/kalervideo">Kalervo</a> asks about possibility of obsolescence for platforms and software for some of these project
 	* Flash being the example that Cizek mentioned herself
-> A: these projects already owned by the NFB (National Film Board), and they're looking into it
+>- A: these projects already owned by the NFB (National Film Board), and they're looking into it
 
 - Will asks: what does interactivity bring to documentary? And what do you lose (like pacing, artistic control)
-> A: too often people attach documentary to film, Cizek is not of that school
-<br>* equates doc to the Internet, to democracy--and plenty to explore of its culture and language created for conversation
-<br>* you can't necessarily do that with linear documentaries
+>- A: too often people attach documentary to film, Cizek is not of that school
+	<br>* equates doc to the Internet, to democracy--and plenty to explore of its culture and language created for conversation
+	<br>* you can't necessarily do that with linear documentaries
 
 - LF: this is an issue of medium-specificity that I love!!!!! (see Katherine Hayles; see film studies on med spec)
 
 - my Q: what is the relationship that people and novice filmmakers in developing countries have to these technologies and to the sharing of video clips through documentaries or online or otherwise?
-> A: it becomes so common, in comparison to the hyperbole of tech phenomena (like mobile phone and having Internet in our pocket)
-<br>* tech moves so quickly from being magical to transcending our human experience to being closer to god
-<br>* ritual and deep appreciation with which tech is accepted in the community
-<br>* could be framed in a colonial lens: are people in the West coming in and saving downtrodden people with these tech?
-<br>* Mozilla working on interviews and access issues with first-time Internet users, mostly by mobile, leapfrogging desktop PCs
-<br>* first entry-point into the web
-<br>* Facebook trying to offer first entry-point through Facebook specifically, so that first-time web users have difficulty differentiating between Facebook and the web
-<br>* we need to stay close to the front lines of the digital divide, which has changed so much even from 5-10 years ago
+>- A: it becomes so common, in comparison to the hyperbole of tech phenomena (like mobile phone and having Internet in our pocket)
+	<br>* tech moves so quickly from being magical to transcending our human experience to being closer to god
+	<br>* ritual and deep appreciation with which tech is accepted in the community
+	<br>* could be framed in a colonial lens: are people in the West coming in and saving downtrodden people with these tech?
+	<br>* Mozilla working on interviews and access issues with first-time Internet users, mostly by mobile, leapfrogging desktop PCs
+	<br>* first entry-point into the web
+	<br>* Facebook trying to offer first entry-point through Facebook specifically, so that first-time web users have difficulty differentiating between Facebook and the web
+	<br>* we need to stay close to the front lines of the digital divide, which has changed so much even from 5-10 years ago
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
