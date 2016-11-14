@@ -3,6 +3,8 @@
 
 <a href="http://tag.hexagram.ca/events/guest-speaker-katerina-cizek-interactive-documentary-filmmaking/">_**Description of talk**_</a>
 
+<img src="https://pbs.twimg.com/media/CxPv4beWQAELREN.jpg" width="500px" height="400px">
+
 # Opening Notes
 - going around the circle to introduce everyone: cinema host, William Robinson, Gina Hara, Tony Higuchi, Kalervo Sinervo, Andrea (film production), Ben Gattet
 - Cizek identifies as a documentarian, media- and platform-agnostic
