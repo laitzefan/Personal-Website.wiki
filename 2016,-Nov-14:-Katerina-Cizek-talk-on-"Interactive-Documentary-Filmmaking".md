@@ -28,7 +28,9 @@
 	* see: <a href="www.nfb.ca/filmmakerinresidence">www.nfb.ca/filmmakerinresidence</a>
 	* effort to make the first web-native feature-length documentary
 
-## Highrise Project
+<hr />
+
+# Highrise Project (Emmy winning)
 <img src="https://cloud.githubusercontent.com/assets/23364064/20280035/dcc111b8-aa78-11e6-9d99-ebb422527ad4.JPG" width="500px" height="400px">
 
 - <i>Out My Window</i> documentary
@@ -47,13 +49,24 @@
 	* bridges between residents and architects interested in renovating these spaces
 	* resulted in <i>One Million Tower</i>
 
-- <i>One Million Tower</i> as a project to bridge them together
+### <i>One Million Tower</i> as a project to bridge them together
 - paired with WIRED and received immense global response
 
 <img src="https://cloud.githubusercontent.com/assets/23364064/20280034/dbac4b9e-aa78-11e6-89b3-55003832899a.JPG" width="500px" height="400px">
-TTC (Toronto Transit Commission) contacted Cizek to do posters for the subway.
+<br>TTC (Toronto Transit Commission) contacted Cizek to do posters for the subway.
 
 - presentation Q: "How to condense 2000 years of history?""
 	* reference to Tower of Babylon
 	* old media, new media, storybook touch-doc
 	* haptic interaction with the photographs from the <i>New York Times</i> basement archive and photograph archive (photos taken by Cizek)
+
+### Digital Lives
+- Cizek wanted to know about more than the six original residents
+- fourteen residents contacted to talk about their own and to find out about other residents' DIGITAL LIVES
+
+- final instalment of Highrise: <i>HIGHRISE/Universe Within: Digital Lives in the Global Highrise</i>
+	* Web GL interest has diminished since; and if there is interest, there is no where to play with it
+
+- now working at MIT on co-creation studio: MIT Open Documentary Lab
+
+
