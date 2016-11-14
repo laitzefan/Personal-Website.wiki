@@ -2,7 +2,7 @@
 ## "Ehdrigohr: Designing Alternative Indigenous Timelines Using Role-Playing Games"
 (Concordia University, Canada)
 
-<a href="https://milieux.concordia.ca/event/ehdrigohr-designing-alternative-indigenous-timelines-using-role-playing-games">_**Talk description**_</a>
+<a href="https://milieux.concordia.ca/event/ehdrigohr-designing-alternative-indigenous-timelines-using-role-playing-games">_**Description of Talk**_</a>
 
 ###Introduction: *Future Imaginary Lecture Series*
 - introduced by Skawennati and Jason Lewis (sp?), Concordia
