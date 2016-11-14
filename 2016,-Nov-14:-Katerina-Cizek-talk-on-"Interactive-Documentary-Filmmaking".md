@@ -29,7 +29,7 @@
 	* effort to make the first web-native feature-length documentary
 
 ## Highrise Project
-<img src="https://cloud.githubusercontent.com/assets/23364064/20280035/dcc111b8-aa78-11e6-9d99-ebb422527ad4.JPG" width="500px" height="400px"
+<img src="https://cloud.githubusercontent.com/assets/23364064/20280035/dcc111b8-aa78-11e6-9d99-ebb422527ad4.JPG" width="500px" height="400px">
 
 - <i>Out My Window</i> documentary
 - 360-interactive project on highrises in 13 cities around the world
@@ -50,5 +50,10 @@
 - <i>One Million Tower</i> as a project to bridge them together
 - paired with WIRED and received immense global response
 
-<img src="https://cloud.githubusercontent.com/assets/23364064/20280034/dbac4b9e-aa78-11e6-89b3-55003832899a.JPG" width="500px" height="400px"
+<img src="https://cloud.githubusercontent.com/assets/23364064/20280034/dbac4b9e-aa78-11e6-89b3-55003832899a.JPG" width="500px" height="400px">
 TTC (Toronto Transit Commission) contacted Cizek to do posters for the subway.
+
+- presentation Q: "How to condense 2000 years of history?""
+	* reference to Tower of Babylon
+	* old media, new media, storybook touch-doc
+	* haptic interaction with the photographs from the <i>New York Times</i> basement archive and photograph archive (photos taken by Cizek)
