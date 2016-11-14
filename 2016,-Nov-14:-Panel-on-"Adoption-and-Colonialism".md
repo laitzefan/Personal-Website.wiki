@@ -1,3 +1,18 @@
-# November 14: Panel on "Adoption and Colonialism: Forced Migrations, Resistances, Art and Reacculturation" (Université du Québec à Montréal, Canada)
+# November 14: Roundtable on "Adoption and Colonialism: Forced Migrations, Resistances, Art and Reacculturation" (Université du Québec à Montréal, Canada)
 
 <a href="https://www.evensi.ca/conference-adoption-et-colonialisme-uqam-pavillon-r/191310645">_**Description of talk**_</a>
+
+## Joshua Whitehead
+- poems are his response as the son of a father who is a "60s Scoop" survivor
+- June 2015: Manitoba apologized for Canada's 60s group: removal of Indigenous children from their families and adoption by white Canadian families
+	* "60s Scoop" moves into the 80s
+
+- interested in effect and affect of 60s Scoop in an intergenerational sense
+- how does adopted child fit in community sense, and the disconnect as part of colonial efforts
+	* part of the process of assimilation
+	* putting child in extended family, as the caretakers are also often traumatized
+	* "no man's child" term intersects with the term "no man's land," interrelating relation of land to children
+
+- 1962: bifurcation of Joshua's family through displacement of his murdered grandmother's children
+	* response: pushing for apologies, compensation, access to original birth certificates
+	* funding for resurgence, reconcilation, rekinship
