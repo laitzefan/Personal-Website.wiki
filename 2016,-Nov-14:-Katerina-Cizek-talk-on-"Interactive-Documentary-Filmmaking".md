@@ -5,7 +5,7 @@
 
 # Opening Notes
 - going around the circle to introduce everyone: cinema host, William Robinson, Gina Hara, Tony Higuchi, Kalervo Sinervo, Andrea (film production), Ben Gattet
-- Kat identifies as a documentarian, media- and platform-agnostic
+- Cizek identifies as a documentarian, media- and platform-agnostic
 	* just interested in what documentaries can do to engage in current issues and debates
 	* project of note: <em>Seeing is Believing: Handicams, Human Rights, and the News</em> (2002)
 		* on the use of tech to document human rights issues
@@ -28,7 +28,10 @@
 	* see: <a href="www.nfb.ca/filmmakerinresidence">www.nfb.ca/filmmakerinresidence</a>
 	* effort to make the first web-native feature-length documentary
 
-## <i>Out My Window</i> documentary
+## Highrise Project
+<img src="https://cloud.githubusercontent.com/assets/23364064/20280035/dcc111b8-aa78-11e6-9d99-ebb422527ad4.JPG" width="500px" height="400px"
+
+- <i>Out My Window</i> documentary
 - 360-interactive project on highrises in 13 cities around the world
 	* working with local photographers and journalists
 - 2006 project using flash: not an open system, but very accessible bc every computer had it
@@ -45,3 +48,7 @@
 	* resulted in <i>One Million Tower</i>
 
 - <i>One Million Tower</i> as a project to bridge them together
+- paired with WIRED and received immense global response
+
+<img src="https://cloud.githubusercontent.com/assets/23364064/20280034/dbac4b9e-aa78-11e6-89b3-55003832899a.JPG" width="500px" height="400px"
+TTC (Toronto Transit Commission) contacted Cizek to do posters for the subway.
