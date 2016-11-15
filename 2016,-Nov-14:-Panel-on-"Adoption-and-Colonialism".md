@@ -17,13 +17,14 @@
 	* response: pushing for apologies, compensation, access to original birth certificates
 	* funding for resurgence, reconcilation, rekinship
 
-- personal notes:
-	* I was moved to tears by Joshua's performance and powerful poetry. I heard over my shoulder some sniffling and turned to see an older woman with tears dripping from her chin.
+- I was moved to tears by Joshua's performance and powerful poetry. I heard over my shoulder some sniffling and turned to see an older woman with tears dripping from her chin.
 
 ## Martine Chartrand
 - film: Ame Noire (Black Soul)
 	* pencil-colour texture to this word-less film that documents the history of African Americans and a memory of Africa
 	* includes audio clip of the beginning of MLK's speech "I Have a Dream"
+
+<i>- unfortunately, because I don't speak French, I can't provide notes on Chartrand's comments during the discussion period of her wonderful film</i>
 
 ## Nakuset
 
