@@ -33,6 +33,3 @@
 	* good for if videos or images are twisted or at an angle
 - sticky vertices
 	* move the nodes of the corners; the vertices stick to existing mappings (triangles, etc. that are already there)
-
-
-
