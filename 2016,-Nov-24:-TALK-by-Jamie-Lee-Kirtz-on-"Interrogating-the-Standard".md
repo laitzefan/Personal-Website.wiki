@@ -6,6 +6,8 @@ Speaker's Twitter: <a href="https://twitter.com/jaimekirtz">@jamiekirtz</a>
 
 - talk focuses on the production process of scanners
 
+<img src="https://cloud.githubusercontent.com/assets/23364064/20633641/e89e6c64-b316-11e6-9a50-e67f1358a619.JPG" width="525px" height="400px">
+
 ## Issue of Materiality of Silicon
 - silicon treatment process that produces silicon wafer with purity of 99% creates specific byproducts
  	* CO2, hydrochloric gas; manufacturing process is harmful to environment and workers
