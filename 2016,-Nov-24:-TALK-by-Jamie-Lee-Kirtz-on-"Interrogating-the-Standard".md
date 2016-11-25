@@ -1,8 +1,8 @@
-# November 25: Talk by Jamie Lee Kirtz (University of Colorado at Boulder)
+# November 25: Talk by Jaime Lee Kirtz (University of Colorado at Boulder)
 ## "Interrogating the Standard" 
 <a href="http://iosymposium.tumblr.com/">Input/Output Symposium</a> (Concordia University, Canada)
 
-Speaker's Twitter: <a href="https://twitter.com/jaimekirtz">@jamiekirtz</a>
+Speaker's Twitter: <a href="https://twitter.com/jaimekirtz">@jaimekirtz</a>
 
 - talk focuses on the production process of scanners
 
@@ -34,7 +34,7 @@ Speaker's Twitter: <a href="https://twitter.com/jaimekirtz">@jamiekirtz</a>
 	* 2005 - 30% of US wages
 - but China: only increased 3% of US wages
 - raw material processing plant has 100k+ workers, makes all their silicon
-	* working with Chinese gov to appear to adhere to World Trade????? Organization (WTO) standards, but this is done so they can find ways around the rules
+	* working with Chinese gov to appear to adhere to World Trade Organization (WTO) standards, but this is done so they can find ways around the rules
 	* has had adverse affect on Chinese workers
 - mass migration of workers into cities bc of agricultural crisis, to work in factories
 - under-radar case studies to see work conditions
@@ -52,7 +52,7 @@ Speaker's Twitter: <a href="https://twitter.com/jaimekirtz">@jamiekirtz</a>
 ## Research Question for Kirtz
 - research question: how to present this info and how to make an impact?
 - Google Maps with layers: check for silicon plants, assembly factories, different plants
-	* part of project called <b>The Scanner Archive</b> FIND LINK LATER
+	* part of project called <b>The Scanner Archive</b>
 	* thinking of different ways to use technology to be disruptive
 	* calls this way of research "fun"...but maybe interactive would be a more useful mode of thinking?
 	* thinking in terms of STANDARDS: gender, trade agreements, production, etc.
@@ -65,11 +65,11 @@ Speaker's Twitter: <a href="https://twitter.com/jaimekirtz">@jamiekirtz</a>
 - how are patents used to assert dominance and claims as a main power centre to build and industry
 - thinking of maps and cords --> thinking of interconnectivity and spaces
 	* attention turned to the infrastructure that supports this in the electrical systems
-- ladies' home journals (Good Housekeeping, etc.) with articles written by women about pros and cons of electricity in the home, types of outlets
+- ladies' home journals (<i>Good Housekeeping</i>, etc.) with articles written by women about pros and cons of electricity in the home, types of outlets
 	* shift in domestic tasks and issues of gendered labour: cleaning, ironing, washing, cooking--early applications of electricity*********
 
 - Edison didn't anticipate greater need for lightbulb, so many designs for outlets and patents issued
-- 1915: decided to standardize it via International Electrical Ass/Org (or whatever)
+- 1915: decided to standardize it via International Electrical Ass'n/Org
 	* with only seven core patents
 	* see institutional assemblages forming and exclusion of certain types of voices and industries
 	* establishing certain types of practices and standards
