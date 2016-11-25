@@ -1,98 +1,101 @@
-# November 14: Talk by Katerina Cizek
-## "Interactive Documentary Filmmaking" (Concordia University, Canada)
+# November 11: Talk by Allen Turner (DePaul University)
+## "Ehdrigohr: Designing Alternative Indigenous Timelines Using Role-Playing Games"
+(Concordia University, Canada)
 
-<a href="http://tag.hexagram.ca/events/guest-speaker-katerina-cizek-interactive-documentary-filmmaking/">_**Description of talk**_</a>
+<a href="https://milieux.concordia.ca/event/ehdrigohr-designing-alternative-indigenous-timelines-using-role-playing-games">_**Talk description**_</a>
 
-# Opening Notes
-- going around the circle to introduce everyone: cinema host, William Robinson, Gina Hara, Tony Higuchi, Kalervo Sinervo, Andrea (film production), Ben Gattet
-- Cizek identifies as a documentarian, media- and platform-agnostic
-	* just interested in what documentaries can do to engage in current issues and debates
-	* project of note: <em>Seeing is Believing: Handicams, Human Rights, and the News</em> (2002)
-		* on the use of tech to document human rights issues
-		* a tool for human rights training
-		* integration of using the camera to engage in NAKAMATA traditional activities--such as ritual sacrifice of chickens
-		* footage from this documentary was used in a murder investigation through police
+###Introduction: *Future Imaginary Lecture Series*
+- introduced by Skawennati and Jason Lewis (sp?), Concordia
 
->- LF Q: what is the relationship that people and novice filmmakers in developing countries have to these technologies and to the sharing of video clips through documentaries or online or otherwise?
-<br>* I'm thinking about this question in relation to issues of access and digital divide, which shape our specific relationships to technological devices and cultures
-<br>* see the answer in the Question Period section below
 
-- Mobileyes: NYC project on theory and software on how HR people can co-witness through live stream technologies
-	* themes of solidarity and alliance 
 
-## Interventionist Research
-- worked with Challenge for Change for five years: addressing their issues in a digital age
-- from working with paramedics to at-risk patients such as homeless pregnant women
-	* specifically: address issues of health services
-	* changes in social work and policy affected provincial levels of government
 
-- project: NFB Filmmaker-in-Residence trailer
-	* see: <a href="www.nfb.ca/filmmakerinresidence">www.nfb.ca/filmmakerinresidence</a>
-	* effort to make the first web-native feature-length documentary
+#Allen Turner on Ehdrigohr (pronounced: *eh-drig-gor*)
 
-<hr />
+- talks about his background as a storyteller, gamer, dancer, situated in Chicago
+	* games he's worked on: Stubbs the Zombie; Hail to the Chimp; and Guilty Party (Disney for Wii)
+	* also, a bunch of Marvel games for a Marvel gaming universe (and the narrative of this universe)
 
-# Highrise Project (Emmy winning)
-<img src="https://cloud.githubusercontent.com/assets/23364064/20280035/dcc111b8-aa78-11e6-9d99-ebb422527ad4.JPG" width="500px" height="400px">
+## Ehdrigohr
+- his own creations: Ehdrigohr--a game of post-cataclysmic Tribal horror
+- in this game, aspect of going into a tomb as a sacred place that his players seemed apprehensive about
+	* game's feeling of being heroic for taking, ransacking--and how people saw it as problematic
+	* made him realize how gaming culture and experience had conditioned him
 
-**- see more about <a href="http://highrise.nfb.ca/">the Highrise project</a>**
+- while day is normal in the game, at night, survival is the point of the game
+- draws from Lakota lens: on relationships, narrative, tribalism as the norm, survival as resistance, rites of passage, names, poetry, change
+	* other cultures might do them, but these are higher on Lakota cultural list than others, perhaps
+	* mixed with other native cultures, because "Native" doesn't mean one thing
+		* compares it to thinking of Europeans: French and Germans are different, for example
+		* results in a feeling of familiarity, yet with more digging, becomes more alien
+	* ex. of other influences: Wiitjaasa confederated nation
 
-- <i>Out My Window</i> documentary
-- 360-interactive project on highrises in 13 cities around the world
-	* working with local photographers and journalists
-- 2006 project using flash: not an open system, but very accessible bc every computer had it
-	* less elitist in issues
-- looked at the trailer; really get an idea of the spatial dimensions of the apartments and lives
+## Human-centric world
+	* divided into nine nations
+	* idea that humans are special, "humanity is special"--and this is part of the magic of the world
+- there are spirits, creatures, monsters, etc.
+	* he's really into spiders
+- the main "villains" are the Shivers--all they do is feed, and they only come out at night
+	* but with winter, the nights get longer so the Shivers are stronger and the people have less time to prepare during the days
+	* because of this cycle, people count their histories by the winters they have survived (years = "Winter Counts")
+- character building through number of Winter Counts
+	* they shape character's history, personality, memories, etc.
 
-> LF Q: what technology did you use to document the 360 perspective of <i>Out My Window</i>?
-<br>- street-view camera from Holland that was adopted
-<br>- later adopted for an installation
+## Dread & Jenga
+- briefly discusses inspiration by the horror game Dread
+- introduced using a Jenga tower to resolved tasks as opposed to traditional dice or cards
+	* every time you want to do an action, you have to pull a block, and if you dropped it, you'd die
+	* the more you did, the more rickety the Jenga tower; so the more you do, the easier it was to die
+		* so you'd become trapped by your own fear/inhibition/paralysis to not make actions
+	* provided physical ritual that really metabolized the experience
 
-- worked with six residents in Toronto to provide perspective of what it was like to live there
-- had an event featuring these six residents, like a poetry slam with photos and for anyone interested in the nature of the city
-	* bridges between residents and architects interested in renovating these spaces
-	* resulted in <i>One Million Tower</i>
+## The Who of You
+- Turner's incentive behind this was to think about "the Who of You"
+- wanted to connect players to their world, not their items
+- "When something changes your narrative, that's profound ... It's never about how much you have, it's about who you are and where you've been"
+	* when you make a character, you must dictate six winters that the character has already survived through
+	* Winter Count as a tool that makes you move forward
+	* questions: where were you as a child, what was the part of your childhood that made you strong enough to choose to go on?
+		* i.e. how did you get to earn your Winter Counts?
 
-### <i>One Million Tower</i> as a project to bridge them together
-- paired with WIRED and received immense global response
+- Winter Counts traditionally used among Lakotans--tracked years through harsh winters
+- how often people survived, did they survive--tracked through a tiyospaye
+	* bands of a life; sometimes a spiral; "It's a significant calendar of you."
 
-<img src="https://cloud.githubusercontent.com/assets/23364064/20280034/dbac4b9e-aa78-11e6-89b3-55003832899a.JPG" width="500px" height="400px">
-<br>TTC (Toronto Transit Commission) contacted Cizek to do posters for the subway.
+## GOAL: no colonization
+- esp when looking at how Natives are respresented in games: weaker people, need to be saved, another group coming in and the Natives are being revealed (as exotic other)
+	* can't be there for yourself, always defined by colonizer
+- colonizer gets to decide what makes you Indian, what makes you powerful, your skills, weapons, magic, and it's never as powerful as what the colonizer has
 
-- presentation Q: "How to condense 2000 years of history?""
-	* reference to Tower of Babylon
-	* old media, new media, storybook touch-doc
-	* haptic interaction with the photographs from the <i>New York Times</i> basement archive and photograph archive (photos taken by Cizek)
+> "Even in our fantasies we are set up to be erased."<br>
+> "Our magic and our ways are not good enough."
 
-### Digital Lives
-- Cizek wanted to know about more than the six original residents
-- fourteen residents contacted to talk about their own and to find out about other residents' DIGITAL LIVES
+- didn't want to give permission to play Indian
+- no more of an attempt at historical accuracy than "Lord of the Rings" or the "Wheel of Time"
 
-- final instalment of Highrise: <i>HIGHRISE/Universe Within: Digital Lives in the Global Highrise</i>
-	* Web GL interest has diminished since; and if there is interest, there is no where to play with it
+## Personal Connections
+- idea that there's very little you can do to you without implicating others around you
+- The Shivers are representative of Turners' anxieties, sorrows
+- especially while interacting with children and Native people, encountered a lot of sorrow
+	* fighting the force of sorrow in the game as an undercurent theme of depression
+	* ideas that you can't and can't be motivated
 
-- now working at MIT on co-creation studio: MIT Open Documentary Lab
+## Question Period
+- someone mentions that there is a healing aspect of the narrative interaction in games
+- Q: how to play this with non-Indigenous people?
+	>- AT: reach into some of the cultures and histories that you're familiar with and that resonate with you
+	<br>- It's not about you trying to play Native, but playing people; trying to connect
+	<br>- the truth of your group (and experiences) are most important here
 
-<hr />
+- Q from <a href="https://twitter.com/rillakhaled">Rilla Khaled</a>: how does this make people think about representation?
+	>- AT: makes people ask about POC; people in Ehdrigohr don't have to justify things like race, but can just talk about their experiences through things like Winter Counts
+	<br>- players seemed to be moved by this; starting with what you know and moving on with that
 
-# Question Period
-- <a href="https://twitter.com/kalervideo">Kalervo</a> asks about possibility of obsolescence for platforms and software for some of these project
-	* Flash being the example that Cizek mentioned herself
->- A: these projects already owned by the NFB (National Film Board), and they're looking into it
+- it's a horror game, but Turner wants you to feel like you can win
+	>- AT: "It's about overcoming, not about being overcome."
 
-- Will asks: what does interactivity bring to documentary? And what do you lose (like pacing, artistic control)
->- A: too often people attach documentary to film, Cizek is not of that school
-	<br>* equates doc to the Internet, to democracy--and plenty to explore of its culture and language created for conversation
-	<br>* you can't necessarily do that with linear documentaries
-
-- LF: this is an issue of medium-specificity that I love!!!!! (see Katherine Hayles; see film studies on med spec)
-
-- my Q: what is the relationship that people and novice filmmakers in developing countries have to these technologies and to the sharing of video clips through documentaries or online or otherwise?
->- A: it becomes so common, in comparison to the hyperbole of tech phenomena (like mobile phone and having Internet in our pocket)
-	<br>* tech moves so quickly from being magical to transcending our human experience to being closer to god
-	<br>* ritual and deep appreciation with which tech is accepted in the community
-	<br>* could be framed in a colonial lens: are people in the West coming in and saving downtrodden people with these tech?
-	<br>* Mozilla working on interviews and access issues with first-time Internet users, mostly by mobile, leapfrogging desktop PCs
-	<br>* first entry-point into the web
-	<br>* Facebook trying to offer first entry-point through Facebook specifically, so that first-time web users have difficulty differentiating between Facebook and the web
-	<br>* we need to stay close to the front lines of the digital divide, which has changed so much even from 5-10 years ago
+- Turner discusses the importance of bringing snacks to role-playing game sessions!
+	>- AT: "Hold on. He ain't got no snacks!"
+- but three young children stayed to listen, but the gaming language he was using (even with children) wasn't resonating; "Other people don't speak Gamer."
+- ended up relying on a fourth child to be his interpreter by making references to Harry Potter and Percy Jackson
+	>- "I let them make it their own."
