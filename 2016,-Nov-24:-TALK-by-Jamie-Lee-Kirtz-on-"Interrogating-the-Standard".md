@@ -7,6 +7,8 @@ Speaker's Twitter: <a href="https://twitter.com/jaimekirtz">@jaimekirtz</a>
 - talk focuses on the politics of the production process of scanners
 
 <img src="https://cloud.githubusercontent.com/assets/23364064/20633641/e89e6c64-b316-11e6-9a50-e67f1358a619.JPG" width="525px" height="400px">
+<br>
+<i>Kirtz discussing Foxconn Technology Group's business model for maximum efficiency.</i>
 
 ## Issue of Materiality of Silicon
 - silicon treatment process that produces silicon wafer with purity of 99% creates specific byproducts
