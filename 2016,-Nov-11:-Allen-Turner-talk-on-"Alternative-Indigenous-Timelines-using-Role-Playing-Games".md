@@ -8,8 +8,6 @@
 - introduced by Skawennati and Jason Lewis (sp?), Concordia
 
 
-
-
 #Allen Turner on Ehdrigohr (pronounced: *eh-drig-gor*)
 
 - talks about his background as a storyteller, gamer, dancer, situated in Chicago
