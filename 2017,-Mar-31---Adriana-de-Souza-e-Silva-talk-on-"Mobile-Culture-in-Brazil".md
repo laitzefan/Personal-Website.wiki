@@ -75,7 +75,7 @@
 	- bringing this art to Rio and Sao Paolo
 
 
-## Conclusion
+# Conclusion
 - Q. Is there a Brazilian mobile art scene?
 - a lot of local artists feel that the international issues that Brazilian artists deal with are the same as with mobile art
 - mobile media art in Brazil mostly focuses on urban centres and urban lifestyle, though there is some rural art
@@ -92,6 +92,7 @@
 
 - think about other countries in the global South, especially Latin America, relative to mobile scholarship
 
+<hr />
 
 # Q & A
 - Q: anything past 2012? Also, how do you see new technologies in AR and VR?
