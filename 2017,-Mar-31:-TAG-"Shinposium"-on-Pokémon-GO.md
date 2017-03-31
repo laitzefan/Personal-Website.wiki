@@ -6,11 +6,11 @@
 # Opening talk by Lai-Tze Fan
 
 # Opening Notes
-- Jill reflects on previous Shinposium with Teri Reub about the affordances of mass-produced platforms
+- Jill Didur reflects on previous Shinposium with Teri Reub about the affordances of mass-produced platforms
 	- what kinds of commercial products were on the Horizon? Pokémon GO hadn't been released yet
 - Ingress preceded Pokémon GO; anxiety about surveillance, especially women who felt vulnerable about the game bc strangers could track them
 
-- Adriana said she was invited to Mobile Media and Comm for special issue on Pokémon GO and started to pay more attention
+- Adriana de Souza e Silva said she was invited to Mobile Media and Comm for special issue on Pokémon GO and started to pay more attention
 	- question of having to predict where the game is going
 
 - makes short reference to Pokémon GO in Brazil, esp. cell phone theft issue, so people have to go to populated areas for safety
@@ -32,6 +32,7 @@
 - Mia Consalvo talks about the life of these kinds of games, and cultural "hype" just means that the game is ready for future development
 
 - Jill adds that the design element probably included a consideration that children shouldn't be interacting with students, so they probably limited that kind of social interaction
+	- Adriana adds that there is an element of danger in urban space (that we're technically exposed to all the time but that the game brings up)
 
 - Bart: "Everything that is interesting about [Pokémon GO] happened as an unintended consequence ... Niantic was absolutely blown away"
 	- the "leftovers" of what we're dealing with is that children have moved on
@@ -41,3 +42,14 @@
 	- even a church had signs like "don't come in for Pokémon GO"
 
 - Lai-Tze mentions the willingness of people to gather even vis-à-vis height of terror in Europe, war zones in Korea, etc.
+
+- Adriana: an important characteristic of locative media is when they engage you with the space you are in
+	- "I was thinking I'd come to Montréal and find some kind of snow Pokémon."
+
+- Kalervo Sinervo thinks about interactivity that are based on leaving traces; compares it to geocaching
+
+- Mia on Adriana playing for her son: "You're playing to support someone's play ... so who's really playing?"
+
+- Bart on multi-generational aspect: young people playing with old people
+	- little kids eyeing the big kids eyeing the adults; physically aware of each other
+	- you imagine older peoples' lives of people who are not allowed to mix with you, but you know you're all doing the same thing
