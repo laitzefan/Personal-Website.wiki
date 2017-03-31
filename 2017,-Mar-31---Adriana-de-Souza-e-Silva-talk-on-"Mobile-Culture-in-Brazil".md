@@ -5,6 +5,7 @@
 
 <a href="http://tag.hexagram.ca/events/guest-speaker-adriana-de-souza-e-silva-mobile-culture-brazil//">_**Description of talk**_</a>
 
+## Socioeconomic and Political Background
 - subversive uses of cell phones that has to do with economic disparities in Brazil
 - cell phone theft is an enormous problem
 
@@ -35,3 +36,8 @@
 	2. "xing ling" phones are sold with different names, made in China, not meant to be a knockoff
 	3. type three is stolen
 
+- [upload image of "the social lives of mobile phones"]
+
+
+## Creative Appropiations
+- <b>"inverted cannibalism"</b> (Bar, Pisani, & Weber 2007) -- looks at what comes from abroad and incorporates into your own culture
