@@ -15,3 +15,29 @@
 
 - makes short reference to Pokémon GO in Brazil, esp. cell phone theft issue, so people have to go to populated areas for safety
 	- "privacy is not the biggest problem there"
+
+- Bart Simon discusses the anticipation of Pokémon GO by the game community
+	- considers what counts as gaming and gamification, especially in comparison to earlier games in which there was no battle or catching element (no challenge)
+	- the use of multi-player allowing that challenge
+	- but what counts as a game?
+
+- Adriana references Emoji, a Japanese game in which you'd catch creatures around the city
+	- a collection game based on trading which is based on social interaction
+	- basically, Pokémon GO is played alone
+
+- Bart thinks of socialness differently, as an idea of belonging to a community where all people are doing the same thing, even if they don't talk to each other
+
+- pre-existing distinction between children who play games and others, but children couldn't play Pokémon GO without their parents, so it merged the player scope
+
+- Mia Consalvo talks about the life of these kinds of games, and cultural "hype" just means that the game is ready for future development
+
+- Jill adds that the design element probably included a consideration that children shouldn't be interacting with students, so they probably limited that kind of social interaction
+
+- Bart: "Everything that is interesting about [Pokémon GO] happened as an unintended consequence ... Niantic was absolutely blown away"
+	- the "leftovers" of what we're dealing with is that children have moved on
+	- what's left for Bart is about unintended consequences, not about the lifespan of Pokémon GO's popularity
+
+- Mia: "every feature can be weaponized"
+	- even a church had signs like "don't come in for Pokémon GO"
+
+- Lai-Tze mentions the willingness of people to gather even vis-à-vis height of terror in Europe, war zones in Korea, etc.
