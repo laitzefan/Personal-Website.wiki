@@ -1,6 +1,8 @@
 # March 31: Talk by Adriana de Souza e Silva
 ## "Mobile Culture in Brazil: Creative Uses of Mobile Technologies in Art, Games, and Low Income Communities" (North Carolina State University, Canada)
 
+<img src="https://cloud.githubusercontent.com/assets/23364064/24566512/c647f42c-1627-11e7-9b9a-8d2b45c8e787.JPG">
+
 <a href="http://tag.hexagram.ca/events/guest-speaker-adriana-de-souza-e-silva-mobile-culture-brazil//">_**Description of talk**_</a>
 
 - subversive uses of cell phones that has to do with economic disparities in Brazil
@@ -19,16 +21,11 @@
 - cell phones as fashion icons and status symbols
 	- "She gave him that big ugly brick and he doesn't use it. He wants a cell phone, but a cute little phone."
 
-Life Cycle:
-		  users
-thieves			vendors
-		 police
-
-
 - interviewed vendors who sell generic and stolen phones, as well as police
 	- Urguguaiana Market in downtown Rio has street vendors that sometimes sell things illegally
 	- sell things from clothes to phones to toys--might be legal or stolen objects
 
+<img src="https://cloud.githubusercontent.com/assets/23364064/24566507/c2b9aaee-1627-11e7-9909-66bb84a5a853.JPG">
 - Insecurity Chain of Actions of Theft
 	- Insecurity Cycle: thieves rob or steal cell phones from the side windows of buses (grabbing from the street)
 	- insecurity cycle happens when users seek cheap alternatives
