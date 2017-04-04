@@ -42,7 +42,7 @@ Speaker's Twitter: <a href="https://twitter.com/jaimekirtz">@jaimekirtz</a>
 - under-radar case studies to see work conditions
 	* 15 sets of studies in 3 factories; none followed WTO standards: low wages, inhumane conditions
 - working their way around it: call their jobs "Student Internships"
-	* many of their workers (85%) are migrant workers, 80% between ages of 15-30
+	* many of their workers (85%) are migrant workers, 60% between ages of 16-30
 	* migrant workers depend on company for housing and food: "DORM LABOUR"
 		* to address rule that you can't stay in the city unless you have residence
 	* 12-14 hour workdays
