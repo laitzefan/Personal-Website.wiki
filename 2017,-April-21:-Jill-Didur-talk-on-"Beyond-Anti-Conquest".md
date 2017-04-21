@@ -2,13 +2,13 @@
 ## "Beyond Anti-Conquest: Unearthing the Botanical Archive with Locative Archive" (Concordia University, Canada)
 
 
-##Opening Notes
+## Opening Notes
 - colonial travel accounts are contradictory, as traveller asserts European hegemony at the same time they assert their nature-based innocence
 - botanic gardens as spaces without time or politics
 - encompassing critical affordances of locative media apps and goals of app, Didur looks at how LM platforms can challenge the nostalgia of botanic gardens that prompts visitors to grapple with impact of imperialism and gardening on the environment
 
 
-##Botanic Gardens and Critical Discourse
+## Botanic Gardens and Critical Discourse
 - botanic gardens as perfect place to see how contemporary gardens affect how we think of the environment
 - Alpine Gardens: rather than attempt to sustain South and Central Asian plants in greenhouses in plcaes with cold climates, European and North American took pride in sustaining alpine and rock-based gardens, as these will thrive year-round
 - W. Robinson comments on "naturalizing the natives of countries" through creating miniature mountain landscapes
