@@ -4,7 +4,6 @@
 
 ## Opening Notes
 - colonial travel accounts are contradictory, as traveller asserts European hegemony at the same time they assert their nature-based innocence
-- botanic gardens as spaces without time or politics
 - encompassing critical affordances of locative media apps and goals of app, Didur looks at how LM platforms can challenge the nostalgia of botanic gardens that prompts visitors to grapple with impact of imperialism and gardening on the environment
 
 
@@ -24,9 +23,17 @@
 
 
 ## Alpine Garden Misguide Research Questions
+- refers to Alpine Garden in the Montréal Botanical Gardens
 - design came out of questions: how can LM resettle rather than reinforce archaic space of botanic gardens, a space that otherwise encourages tries to make it appear as if everything is growing in nature (they have a resistance to buildings, meant to look like a naturalized landscape)
 - how is research/writing about environment transformed when compared to these gardens, esp through LM?
 - how can LM be used to disrupt habitual ways of seeing/thinking about space?
 
 - on the surface, this is what museum guides (data/info linked to space)
 - this idea that didactic info is all LM can do; app moves away from transparent knowledge and towards embodied quality of the user's perception
+
+
+## Alpine Garden Misguide experience
+- signs invite visitors to explore the space through app, 
+- app re-directs visitors to think about the power relations and cultural attitudes that shape rock and alpine garden design, details of the work that goes into maintaining the Alpine garden
+	- several layers to the content of the app
+
