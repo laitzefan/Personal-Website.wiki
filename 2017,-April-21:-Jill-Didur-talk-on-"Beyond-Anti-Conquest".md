@@ -56,7 +56,7 @@
 
 
 ## Q & A
-- Q (Didur's former colleague): Alpine Garden presented as an anachronistic space, intent on hiding the grooming, the maintainence, the fantasy
+- Q (Didur's former colleague, U de M): Alpine Garden presented as an anachronistic space, intent on hiding the grooming, the maintainence, the fantasy
 - A: definitely in management of and popular culture associated with gardens, the reasons many people go to public gardens are for pleasure
 	- but have also been spaces of scientific exploration
 	- now gardens need a new agenda to make them relevant: emphasis on conservation
@@ -70,3 +70,14 @@
 	- the value of the archive (and its authorship and ownership) is not accurately defined as a collaborative work between the East and West
 	- explorers reflected on their reliance upon local communities to help them find and press the plants; important for Didur to decenter the "heroic" travellers and their voice in this sense, especially when they are often celebrated in these botanical gardens
 	- pushback of the non-human: the plants like "adapt your environment to me if you want me to thrive"
+	- currently interested in urban wilds bc they are caught between ideas of the uncultivated, wild landscapes, with a focus on Indigenous plants, but what we think about in terms of the Indigenous of these spaces stops at the human
+		- she wants to push into the thinking of these spaces--and part of it is the Indigeneity of the plants
+		- make them think: how has this space been shaped by toxicity, industrialization, settler communities, how have they shaped the space botanically, culturally, politically?
+		- what would it mean to think about the space as Indigenous territory?
+	- valuing women's labour in garden spaces, Didur was interested in this pre-colonial history
+		- as well as the anthropocene: how "deep time" has been reappropriated in anthropocene discourse
+
+- Q (same person): re: media ecologies, with goal of deepening time, how does this operate in this ecological system?
+	- abandoned spaces as blank spaces that are quite lively, and awareness of these spaces could be better developed in spaces such as the Champ des Possibles
+	- environmental footprint of mobile media explored by Jason Farman and Adriana de Souza e Silva
+	- how could we integrate this into the experience of the app?
