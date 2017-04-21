@@ -39,3 +39,11 @@
 - app re-directs visitors to think about the power relations and cultural attitudes that shape rock and alpine garden design, details of the work that goes into maintaining the Alpine garden
 	- several layers to the content of the app
 - app is structured to leverage productive tension in reading and experience
+- content of app can be collected, offering users' review of material out of garden to extend their experience beyond the immediate visit
+- reading can still rely heavily on the idea of being transported to distant worlds
+	- app capitalizes on this, (Brian Greenspan:) mobilizing users' knowledge of printed literatures in a spatial way, interferring with the performance of place
+- on Andrew Piper's <i>Book was Here</i>: while the book is always somewhere and nowhere, but digital texts are always somewhere and elsewhere
+- AP: digital reading can feel like it's happening in many places at once
+
+- LM counters decontextualized experience of reading online, creating corporeal connections between what we've seen and where we've seen it
+	- becomes electronic palimpsest intent on transitive reading
