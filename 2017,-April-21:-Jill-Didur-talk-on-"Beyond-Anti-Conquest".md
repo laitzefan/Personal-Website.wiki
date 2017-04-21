@@ -1,3 +1,32 @@
 # April 21: Talk by Jill Didur
 ## "Beyond Anti-Conquest: Unearthing the Botanical Archive with Locative Archive" (Concordia University, Canada)
 
+
+##Opening Notes
+- colonial travel accounts are contradictory, as traveller asserts European hegemony at the same time they assert their nature-based innocence
+- botanic gardens as spaces without time or politics
+- encompassing critical affordances of locative media apps and goals of app, Didur looks at how LM platforms can challenge the nostalgia of botanic gardens that prompts visitors to grapple with impact of imperialism and gardening on the environment
+
+
+##Botanic Gardens and Critical Discourse
+- botanic gardens as perfect place to see how contemporary gardens affect how we think of the environment
+- Alpine Gardens: rather than attempt to sustain South and Central Asian plants in greenhouses in plcaes with cold climates, European and North American took pride in sustaining alpine and rock-based gardens, as these will thrive year-round
+- W. Robinson comments on "naturalizing the natives of countries" through creating miniature mountain landscapes
+- new garden aesthetic that was concurrent with rise in idea of the garden as a nature-preserve in scientific discourse
+- questioning anthropocentrization focused on concerning the environment in areas under North American control, thinking of issues of conservationism
+
+
+## Experiences of other botanic gardens
+- Didur considered how her research affected her experience of botanic gardens she visited, such as Royal Horticultural Society Garden in Surrey
+	- she saw no reference to how colonialism has shaped the design of such gardens
+- Garden Explorers program for children encourages visitors (esp kids) to approach the garden through a perspective of anti-conquest 
+- Didur is interested in how many spaces of colonial history have risen in self-reflection, but botanic gardens are still relatively devoid of reference to this history
+
+
+## Alpine Garden Misguide Research Questions
+- design came out of questions: how can LM resettle rather than reinforce archaic space of botanic gardens, a space that otherwise encourages tries to make it appear as if everything is growing in nature (they have a resistance to buildings, meant to look like a naturalized landscape)
+- how is research/writing about environment transformed when compared to these gardens, esp through LM?
+- how can LM be used to disrupt habitual ways of seeing/thinking about space?
+
+- on the surface, this is what museum guides (data/info linked to space)
+- this idea that didactic info is all LM can do; app moves away from transparent knowledge and towards embodied quality of the user's perception
