@@ -81,3 +81,13 @@
 	- abandoned spaces as blank spaces that are quite lively, and awareness of these spaces could be better developed in spaces such as the Champ des Possibles
 	- environmental footprint of mobile media explored by Jason Farman and Adriana de Souza e Silva
 	- how could we integrate this into the experience of the app?
+
+- Q (Michael Eberle-Sinatra): potential gamification aspect as one way to challenge what a botanical garden app is, a mixture of museum studies? A living component to gardens versus museums.
+	- LF: Well, I still think that both are still curated.
+- A: we're still thinking through this, especially how to do it politically responsibly
+	- mobile media designs could be pushed further
+	- potentially geocaching
+	- interactivity is more important than gamifying, in order to get people more engaged
+
+- Q (Cecily): GPS or Google satellite images over a ten-year period? Might be a way to bring historical value of the space that is already digital
+	- some locations will be indicated on a map, some sounds will be hidden
