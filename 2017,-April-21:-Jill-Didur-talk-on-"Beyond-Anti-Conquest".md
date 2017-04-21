@@ -1,6 +1,8 @@
 # April 21: Talk by Jill Didur
 ## "Beyond Anti-Conquest: Unearthing the Botanical Archive with Locative Archive" (Concordia University, Canada)
 
+<i>LM</i> = locative media
+
 
 ## Opening Notes
 - colonial travel accounts are contradictory, as traveller asserts European hegemony at the same time they assert their nature-based innocence
@@ -9,16 +11,16 @@
 
 ## Botanic Gardens and Critical Discourse
 - botanic gardens as perfect place to see how contemporary gardens affect how we think of the environment
-- Alpine Gardens: rather than attempt to sustain South and Central Asian plants in greenhouses in plcaes with cold climates, European and North American took pride in sustaining alpine and rock-based gardens, as these will thrive year-round
+- Alpine Gardens: rather than attempt to sustain South and Central Asian plants in greenhouses in places with cold climates, European and North American gardeners sometimes took pride in sustaining alpine and rock-based gardens, as these will thrive year-round
 - W. Robinson comments on "naturalizing the natives of countries" through creating miniature mountain landscapes
 - new garden aesthetic that was concurrent with rise in idea of the garden as a nature-preserve in scientific discourse
-- questioning anthropocentrization focused on concerning the environment in areas under North American control, thinking of issues of conservationism
+- questioning anthropocentralization focused on concerning the environment in areas under North American control, thinking of issues of conservationism
 
 
 ## Experiences of other botanic gardens
 - Didur considered how her research affected her experience of botanic gardens she visited, such as Royal Horticultural Society Garden in Surrey
 	- she saw no reference to how colonialism has shaped the design of such gardens
-- Garden Explorers program for children encourages visitors (esp kids) to approach the garden through a perspective of anti-conquest 
+- Garden Explorers program encourages visitors (esp kids) to approach the garden through a perspective of anti-conquest 
 - Didur is interested in how many spaces of colonial history have risen in self-reflection, but botanic gardens are still relatively devoid of reference to this history
 
 
@@ -36,4 +38,4 @@
 - signs invite visitors to explore the space through app, 
 - app re-directs visitors to think about the power relations and cultural attitudes that shape rock and alpine garden design, details of the work that goes into maintaining the Alpine garden
 	- several layers to the content of the app
-
+- app is structured to leverage productive tension in reading and experience
