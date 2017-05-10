@@ -96,7 +96,7 @@
 
 
 ## Martin Potter and Jonathon Louth -- "Songs from the White Building: Storytelling and the Production of Space"
-- comes out of a documentary project since 2010
+- comes out of a documentary project in development since 2010
 - Potter went from documentary work to immaterial focus
 - documentary projects previously done:
 	- bigstories.co: Potter describes the development of intimacy and community through communal exchange of work and stories
@@ -105,3 +105,22 @@
 - White Building project
 	- draws from Roberto Unger (2014) -- <i>What is Wrong with the Social Sciences Today</i>
 	- "It's not about blueprints, it's about successions; it's not architecture, it's music."
+	- <b>by building plasticity into design of architecture, enables recurring destruction ~of capitalist regime (ooh!)</b>
+
+- builds a theoretical framework through LeFebvre's spatial triad: perceived, conceived, imagined
+	- HL himself speaking to Foucauldian models of space such as the heterotopia
+		- Potter mentions LeFebrvre's conception of heterotopias (distinguished through David Harvey in <i>Rebel Cities</i>)
+		- a utopian reimagining
+	- thinking of the value of thinking of utopias in spatial design
+- Potter describes Unger's method, unlike LeFebvre's, as an anti-necessitarian social theory
+
+
+- exploration of Cambodian white building: in order to address urban problem of people coming from provinces into cities, needed to provide social housing
+	- briefly refers to the white building as clean and pure, then describes the economic organization (segregration?) of the city
+	- <b>LF</b>: really paints a picture of the social atmosphere of this city from an aerial view; maybe a geolocative project here
+
+- from ths 70s through to Khmer Rouge and current desolation, there have been multiple creative interventions of the white building
+	- have set up many public space shows and events: gallery space, library and archive room, festivals
+	- over a period of eight years, white building has remediated itself
+	- communities organizing itself to run different events
+	- online archive: www.whitebuilding.org
