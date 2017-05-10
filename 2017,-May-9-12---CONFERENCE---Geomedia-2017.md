@@ -165,7 +165,7 @@
 <hr />
 
 
-## Plenary Panel: "Geographies of News"
+## PLENARY PANEL: "Geographies of News"
 ### Chair: Henrik Ömebring
 
 ## Julie Firmstone (University of Leeds, UK)
@@ -174,3 +174,16 @@
 	- "not a sexy topic" (Klies Nielsen, 2015)
 - examines how "crisis" rhetoric is a useful tool to sharpen practices and democratic value of local journalism and news
 
+### Exploration of changes in local news
+1. Organizational structures
+	- local news as less local: results in daily to weekly publications and closure of many local newspapers
+	- consequences for: plurality, diversity, quality, localness?
+	- emerging sources of news, esp. digital news sources: 300 in UK, 438 in USA, 350 in Netherlands
+ 		-  hyperlocal/sublocal news might better serve a small neighbourhood
+
+ 2. Journalistic roles
+ 	- decline in informational role and watchdog role
+ 	- increased sensationalism, campaign role (ways to connect and engage with public through dramatization, anger, "standing out"), and representation of the public
+ 	- reliance on social media for news; but in this sense, excludes those who don't participate digitally--becomes a kind of (source?) "upscale democracy"
+
+ 3. Audience consumption practices
