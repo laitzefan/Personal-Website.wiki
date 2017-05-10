@@ -3,7 +3,7 @@
 <b>LF</b> = side note by Lai-Tze Fan
 
 
-# Geomedia 2017: In Between Spaces
+# Geomedia 2017: Spaces of the In-Between
 ### <i>Karlstad, Sweden</i>
 
 <img src="http://geomedia.se/conference/2017/wp-content/uploads/2016/05/logo_2017_new.png">
