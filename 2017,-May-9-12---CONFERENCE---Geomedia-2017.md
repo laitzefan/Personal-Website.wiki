@@ -159,3 +159,11 @@
 	- active engagement with heritage, bring info to the public domain
 - storytelling and mapping represent the complex layering of historic urban landscapes re: what the UNESCO recommendation tries to achieve
 
+
+<hr />
+
+
+# Plenary Panel: "Geographies of News"
+## Speakers: Julie Firmstone (University of Leeds, UK), Lars Nyre (University of Bergen, Norway), Nikki Usher (George Washington Uni, USA), Matthew Weber (School of Comm and Info, Rutgers University, USA)
+## Chair: Henrik Ömebring
+
