@@ -1,5 +1,4 @@
-# <b><i>Please check back regularly, as I will be updating these notes in real time</b></i>
-
+# <i>* Please check back regularly, as I will be updating these notes in real time* </i>
 
 
 # Geomedia 2017: In Between Spaces
