@@ -12,7 +12,7 @@
 
 # Wednesday, May 10: DAY 1
 
-## Keynote 1: Gillian Rose
+## KEYNOTE 1: Gillian Rose
 ## "Visualising the Smart City" (The Open University, UK)
 
 ### On the digital image
@@ -105,7 +105,7 @@
 	- bigstories.co: Potter describes the development of intimacy and community through communal exchange of work and stories
 	- Island Connect: reconciliation project through digital storytelling
 
-- White Building project
+### White Building project
 	- draws from Roberto Unger (2014) -- <i>What is Wrong with the Social Sciences Today</i>
 	- "It's not about blueprints, it's about successions; it's not architecture, it's music."
 	- <b>by building plasticity into design of architecture, enables recurring destruction ~of capitalist regime (ooh!)</b>
@@ -117,7 +117,8 @@
 	- thinking of the value of thinking of utopias in spatial design
 - Potter describes Unger's method, unlike LeFebvre's, as an anti-necessitarian social theory
 
-- exploration of Cambodian white building: in order to address urban problem of people coming from provinces into cities, needed to provide social housing
+### Exploration of Cambodian white building
+- in order to address urban problem of people coming from provinces into cities, needed to provide social housing
 	- briefly refers to the white building as clean and pure, then describes the economic organization (segregration?) of the city
 	- <b>LF</b>: really paints a picture of the social atmosphere of this city from an aerial view; maybe a geolocative project here
 
@@ -158,9 +159,9 @@
 	- e.g. online participatory heritage practices
 	- invite audiences to contribute their own memories, tagging spaces--crowdsourced activities
 
-- Storytelling
-	- using social media for narrating the "layers of lived experience" (Cauchi-Santoro 2016)
-	- active engagement with heritage, bring info to the public domain
+### Storytelling
+- using social media for narrating the "layers of lived experience" (Cauchi-Santoro 2016)
+- active engagement with heritage, bring info to the public domain
 - storytelling and mapping represent the complex layering of historic urban landscapes re: what the UNESCO recommendation tries to achieve
 
 
@@ -224,4 +225,43 @@ Conclusion: "Locative journalism is a futile endeavour."
 	- journalists want this to be time-relevant; actuality news
 
 
-## Nikki Usher: on data vis and the recent US election (George Washington Uni, USA)
+## Nikki Usher: on data visualization of the DC Beltway and the idea of elitism in Beltway journalism (George Washington Uni, USA)
+- data visualizations of red/blue dispersion in the USA: red seems to dominate but in these visualizations of red counties, only about 22 million people
+- the narrative that Trump won because of rural voters doesn't make sense
+
+- Usher looks at the Washington DC Beltway: to be eligible for Congress journalism, one must live within the Beltway, where the real estate is 44% more expensive than living just outside of the beltway
+	- so: is Beltway elitism a real thing?
+	- what is a "beltway story"?
+
+- methodology: interviews with regional reporters, big data analysis of Senate Committee & Correspondence list using Twitter (lists political journalists in Washington), and LinkedIn analysis (how long have people been in Washington, have they gone to elite schools?)
+	- some of these journalists are the best and brightest of young journalists, but they lack historical perspective
+	- and the ones who come from elsewhere (most of them!) lack local familiarity
+
+
+## Matthew Weber -- "Space and Place: The Fallacy of Online Local News" (School of Comm and Info, Rutgers University, USA)
+@docmattweber
+- hyperlocal news is not profitable
+- hyperlocal media operations are "geographically-based, community-oriented, original-news-reporting organizations indigenous to the web and intended to fill perceived gaps in coverage of an issue or region and to promote civic engagement"
+
+- GDELT maps journalism across the globe: and clearly favours the West
+- archive.org : "Internet Archive is a non-profit library of millions of free books, movies, software, music, websites, and more"
+	- good tool to look at how online content has changed over time
+
+- power of archived web content: screen grab from Donald Trump's website
+	- nothing about press releases, but they disappeared
+	- Internet Archive has the press releases, including one from Dec 7, 2015: "Statement on Preventing Muslim Immigration"
+	- a great way to view and understand what existed online even if that content changed or was deleted
+
+- Weber looks at the metadata level for easier analysis; much smaller scale (50 or 60x smaller in computing power)
+- via Internet Archive, analyzing early news history of the web
+	- much shorter stories over history
+	- hyperlocal news is not necessarily local in content; proposes meso-local news?
+
+
+
+<hr />
+<hr />
+
+
+
+# Thursday, May 11: DAY 2
