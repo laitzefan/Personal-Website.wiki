@@ -170,7 +170,7 @@
 ## PLENARY PANEL: "Geographies of News"
 ### Chair: Henrik Ömebring
 
-## Julie Firmstone (University of Leeds, UK)
+## Julie Firmstone -- on local news (University of Leeds, UK)
 - news bound with geographies; newsworthiness tied up with ideas of proximity and local relevance; boundedness of space
 - narrative of local journalism in crisis in academia, industry, and policy making
 	- "not a sexy topic" (Klies Nielsen, 2015)
@@ -222,3 +222,6 @@
 Conclusion: "Locative journalism is a futile endeavour."
 	- esp. bc journalists themselves were unenthusiastic
 	- journalists want this to be time-relevant; actuality news
+
+
+## Nikki Usher: on data vis and the recent US election (George Washington Uni, USA)
