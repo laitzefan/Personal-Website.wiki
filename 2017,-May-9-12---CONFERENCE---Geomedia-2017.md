@@ -6,6 +6,8 @@
 # Geomedia 2017: In Between Spaces
 ### <i>Karlstad, Sweden</i>
 
+<img src="http://geomedia.se/conference/2017/wp-content/uploads/2016/05/logo_2017_new.png">
+
 <hr />
 
 # Wednesday, May 10: DAY 1
