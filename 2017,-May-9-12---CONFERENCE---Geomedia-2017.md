@@ -115,7 +115,6 @@
 	- thinking of the value of thinking of utopias in spatial design
 - Potter describes Unger's method, unlike LeFebvre's, as an anti-necessitarian social theory
 
-
 - exploration of Cambodian white building: in order to address urban problem of people coming from provinces into cities, needed to provide social housing
 	- briefly refers to the white building as clean and pure, then describes the economic organization (segregration?) of the city
 	- <b>LF</b>: really paints a picture of the social atmosphere of this city from an aerial view; maybe a geolocative project here
@@ -125,3 +124,38 @@
 	- over a period of eight years, white building has remediated itself
 	- communities organizing itself to run different events
 	- online archive: www.whitebuilding.org
+
+
+## Tindra Thor -- "Urban Hacks -- Exploring Graffiti as Disruptive Urban Communication"
+- graffiti artists look at spaces that people seldom look at and make them their own
+	- see the unseeable spaces
+- looking for marks in the city of people and how she could interact with them
+- she saw a tree with a Christmas ornament and added to another ornament next to it; later, someone added a stuffed heart that says "I love you"
+
+- looking at spatial hactivism from the perspective of autonomous Marxist framework that has connections to graffiti and street art
+- What is graffiti? Writing graffiti as a subversion of the hegemonic imagining of what the city should look like
+	- a politically communicative act
+- What is hactivism? Expanding from technological placement to analogue and urban environment
+	- carries idea of freedom re: tech skills and open source
+	- source (?): "blowing apart of depressive structures"; a hack is about outsmarting something
+- hackers (build things) vs. crackers (destroy things)
+
+<b>LF</b>: question of exclusivity of hacking and the exclusivity of graffiti circles: to belong, to have a personalized tag, to recognize other tags
+	- what do you think about the mass-popularization of political graffiti through people like Banksy?
+
+
+## Arno van der Hoeven -- "Historic Urban Landscapes on Social Media: A Participatory Approach to Urban Heritage"
+- examines UNESCO's Historical Urban Landscapes project, their recommendations for integrating heritage preservation and urban planning
+- this project looks at how it's possible to reconcile hertiage and urban planning
+	- for example, how to give new uses to historical buildings
+- it also encourages the use of info and comm tech to documen, understand and present the complex layering of urban areas
+
+- van der Hoeven's Q: how can heritage practices on social media address some of these issues?
+	- e.g. online participatory heritage practices
+	- invite audiences to contribute their own memories, tagging spaces--crowdsourced activities
+
+- Storytelling
+	- using social media for narrating the "layers of lived experience" (Cauchi-Santoro 2016)
+	- active engagement with heritage, bring info to the public domain
+- storytelling and mapping represent the complex layering of historic urban landscapes re: what the UNESCO recommendation tries to achieve
+
