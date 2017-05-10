@@ -189,3 +189,8 @@
  	- reliance on social media for news; but in this sense, excludes those who don't participate digitally--becomes a kind of (source?) "upscale democracy"
 
  3. Audience consumption practices
+ 	- in viewing local news as part of a media ecology, must consider local news from the perspective of the audience
+ 	- Chris Anderson: "news ecosystem is the entire ensemble"
+ 		- must take a non-media centric view
+ 		- should consider local authorities and other local actors
+ 	- a media ecology approach should evaluate changes through audience conversation and research
