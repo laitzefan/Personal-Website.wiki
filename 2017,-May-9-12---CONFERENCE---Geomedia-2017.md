@@ -1,6 +1,7 @@
-## <i>*Please check back regularly, as I will be updating these notes in real time*</i></font>
+## <i>* Please check back regularly, as I will be updating these notes in real time* </i>
 
 <b>LF</b> = side note by Lai-Tze Fan
+
 
 # Geomedia 2017: In Between Spaces
 ### <i>Karlstad, Sweden</i>
@@ -9,7 +10,7 @@
 
 # Wednesday, May 10: DAY 1
 
-# Keynote 1: Gillian Rose
+## Keynote 1: Gillian Rose
 ## "Visualising the Smart City" (The Open University, UK)
 
 ### On the digital image
@@ -25,7 +26,7 @@
 - the smart city "uses data to run itself better"
 
 - Rose did a study (close reading) of promotional videos of smart cities that she found on YouTube
-	- e.g. "Citeos: Te City with a Smile!" (Vinci energies)
+	- e.g. "Citeos: The City with a Smile!" (Vinci energies)
 	- aimed at authoritative audiences (e.g. policy makers) that in the UK need to be forward looking but also need to save money
 	- 80% of cities in Europe claim to have a smart city plan underway
 	- questions of what kinds of people get represented
@@ -80,13 +81,12 @@
 
 - Q: James North: utopian thinking of smart cities; any value of looking backwards to descriptions or ideas of "high tech" cities in the past?
 	- <b>LF</b>: hrm...is smart relative? Like modernity as a relative high tech and smart.
-- A: 
-
 
 
 <hr />
 
-# PANEL: Urban Communication and Social Power
+
+## PANEL: Urban Communication and Social Power
 
 ## André Jansson and Maja Klausen -- "The Spreadable City: Urban Exploration and Connective Media"
 - talk emerges from <i>Handbook of Emergent 21st C Cities</i>
@@ -143,6 +143,8 @@
 <b>LF</b>: question of exclusivity of hacking and the exclusivity of graffiti circles: to belong, to have a personalized tag, to recognize other tags
 	- what do you think about the mass-popularization of political graffiti through people like Banksy?
 
+<b>LF:</b> hactivism is often about erasure, not addition. Really, hactivism should be about destruction: Alan Liu thinks about hactivist art as objects that are made, singular, significant, and then destroyed. How do you negotiate absence with added presence? How does attention factor in with this negotiation?
+
 
 ## Arno van der Hoeven -- "Historic Urban Landscapes on Social Media: A Participatory Approach to Urban Heritage"
 - examines UNESCO's Historical Urban Landscapes project, their recommendations for integrating heritage preservation and urban planning
@@ -163,7 +165,8 @@
 <hr />
 
 
-# Plenary Panel: "Geographies of News"
-## Speakers: Julie Firmstone (University of Leeds, UK), Lars Nyre (University of Bergen, Norway), Nikki Usher (George Washington Uni, USA), Matthew Weber (School of Comm and Info, Rutgers University, USA)
-## Chair: Henrik Ömebring
+## Plenary Panel: "Geographies of News"
+### Speakers: Julie Firmstone (University of Leeds, UK), Lars Nyre (University of Bergen, Norway), Nikki Usher (George Washington Uni, USA), Matthew Weber (School of Comm and Info, Rutgers University, USA)
+### Chair: Henrik Ömebring
+
 
