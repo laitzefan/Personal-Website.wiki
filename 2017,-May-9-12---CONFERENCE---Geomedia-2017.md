@@ -194,3 +194,31 @@
  		- must take a non-media centric view
  		- should consider local authorities and other local actors
  	- a media ecology approach should evaluate changes through audience conversation and research
+
+
+## Lars Nyre -- "Making Media Prototypes to Explore Media Journalism" (University of Bergen, Norway)
+- chronology of different prototypes for locative journalism on mobile media: LocaNews, PediaCloud, Amplifon, NewsCloud, Auditor
+	- some based on sound and some on text
+	- this talk will address two of these media types: LocaNews and NewsCloud
+- collaborative basis to developing these prototypes:
+	- collaborative team needed: info science perspective (agile, scrum), user interface design (interaction design), media scholar to explore domains, critical analysis based on interviews and qualitative interpretation
+
+### Medium 1: LocaNews
+- local news app for the mobile phone at Extreme Sports Festival, Voss, 2009
+- <i>three proximity zones with different news copies for each zone: over 500m away (town), 100-500m (neighbourhood), 0-100m (here)</i>
+	- zoom-in stories: for people who were more interested in visiting the place
+- difficult for journalist students to write news stories according to location (space) and not actuality (time)
+- used the app LocaReader, which users found intuitive
+- <i>problem of pitching this to anybody: the more local the story is, the lower the threshold of relevance, but the size of the audience is also lower</i>
+
+### Medium 2: NewsCloud
+- located in London April 2014 and Bergen June 2016
+- word cloud displays drew words from articles were all written on Wikipedia or Bergens regional newspaper
+- again, journalists were more concerned with temporal actuality than with geographical location
+	- marketing personell were way more enthusiastic to commercializing this: automatized advertisement
+- similiar to LocaNews, aspect of CONTINGENCY: readers found interesting content by accident through "sideways search" and "serendipity"
+- word clouds as just as useful for drawing out news info as live maps
+
+Conclusion: "Locative journalism is a futile endeavour."
+	- esp. bc journalists themselves were unenthusiastic
+	- journalists want this to be time-relevant; actuality news
