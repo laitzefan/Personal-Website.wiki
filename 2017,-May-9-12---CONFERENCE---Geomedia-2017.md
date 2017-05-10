@@ -89,6 +89,19 @@
 
 ## André Jansson and Maja Klausen -- "The Spreadable City: Urban Exploration and Connective Media"
 - talk emerges from <i>Handbook of Emergent 21st C Cities</i>
-
 - drawing from Henri LeFebvre (1974) -- urban space should be conceived of as a contested and multilayered social space
+- exploration in terms of counter-hegemony, relative to searches for authenticity and autonomy
+- negotiation between visiting abandoned spaces and representing them (esp through spreadable media and through cultural capital)
+- Jansson and Klausen asking: how do spreadable media contribute to "porosity" and internal differentiation of cultural fields?
 
+
+## Martin Potter and Jonathon Louth -- "Songs from the White Building: Storytelling and the Production of Space"
+- comes out of a documentary project since 2010
+- Potter went from documentary work to immaterial focus
+- documentary projects previously done:
+	- bigstories.co: Potter describes the development of intimacy and community through communal exchange of work and stories
+	- Island Connect: reconciliation project through digital storytelling
+
+- White Building project
+	- draws from Roberto Unger (2014) -- <i>What is Wrong with the Social Sciences Today</i>
+	- "It's not about blueprints, it's about successions; it's not architecture, it's music."
