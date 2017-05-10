@@ -106,9 +106,9 @@
 	- Island Connect: reconciliation project through digital storytelling
 
 ### White Building project
-	- draws from Roberto Unger (2014) -- <i>What is Wrong with the Social Sciences Today</i>
-	- "It's not about blueprints, it's about successions; it's not architecture, it's music."
-	- <b>by building plasticity into design of architecture, enables recurring destruction ~of capitalist regime (ooh!)</b>
+- draws from Roberto Unger (2014) -- <i>What is Wrong with the Social Sciences Today</i>
+- "It's not about blueprints, it's about successions; it's not architecture, it's music."
+- <b>by building plasticity into design of architecture, enables recurring destruction of capitalist regime (ooh!)</b>
 
 - builds a theoretical framework through LeFebvre's spatial triad: perceived, conceived, imagined
 	- HL himself speaking to Foucauldian models of space such as the heterotopia
@@ -122,7 +122,7 @@
 	- briefly refers to the white building as clean and pure, then describes the economic organization (segregration?) of the city
 	- <b>LF</b>: really paints a picture of the social atmosphere of this city from an aerial view; maybe a geolocative project here
 
-- from ths 70s through to Khmer Rouge and current desolation, there have been multiple creative interventions of the white building
+- from the 70s through to Khmer Rouge and current desolation, there have been multiple creative interventions of the white building
 	- have set up many public space shows and events: gallery space, library and archive room, festivals
 	- over a period of eight years, white building has remediated itself
 	- communities organizing itself to run different events
@@ -265,3 +265,5 @@ Conclusion: "Locative journalism is a futile endeavour."
 
 
 # Thursday, May 11: DAY 2
+
+
