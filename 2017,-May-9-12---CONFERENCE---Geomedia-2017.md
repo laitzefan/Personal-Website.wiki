@@ -166,7 +166,11 @@
 
 
 ## Plenary Panel: "Geographies of News"
-### Speakers: Julie Firmstone (University of Leeds, UK), Lars Nyre (University of Bergen, Norway), Nikki Usher (George Washington Uni, USA), Matthew Weber (School of Comm and Info, Rutgers University, USA)
 ### Chair: Henrik Ömebring
 
+## Julie Firmstone (University of Leeds, UK)
+- news bound with geographies; newsworthiness tied up with ideas of proximity and local relevance; boundedness of space
+- narrative of local journalism in crisis in academia, industry, and policy making
+	- "not a sexy topic" (Klies Nielsen, 2015)
+- examines how "crisis" rhetoric is a useful tool to sharpen practices and democratic value of local journalism and news
 
