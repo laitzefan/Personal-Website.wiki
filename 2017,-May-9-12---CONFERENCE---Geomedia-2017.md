@@ -378,6 +378,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 ## PANEL: Place and Space: Chinese Cities in Digital Practices
 
 ## Sun Wei - "Knitting a 'Chinese Knot' of Urban Places: Urban Communication as Localism -- A Study on the Space of Shanghai's 'Sinan Mansion'"
+
 ### Research Questions
 - how tech generate a novel sense of place, characterized by the practices of 'nodal subjectivity,' flowing mosaic space and multiple timelines
 - "global sense of place"
@@ -385,4 +386,38 @@ Conclusion: "Locative journalism is a futile endeavour."
 - metaphorical comparison of Sinan Mansion to the meaning and implication of a Chinese Knot
 - Sinan Mansion in Shanghai is a local landmark
 	- in Luwan, a formerly French concession area--a district that serves as a symbol of Shanghai's cosmopolitanism in the mobile globalization era
-- considers the value of locals in the Luwan region, their lifestyle hybridizing Western and Oriental cultures
+- Wei considers the value of locals in the Luwan region, their lifestyle hybridizing Western and Oriental cultures
+- local place identity is built on the ideal of "the classical old Shanghai," which knits together aspects of history and culture
+- municipal government draws from the French consession era to "re-globalize" Shanghai in the ways that it has previously been thought
+	- Shanghai isn't compared to Beijing or Xian, but Paris or New York
+	- emphasizing idea that "Shanghai belongs to the world"
+
+### Use of WeChat account of Sinan Mansion
+- account shows the weaving of history, geographical factors, and interactions in virtual-cyberspace
+	- realistic activities and cultural imaginations are stressed--combo of present practices and French culture/history
+- Sinan is open to the public and offers a QR code-based tour with several routes
+- Wei argues that the line between virtual and material fades out
+
+- frequent branding of Sinan as pinnacle of Chinese cosmopolitanism or globalized culture (?)
+	- the local residents disagree because of poor living experience--e.g. bad plumbing
+
+- Chinese knot metaphor: Sinan is a node linking China to the global network
+	- but through co-presence of these intricacies, comparable to a knot rather than node
+
+## Xie Jing - "Community Cartography: How Mobile Interfaces Generate Senses of Connectivity and Implacement"
+- mobile interfaces as a method for locals to recognize and memorize community
+
+### Mobility and sense of community
+- transportation and info tech create vast mobility
+- new mobility results in a new sense of community
+	- mobility and settlement are no longer opposites, but as counterparts
+- existing abstract system and mediation of connecting people in modern society; using imagination provided by mass media and standardized technologies
+- but the new practice of community includes things like: city pedestrian, bike sharing, and mobile apps by newspapers
+
+- Xie is interested in how people depict themselves in the city as examined through Weibo (China's Twitter)
+- also interested in the production of content of newspaper mobile apps by community directors and residents rather than journalists
+
+- bodily-spatial relationships have changed: "more sufficient bodily-spatial completeness" "because we understand more about where we are, where we are going, and what we are doing"
+	- sense of assimilation, orientation, and safety via wider and more historical contexts
+
+- discusses "Mapping Yiwu City by your Running" on WeChat as a collaborative project where people create patterns on maps by running them out
