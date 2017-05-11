@@ -279,6 +279,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 - dynamics among public/private, strange/familiar
 - ethnographic research in locative media
 
+
 ### The modern metropolis: encounters with anonymous strangers
 - urban public places have a different expectation of behaviour
 - contrasts with the ideal-typical village
@@ -290,6 +291,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 - the phenomenon of discovering others on screen, so that strangers are not anonymous anymore, but <i>psuedonymous strangers</i>
 	- personal info is given and so they are not really "strangers" anymore
 - games (Mogi, Ingress, Dragonquest 9), social networks (Foursquare), dating apps (Tinder), car sharing (Uber)
+
 
 ### 1. Revisiting Georges Perec's <i>Attempt at Exhausting a Place in Paris</i> (1974)
 - sat for three days in Paris café and tried to describe all things around him
@@ -306,3 +308,18 @@ Conclusion: "Locative journalism is a futile endeavour."
 - if you do the same with connected users, you also see places through repetition
 - with Foursquare, people were creating places (lists of places) through checking in
 	- "repackaged" places in Foursquare's list interface
+
+- Perec describes passer-bys: descriptors for anonymous strangers in public places seen from an anonymous onlooker perspective (except for a celebrity and a familiar stranger)
+- and there are repeated encounters with some people (who are either strangers or socially connected)
+	- <i>with Foursquare, these are not people to be seen, but clicked upon</i>
+	- strangers with available personal info (profiles and history)
+	- cannot be described within the frame of the passing anonymous stranger
+
+<i>- so: the onlooker stance, which is central to Perec, cannot be sustained completely when dealing with locative aware relations</i>
+
+
+### 2. Encounters wih "Psuedonymous" Strangers in the Location-Augmented Metropolis
+
+
+
+
