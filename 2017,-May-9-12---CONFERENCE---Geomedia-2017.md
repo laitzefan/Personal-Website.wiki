@@ -344,3 +344,29 @@ Conclusion: "Locative journalism is a futile endeavour."
 	- co-experienced as mobile bodies
 
 
+### 3. The Stalker: A Deviant Figure in the Metropolis
+- what makes the stalker scary is that they threaten the boundary between urban public spaces (where he comes from) and private spaces (where he trespasses)
+	- they are a deviant that is a resident of the metropolis
+	- in most cases, protected by anonymity and invisibility of the public space
+- if an encounter happens, often leads to aggression and violence
+
+- the "connected stalker" is not invisible, but detectable as a pseudonymous stranger
+	- detected in the vicinity of the home, not necessarily in a private place
+	- difficult to discriminate between legitimate occupation of public place and trespassing
+	- threatening because of their silence; taken as a refusal to acknowledge mutual proximity
+
+- also possible: new forms of solidarity and care based on location awareness
+	- one example of stalking through Mogi, two friends are 1000 miles away watch out for each other
+	- fits into arguments regarding <i>liquid surveillance</i> (Lyon and Bauman 2013)
+
+
+### Conclusion
+- city of (anonymous) strangers --> connected city of (psuedonymous) strangers
+- destabilizes and reshapes figures which are typical in the metropolis: the onlooker and the stalker
+- would be interesting to look at the figure of the flaneur
+- reframes the organization of chance encounters between strangers in pblic places
+- explores the potential of technologies which are there and developing
+	- weak digital privacy laws, strong neoliberalist politics
+- implications regarding:
+	- urban planning: developing individualized urban planning
+	- political theory: severing the link between urban public spaces and the democratic order inherited from modernity***
