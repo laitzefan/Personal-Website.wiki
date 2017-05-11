@@ -318,8 +318,29 @@ Conclusion: "Locative journalism is a futile endeavour."
 <i>- so: the onlooker stance, which is central to Perec, cannot be sustained completely when dealing with locative aware relations</i>
 
 
-### 2. Encounters wih "Psuedonymous" Strangers in the Location-Augmented Metropolis
+### 2. Encounters with "Psuedonymous" Strangers in the Location-Augmented Metropolis
+- special case of encounters with strangers: meeting people we have never met but about whom we have prior knowledge
+	- e.g. being told to go see X and Y for something (like a hairdresser); psuedonymous stranger
+- compare with encounters with virtual acquaintances and the development of a digital service economy
+	- peer to peer platforms and social network applications
+	- increasing opportunities for virtual acquaintance encounters
+- this is a trend that is reinforced with the move from computers to mobile devices
 
+- mobile locative media banalize chance encounters with virtual acquaintances and pseudonymous strangers
+- Case 1: chance encounter through Foursquare: a stranger came up to someone and asked if they were the [name] who had been interacting with them on Foursquare, and they spent an afternoon together
+	- characteristic pattern: discover mutual proximity, build on this to initiate face to face encounter (Licoppe and Inada 2010), managing the identification recognition of the pseudonymous other
+- Case 2: Grindr "multiplex" encounter in a bar
+	- juxtaposition of "open and friendly" Grindr profile versus scowly and unfriendly person in real life
+	- encounter that mixes face-to-face encounter and mediated interaction
+	- a multiplexity of communication channels
 
+### Mobile locative media and future urban mobilities and socialities
+- should locative media become pervasive?
+- the default expectation that a person one gets near to would be a "pseudonymous stranger"
+- Licoppe examines <i>Black Mirror</i>, a TV show depicting dystopian future in which people are connected as familiar strangers
+	- <b>LF</b>: show satirically depicts lack of eye contact
+	- initiating topics in encounters with strangers, using safe topics and relying on available shared context as a reservoir of relevant topics
+	- in a connected world, info available on screen personal data, the form and content of which is shaped by design
+	- co-experienced as mobile bodies
 
 
