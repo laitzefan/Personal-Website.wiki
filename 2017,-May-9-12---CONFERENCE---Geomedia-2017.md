@@ -557,3 +557,51 @@ Conclusion: "Locative journalism is a futile endeavour."
 	- Benjaminian understanding of space; how these roots are mobilized in specific locations in any given moment
 
 
+## Joshua Synenko -- "Play, Preservation and the User-oriented City: Navigating (through) Flusser’s Technical Image"
+- geomedia's large impact on aesthetics, politics, history, and knowledge
+- revisits Flusser to ask: what does it mean to envision as a solitary memory practice?
+- negotiates different literature perspectives of geomedia and its affordances and limitations
+	- so: geospatial interfaces challenge our indiv and collective identification with space
+- urban computing design aimed at situating human control
+	- UC designers and collective users are equally concerned with collective memory approach
+
+- collective memory explored through: interrogation of sites, politics, experiences, and technologies
+- Jason Farman argues that pervasive computing challenges the expectations of the downfalls (?) of computing, such as presence, action, communication, and memory
+
+### Flusser's "imaged world"
+- Synenko examines Flusser's imaged world as an epistemic and ontological intervention
+- for Flusser, the image establishes distance from the concrete world
+	- tech images are programmed as opposed to being apprehended
+- Flusser: "The apparatus does as the photographer desires, but the photographer can only desire what the apparatus can do."
+- maybe expand how we think of memory to encompass Flusser's envisioning, address subjectivity at the heart of collective memory
+
+
+## Mark Terry: "Contemporary Treatments of Actuality: Digital and Spatial Turns to Social Change"
+- issues of authenticity and being "truthful" in documentary filmmaking; and "whose voice appears"
+- but contemporary advances in digital domain and with multilinear doc, changes these kinds of expectations
+- mentions Lev Manovich's syntagmatic and paradigmatic organization of content in databases (versus narratives)
+	- paradigmatic content as the imagined (associated in theory)
+
+### Youth Climate Report
+- created through Fusion software
+- 250 film units on a GIS map; each is a standalone documentary produced by a student addressing various climate change aspects
+	- but lots of content formed through student interaction--<i>"hidden data discovered in the spaces in between"</i>
+	- like data formed through spatial analysis
+
+- project goals:
+	- visual data delivery system of new climate research around the world
+	- oops, missed one ):
+	- provide voice for global scientific community
+
+- UN delegates and negotiators have a better understanding of the scientific data that they would otherwise only see numerically and on paper
+- Youth Climate Report connects what scentists talk about with images and more information
+
+- nonlinear web create possibilities and obstacles for documentarians and viewers
+	- "important that viewers do not have too many options available"
+	- but the multilinear documentary is often about these options
+- with the idea that choices disrupt the "flow" of documentaries, Terry has separated the interruptive metadata from the individual videos
+
+### Virtual Reality approach
+- new project that depicts ice shell collapse in <i>Antarctica in the Winter</i>
+- DEM photography used to take GPS satellite image of the snow as it is in Antarctica and mapped into the VR project
+
