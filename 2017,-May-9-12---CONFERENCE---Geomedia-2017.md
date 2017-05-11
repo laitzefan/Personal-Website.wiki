@@ -276,3 +276,33 @@ Conclusion: "Locative journalism is a futile endeavour."
 ## KEYNOTE 2: Christian Licoppe
 ## "Mobilities and Urban Encounters in Public Places in the Age of Locative Media" (Telecom Paristech, France)
 
+- dynamics among public/private, strange/familiar
+- ethnographic research in locative media
+
+### The modern metropolis: encounters with anonymous strangers
+- urban public places have a different expectation of behaviour
+- contrasts with the ideal-typical village
+- urban spaces as fluxes of equivalent entities
+- the notion of onlooking is something central; characteristic participation status in urban public places
+	- chance meeting with acquaintances projects expectation of mutual acknowledgement and a conversation
+
+- Licoppe contrasts urban stranger encounters to location aware mobile applications
+- the phenomenon of discovering others on screen, so that strangers are not anonymous anymore, but <i>psuedonymous strangers</i>
+	- personal info is given and so they are not really "strangers" anymore
+- games (Mogi, Ingress, Dragonquest 9), social networks (Foursquare), dating apps (Tinder), car sharing (Uber)
+
+###1. Revisiting Georges Perec's <i>Attempt at Exhausting a Place in Paris</i> (1974)
+- sat for three days in Paris café and tried to describe all things around him
+- then switched to described "the rest":
+	- "that which is generally not taken note of, that which is not noticed, that which has no importance: what happens when nothing happens other than the weather, people, cars and clouds" (Perec 2010: 3)
+	- Perec as an onlooker
+
+- Licoppe replicates and extends Perec's project through ethnographic study of Foursquare
+	- looking not only at the kind of things that could only become apparent to connected onlookers
+	- but also that which would require to step out of Perec's frame of participation in urban public places
+	- there are some things that don't fit or make sense in the Parisian looking stance
+
+- Perec describes what is visible around him to his naked eye, based on common sense categorization with lists that any passer-by would recognize
+- if you do the same with connected users, you also see places through repetition
+- with Foursquare, people were creating places (lists of places) through checking in
+	- "repackaged" places in Foursquare's list interface
