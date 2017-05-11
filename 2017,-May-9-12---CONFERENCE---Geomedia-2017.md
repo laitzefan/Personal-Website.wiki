@@ -404,6 +404,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 - Chinese knot metaphor: Sinan is a node linking China to the global network
 	- but through co-presence of these intricacies, comparable to a knot rather than node
 
+
 ## Xie Jing - "Community Cartography: How Mobile Interfaces Generate Senses of Connectivity and Implacement"
 - mobile interfaces as a method for locals to recognize and memorize community
 
@@ -421,3 +422,138 @@ Conclusion: "Locative journalism is a futile endeavour."
 	- sense of assimilation, orientation, and safety via wider and more historical contexts
 
 - discusses "Mapping Yiwu City by your Running" on WeChat as a collaborative project where people create patterns on maps by running them out
+
+
+## Zhao Min & Lu Ye - "Lawn Music Festivals as Landscape and Public Life in Cosmopolitanism"
+### Shanghai's 2040 Plan
+- the imagination of cultural space in government-led top-down urban regeneration/renewal in Shanghai
+	- striving for excellence in "global city" idea
+	- "Shanghai 2040" plan of innovation, humanities, green
+- Shanghai's mayor Han Zheng described the ideal future Shanghai: the building could be read, the streets are easy to walk around, and the city should be culturally warm 
+- similar Western models: London Canary Wharf, Oslo's Fjord, and Paris' Le Marais
+
+- interested in public parks, summer festivals, and Old Town restoration
+- have re-opened the Dai Shi Jei (Big World) building, where there used to be many performances in 1930s Shanghai
+
+### Case Study: Strawberry Music Festival 2017
+- background: the music festival is a new thing in China
+- the lawn music festival is less than 20-years-old in China
+	- the first one was the Midi Music Festival in 2000, focusing on underground rock music
+	- youths called this "China's Woodstock"
+	- grew very fast: Midi 2004 in Beijing: 4 days, 45 rock bands, 80k viewers
+	- in 2007, 24 lawn music festivals in China; 2012 -- 89, 2014 -- 148
+
+- Strawberry supported by music company MODERNSKY
+	- <i>expanding to Hong Kong **********</i>
+	- this is more mainstream, not underground rock
+	- strawberry connotes ideas of "spring, romantic, love" unlike underground rock (<b>LF</b>: rebellion??)
+- everyone attending is under 50-year-olds, especially girls 18-20 years
+
+- spatial structure: open space suggesting welcome, watching each other and the screen
+- deliberate attendance for girls to watch each other and overdress as much as possible
+	- sharing on social media to get across the idea that they are cool bc they participated in this
+	- <b>LF</b>: reminds me of Coachella and Instagram culture
+	- <b>LF Q </b>: do you think these things are determinist if they develop separately? Or is it not really separate when Chinese pop culture adopts and adapts their own digital versions: Weibo, WeChat, now Strawberry
+
+### Conclusion
+- new landmark for young culture in Shanghai
+	- arguably a mix of commercialism and independence of personality
+- "if you give them this space, they will do something for themselves"
+	- the government thinks Midi is dangerous, whereas Strawberry is "safe" and "soft"
+
+
+## Pan Ji - "Our Places, Our Rule: How Weibo-Bloggers Create Digital Place Identification Protesting the Jingan-Zhabei Incorporation"
+- Pan considers changes in geographical spaces and the meanings that the government gives to these spaces
+- Zhabei-Jingan incorporation: a proposed merge of two districts
+	- but Jingan is more Westernized (related to French concession era)
+	- Zhabei related to labour class; the men are considered more masculine, "they fight better" (lol)
+	- social media compared the merge to a "wealthy lady marrying a former farmer"
+
+- mediating geographical space in cyberspace: overlapping of spaces to become something new
+- mentions the significance of ancestral homes in Chinese culture that still applies to Shanghainese identity
+	- if your grandfather is from some rural space, then you are from that place, no matter how long it's been since you've moved to Shanghai
+- Pan argues for the impact of social media to publish and pool together otherwise private feelings/cognitions/memories about space
+	- stuff that used to be invisible becomes visible in a public space
+	- also, gives urban spaces new meaning by juxtaposing texts from various time-spaces
+
+- Shanghai Fabu is a Shanghainese Weibo account
+- government effort but netizens can also add their own content
+- problematic relationship and contrast between non-local official vs. locals residents
+	- decision by non-local officials do not represent the interests of locals
+- gov's rationale for the merge: will promote development and cut down on administrative costs
+
+- intertextuality of cyberspace motivates civic engagement and distrust of government's urban land policy
+- research found satirized protests and open requests for local decision-making about urban spaces are commonplace
+	- Shanghainese citizens play the "Shanghainese ancestry" card to argue that the non-local officials don't have the historical knowledge to accurately represent and speak to necessary changes in Shanghai
+
+
+## Zhou Haiyan & Li Meihui - "The Fourth Pattern of the Public Bicycle Network: A Study on the No-Pile Sharing Bicycle Network in Urban China"
+### Fourth pattern of urban comm network
+- three patterns of urban public bicycle network represents three patterns of urban comm network
+	- considered models of Copenhagen Pattern (wide coverage of networks, enhanced ability to cross different spaces), Paris Pattern (nodes finely distributed), and Developing Country Pattern (numerous network veins)
+
+- relative to bike sharing system, Li notes that the in-pile system doesn't tell people if there's a bike or not, but non-pile system is more accurate for identifying bikes in the area
+	- credit system where proper use of bike location sharing = 0.5-1 RMB for 30 min rent
+	- improper use costs a user 40 credits and low credits = 100 RMB for 30 min rent
+
+<hr />
+
+## PANEL: Digital Spatial Ecologies: Geolocating the Layers of History and Memory in New Media
+
+## Agatha Mergler -- "Walter Benjamin and Geomedia"
+- Benjamin couldn't use a map until basically when he was finishing his PhD
+- WB digital project: walterbenjamindigital.com (?)
+	- inspired by his interaction with the city of Berlin
+
+### Benjamin and Maps
+- layers of the Berlin map: layers of social classes and their dwelling and movement in the city space
+- Topotext Digital Tool: location tool to map places mentioned in text
+	- Mergler looked at <i>Berlin Chronicle</i>
+- considers thinking how these maps can be used to map Benjamin's memories, as he had wished relative to an idea of the kind of Berlin of his time
+	- <b>LF</b>: if you're using photography, doesn't that participate in the loss of aura? This kind of representation is mediated nostalgia; issue of authenticity
+	- <b>LF</b>: reminds me of Baudrillard's Colliseum
+
+### Geomedia in Benjamin?
+- Kingsbury and Jones argue that Benjamin's theory about aura could be applied to think about Google Earth
+	- dialogic thinking in an Apollonian way: geomedia as good or bad, surveillance as ubiquitous or resisted via geomedia
+
+
+## Markus Reisenleitner -- "The Digital Traces of History: Geolocating Vienna's Gentrification"
+- explores the value given to the local as something that is very much dependent on the imaginaries of space that produce certain forms of boundedness
+	- how is this exploited?
+- ease of digital mapmaking obviously leads to proliferation of dig maps 
+	- but maps' representations of urban phenomena are "slippery"
+
+(- urban planners of Celebration, Florida were tasked with creating a history for the development)
+
+### Theorizing digital mapping tools
+- affordances of digital mapping tools continue to produced ever-more detailed landscape that are related to De Certeau's description of mapping of "opaque past and uncertain future"
+	- Reisenleitner reads digital mapping tools as a strategy of representing the future in the way that masks its uncertainty
+	- compares with Deleuze and Guattari's "tracing" as reproduction through selection that is static and modernist
+- flattened conceptualizations of local have effect of deterritorialized gaze of panoptic gaze that needs to be subject to critique (with considerations of alternative formations)
+
+
+### Vienna's gentrification
+- what can be mobilized?
+- 2016: 150th anniversary of the Ringstraße in Vienna as part of transformation into modern city (with rising population)
+- now, population rising once again through migrants and working class district--which were not depicted in original idealized mapped plans of this future Vienna
+- mobilization of dig maps for large-scale development and renewal projects
+
+### Three development projects
+- Reisenleitner explores three differently scaled development projects: Main Station, Loft City (Ankerbrot) and Aspern Urban Lakeside
+- before WWI, Vienna was capital of Hapsburg empire and had its highest population
+	- these three sites as part of wider strategy of recentering density
+	- tracing changes in these sites allow for understanding of established boundaries between bourgeosie and proliteriat
+- discusses futuristic mockups and long exposure photography that implies fast-moving city and people
+	- juxtaposed with "sepia-toned photos of derelict warehouses on the wrong side of the tracks"
+- LoftCity's history pitched as part of development's "authentic" working class history
+	- Instagram pull of photos from LoftCity make no reference to this "authentic" history, but are largely party photos of the people who can afford to live in these lofts
+
+- difficult to interpret "official remembering" through spatial meaning making
+- but easier to recuperate in-between spaces and vectors of mobility that are obscured in these gentrification projects and how they're marketed
+- Urban Lakeside and bakery became prominent through delivery bands that criss-crossed the cities
+	- pay attn to them to get different impression of what's happening on these surfaces
+	- drawing out criss-crosses of arrival/departure with different historical depths
+	- Benjaminian understanding of space; how these roots are mobilized in specific locations in any given moment
+
+
