@@ -370,3 +370,19 @@ Conclusion: "Locative journalism is a futile endeavour."
 - implications regarding:
 	- urban planning: developing individualized urban planning
 	- political theory: severing the link between urban public spaces and the democratic order inherited from modernity***
+
+
+<hr />
+
+
+## PANEL: Place and Space: Chinese Cities in Digital Practices
+
+## Sun Wei - "Knitting a 'Chinese Knot' of Urban Places: Urban Communication as Localism -- A Study on the Space of Shanghai's 'Sinan Mansion'"
+### Research Questions
+- how tech generate a novel sense of place, characterized by the practices of 'nodal subjectivity,' flowing mosaic space and multiple timelines
+- "global sense of place"
+
+- metaphorical comparison of Sinan Mansion to the meaning and implication of a Chinese Knot
+- Sinan Mansion in Shanghai is a local landmark
+	- in Luwan, a formerly French concession area--a district that serves as a symbol of Shanghai's cosmopolitanism in the mobile globalization era
+- considers the value of locals in the Luwan region, their lifestyle hybridizing Western and Oriental cultures
