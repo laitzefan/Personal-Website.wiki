@@ -15,6 +15,8 @@
 ## KEYNOTE 1: Gillian Rose
 ## "Visualising the Smart City" (The Open University, UK)
 
+<img src="https://cloud.githubusercontent.com/assets/23364064/25940778/3fa9ae08-3605-11e7-8770-dcfa73a83c9d.JPG" height="375px" width="500px">
+
 ### On the digital image
 - Hoelzel and Marie - <i>Soft Images</i> 2015: the way we experience digital images is different from analogue images
 	- a digital image is a file, an image, that appears on the screen as a geometrical object but it's inextricably mixed up with data
@@ -99,6 +101,9 @@
 
 
 ## Martin Potter and Jonathon Louth -- "Songs from the White Building: Storytelling and the Production of Space"
+
+<img src="https://cloud.githubusercontent.com/assets/23364064/25940780/4325e024-3605-11e7-9e0e-e4051c6b487e.JPG" height="375px" width="500px">
+
 - comes out of a documentary project in development since 2010
 - Potter went from documentary work to immaterial focus
 - documentary projects previously done:
@@ -205,6 +210,8 @@
 	- collaborative team needed: info science perspective (agile, scrum), user interface design (interaction design), media scholar to explore domains, critical analysis based on interviews and qualitative interpretation
 
 ### Medium 1: LocaNews
+<img src="https://cloud.githubusercontent.com/assets/23364064/25940783/4424b16c-3605-11e7-87e3-0dbe5c154dd0.JPG" height="375px" width="500px">
+
 - local news app for the mobile phone at Extreme Sports Festival, Voss, 2009
 - <i>three proximity zones with different news copies for each zone: over 500m away (town), 100-500m (neighbourhood), 0-100m (here)</i>
 	- zoom-in stories: for people who were more interested in visiting the place
@@ -265,5 +272,3 @@ Conclusion: "Locative journalism is a futile endeavour."
 
 
 # Thursday, May 11: DAY 2
-
-
