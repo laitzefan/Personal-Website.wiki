@@ -291,7 +291,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 	- personal info is given and so they are not really "strangers" anymore
 - games (Mogi, Ingress, Dragonquest 9), social networks (Foursquare), dating apps (Tinder), car sharing (Uber)
 
-###1. Revisiting Georges Perec's <i>Attempt at Exhausting a Place in Paris</i> (1974)
+### 1. Revisiting Georges Perec's <i>Attempt at Exhausting a Place in Paris</i> (1974)
 - sat for three days in Paris café and tried to describe all things around him
 - then switched to described "the rest":
 	- "that which is generally not taken note of, that which is not noticed, that which has no importance: what happens when nothing happens other than the weather, people, cars and clouds" (Perec 2010: 3)
