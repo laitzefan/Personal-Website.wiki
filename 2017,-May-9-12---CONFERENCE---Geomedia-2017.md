@@ -272,3 +272,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 
 
 # Thursday, May 11: DAY 2
+
+## KEYNOTE 2: Christian Licoppe
+## "Mobilities and Urban Encounters in Public Places in the Age of Locative Media" (Telecom Paristech, France)
+
