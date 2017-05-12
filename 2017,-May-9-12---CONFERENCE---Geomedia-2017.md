@@ -667,8 +667,8 @@ Q from Maureen Engel for Jill and Lai-Tze: how much does this matter that this i
 	- in <i>Die Akustik</i> (1802)
 	- demonstrates an epistemological shift in the conception of sound (in terms of measurement)
 - different method of sounding: Franz Algnor proposed a shift in the rhythm of sounding lines to rhythm of frequency (1922)
-- <b>LF</b>: Borbach seems to suggest a texturology of the ocean based on its materiality
-	- materiality of the ocean, a "fluid and liquid channel"
+- <b>LF</b>: Borbach seems to suggest a De Certeauean texturology of the ocean based on its materiality
+	- he mentions the materiality of the ocean--a "fluid and liquid channel"
 	- readable but also computable
 
 
@@ -687,25 +687,28 @@ Q from Maureen Engel for Jill and Lai-Tze: how much does this matter that this i
 	- only the chosen photographs were added to the network of the maps
 		- <b>LF</b>: issues of archival and selection/exclusion
 
-### GPS
+### Early GPS car navigation: ETAK
 - compares to the ETAK Navigator in 1985 that later became the TomTom
 	- offered a first person navigational perspective
+- Thielmann tried out the ETAK: it only shows you where you are and where you want to go, not how to get there
+	- but still offered the user a new perspective: an idea of what was and is "a digital place"
+- Downs and Stea's (1973) wayfinding process: four sequential and interrelated steps:
+	1. <i>determining orientation<i>
+	2. making route decisions
+	3. monitoring the route
+	4. recognizing the destination
+- compares determining orientation to Foursquare and Swarm
+	- Foursquare agorithms that recommend restaurants depending on where you've previously eaten and checked in; Swarm tracks your checkins of leisure and compares them with your friends "to see who has had the best week" (lolllllll -_-)
+	- re: #1 of wayfinding: determines what (where??) the place is, where the person is, where they were, and where they will go to
 
+- <b>"Place is pause; each pause in movement makes it possible for location to be transformed into place" (Tuan 1977)</b>
+	<b>LF</b>: return to this to think about pause
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- <b>LF</b>: digital place visualized mapping of Foursquare (and by Foursquare) uses the orange/blue colouring to designate placement and maybe "energy" or dynamicism
+	- <b>Q</b>: I'm wondering if you've tried to read into these colour designations and their meaning, as Gillian Rose did with Manovich's blue/orange city photo visualizations from Keynote 1??
+	- blue as the digital: sky, water, air, cloud--maybe as the designation of precision and knowing through these hard blue dots that tell you where you are; you are here
+	- orange as being "smart" but also warm and affective--maybe as the fluidity and flux of affect, trajectory over designation?
+- A: more uniform look to the blue/orange
 
 
 
