@@ -711,4 +711,131 @@ Q from Maureen Engel for Jill and Lai-Tze: how much does this matter that this i
 - A: more uniform look to the blue/orange
 
 
+<hr />
+
+
+## KEYNOTE 3: Scott McQuire
+## "Geomedia, Urban Communication, and Participatory Public Space" (University of Melbourne, Aus)
+
+### Opening notes
+- dynamics of networked urban space in an urban context that is characterized by growth/scale of cities and cities vis-à-vis life on the planet
+- draws upon Hannah Arendt on public space as "the appearance of the political"
+- public spaces as critical encounter zones for people who are different
+- "geomedia" emerges from many points; for McQuire: impact of media on space/place, and vice versa
+	- with each as complex, heterogeneous assemblages
+	- all media is geomedia insofar that it has impact on space/place
+
+### Geomedia
+- particular affordances that constitute a new condition of media in the present
+- geomedia under three particular terms
+	- ubiquity, positionality, realtime
+- proposes expansion Jenkins' "convergence" to include the integration of other domains: logistics, transport, health, finance
+
+1. ubiquity as relative; "today's ubiquity could be tomorrow's scarcity"
+
+2. positionality (term well known since 1990s); GPS, geocoding, place-sensitive software
+	- effect of positionality: place becomes a powerful organizing logic for information
+	- place as filter for all Internet searches on Google
+	- double edge: access on-site info (changing function and value) OR data cacheing that implicates globally
+
+3. realtime: not live connection (too old; since telegraphy)
+	- rather, capacity for simultaneity has become more distributed
+	- event mediation of one place but appears on another
+	- <b>LF</b>: similar to Shaun Moores' digital doubling of place
+
+### Melbourne S11 protest
+- urban media event: example of Melbourne demonstration against World Economic Forum: S11 protest
+	- tried to blockade the building by using mobile phones to organize tactics of where to move relative to the police's location
+- digital media & public protest
+	- e.g. Arab Spring
+- criticism of media coverage, with protesters angry that media didn't cover police violence against S11 protesters
+- quote from [WHOM?]: mobile media offering "new modes of expression and political change to capture their sovereignty"
+
+- e.g. Hong Kong Central occupation; photo of a sea of phone flashlights held up could look like a rock concert, but is also a demonstration of their mass mobile power
+
+- voluntary and involuntary coverage of protests are possible through realtime feedback and surveillance
+- compare with traditional attributes of protests in public spaces, including streets and public squares
+- Scott Lash: social bond becomes communication bond: less embedded and more ephemeral
+
+### Australian history and public space
+- Billibellary's Country app
+	- available in Apple App Store: a walk of Indigenous history in Melbourne
+	- looks at the way U Melbourne's campus reflects continued injustice for Australian Indigenous
+- Australia has been "quite extreme" in their lack of recognition of its own colonial history
+	- while treaties with Indigenous have been broken, Australia has never had a treaty
+	- McQuire critiques the selective history offered by the country
+- examines the establishment of a public monument only put up in 2016
+	- public monuments help to establish what counts as part of a city's history
+
+- with mobile media, don't have to negotiate permission to include or document aspects of a city's history
+- so with Billibellary, geolocative media can document and highlight locations, the history and significance of which can be contested
+
+- looks at art exhibitions in city spaces and tries to go beyond aesthetics to think about representations of history
+	- e.g. "We are all Boat People" project ( www.boatpeople.org ?)
+		- projected on Sydney Opera House with a photo of settler ships instead (ha)
+	- e.g. 99% Batman signal
+	- e.g. Game Over laser projection in Egyptian protests
+		- lasers pens were also used to disrupt surveillance and to demonstrate collective display
+- city as symbolic space
+
+### <b>Urban annotation practice</b>
+- McQuire asks: who gets to write the city and how will the visibility of urban annotation practices be determined?
+- problematic: Occupy Wall Street protesters charged with felony that only applies to permanent defacement
+- "layers of power that affect public space in the contemporary city"
+- there are current efforts to represent city through photographs and film (media forms that become belatedly)
+	- but media has also become operational, "it becomes co-constitutive in constructing social spaces and practices"
+
+### Participation in public space
+- everybody thinks it's good, everybody wants it, but what does it mean?
+- Saskia Sassen's notion of "open source urbanism"
+	- go further: not just how do citizens speak back to city officials, but how do citizens speak to each other?
+- McQuire proposes that there is an urgent need to negotiate public sociability and urban civility
+	- Richard Sennate (sp?): this isn't just ethical, it's also from skill (coming from experience)
+	- similarly, public sociability must be learned
+
+### Some projects re: "second generation screens"
+- refers to Rafael Lozano-Hemmer's giant sun piece
+- the screens we're used to are up high, looking down
+	- vs. a screen in Federation (?) Square in Melbourne: "second generation screen"
+	- faces away from the street into a gently sloping amphitheatre
+- e.g. <i>SMS Origins</i>
+	- speaks to Melbourne's 50% migrant population
+- e.g. <i>Hello</i>
+	- worked with choreographers to move away from language (to be international)
+	- audience teach each other to perform short dance sequences
+	- user sees a dance on a screen and mimics it; whole process shown on large screen
+	- no publicity so that audience wouldn't have preconceptions
+	- not about displacing body or transcending space (away from space); rather, about embodied interaction with networked affordances
+
+- projects are about playful, affective experiences and dialogues
+- move away from idea of media as extension of communication (across space over time); instead, potential for displacement
+	- vs. Schivelbusch's construction of space/time across the nation
+	- vs. idea that materiality's disappeared, we've got rid of space/time (<b>LF</b>: HAROLD INNIS space and time biases)
+
+### Discursive reconsiderations
+- displacement and emplacement as polarities that McQuire wants to move away from
+	- how about also: extension, magnification, amplication
+	- away from the technomanagerial idea of smart media that only plays lipservice to citizen
+- changing this kind of discourse towards creative, social agenda: the infrastructure of the smart city
+- reframing "smart city" from "communicative city"
+	- how about repurposing these city screens?
+	- challenging that it should be display only, for advertising, opening up to user-generated content, that it should only be related to the event in the place and instead, networking those screens
+- towards rich interactions among diverse inhabitants: need to broaden smart city agenda to consider distributed communicative affordances
+
+### Challenging older terms
+- challenging older terms like media participation
+- the participation as part of an audience allows for transversal connections that art already does very well
+	- possibility to consider incommensurable aspects
+	- allows citizens to commensurate factors through "fuzzy logic"--playful encounters
+
+- <b>breaking down of paradigm that mediation is belated, that it re-presents something that has already occurred</b>*********
+	- this is very much about Mekonnen Tesfahuney's comment in Keynote 1 (Gillian Rose) about primacy and authenticity of face-to-face interactions
+- Bernard Siegler on synchronization and "herdish" behaviour
+
+
+## Q & A
+- Q:
+
+
+
 
