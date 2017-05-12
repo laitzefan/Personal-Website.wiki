@@ -605,3 +605,44 @@ Conclusion: "Locative journalism is a futile endeavour."
 - new project that depicts ice shell collapse in <i>Antarctica in the Winter</i>
 - DEM photography used to take GPS satellite image of the snow as it is in Antarctica and mapped into the VR project
 
+*
+
+Q from Maureen Engel for Jill and Lai-Tze: how much does this matter that this is in an urban wild?
+
+
+
+<hr />
+<hr />
+
+
+
+# Friday, May 12: DAY 3
+
+## PANEL: Theorizing and Historicizing Geomedia
+
+## Paul Adams -- "Filter Bubbles in Geo-historical Context"
+- draws upon "attention economy" from Thomas H. Davenport and John C. Beck
+- issues of distraction from attention in American political rhetoric
+- Trump on Twitter as a "weapon of mass distraction"
+
+### Filter bubbles
+- filter bubbles: geographers have discussed the power of distance to shape knowledge and information
+	- such that geographical separation contributes to heterogeneity of worldviews
+	- similarly: academic bubbles of schools of thought that may shut down alternative perspectives
+- Adams compares with digital bubbling and containment
+- example of New Guinea landscape of rugged terrain that physically separated people such that their languages have developed separately and have become very distinct
+
+### Echo chambers
+- echo chambers: "largely closed, mostly non-interacting polarized communities centered on different narratives" Bessi 2016
+- <i>compared with filter bubble that may monitor digital activities through algorithms that subsequently shape your online activities</i>
+	- Adams has noticed that his ads in Sweden offer things like "how to learn a foreign language in a month" and "taxes for ex-pats"
+- cookies tracking personal info as surveillance mechanism
+	- forms a key part of attention economy: grabbing, catching, utilizing through digital surveillance
+
+### Filter bubbles and "fake news"
+- alternative media lacks a way of "calling out" fake and invented stories
+
+
+
+
+
