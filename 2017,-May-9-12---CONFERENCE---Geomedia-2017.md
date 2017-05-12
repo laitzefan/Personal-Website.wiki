@@ -56,7 +56,7 @@
 	- issues of labour about where sophisticated digital images are produced; "issues of data journalism"
 	- <b>LF</b>: what about by WHOM?
 - geography of "thrown-togetherness" (<i>someone else's term</i>): Rose is only looking at one platform as one approach to this digital field and cities as fields
-	<b><u>- cities, in Withers 2015 pg 17: "stratified constellation of [dense] technical memory matter, composed of resources that shape political and cultural imaginaries ... with depth, height, scale, extensiveness and duration ... Its forms may change and its content migrate, accuing or shedding"</b></u>
+	- <b><u> cities, in Withers 2015 pg 17: "stratified constellation of [dense] technical memory matter, composed of resources that shape political and cultural imaginaries ... with depth, height, scale, extensiveness and duration ... Its forms may change and its content migrate, accuing or shedding"</b></u>
 - on the Internet of things: Twitter feed @theinternetofshit (?), with people collecting things in terms of where the Internet breaks down
 	- "thank god someone has finally put the Internet in a hairbrush"
 
@@ -148,10 +148,10 @@
 	- source (?): "blowing apart of depressive structures"; a hack is about outsmarting something
 - hackers (build things) vs. crackers (destroy things)
 
-<b>LF</b>: question of exclusivity of hacking and the exclusivity of graffiti circles: to belong, to have a personalized tag, to recognize other tags
+- <b>LF</b>: question of exclusivity of hacking and the exclusivity of graffiti circles: to belong, to have a personalized tag, to recognize other tags
 	- what do you think about the mass-popularization of political graffiti through people like Banksy?
 
-<b>LF:</b> hactivism is often about erasure, not addition. Really, hactivism should be about destruction: Alan Liu thinks about hactivist art as objects that are made, singular, significant, and then destroyed. How do you negotiate absence with added presence? How does attention factor in with this negotiation?
+- <b>LF:</b> hactivism is often about erasure, not addition. Really, hactivism should be about destruction: Alan Liu thinks about hactivist art as objects that are made, singular, significant, and then destroyed. How do you negotiate absence with added presence? How does attention factor in with this negotiation?
 
 
 ## Arno van der Hoeven -- "Historic Urban Landscapes on Social Media: A Participatory Approach to Urban Heritage"
@@ -213,11 +213,11 @@
 <img src="https://cloud.githubusercontent.com/assets/23364064/25940783/4424b16c-3605-11e7-87e3-0dbe5c154dd0.JPG" height="375px" width="500px">
 
 - local news app for the mobile phone at Extreme Sports Festival, Voss, 2009
-- <i>three proximity zones with different news copies for each zone: over 500m away (town), 100-500m (neighbourhood), 0-100m (here)</i>
+- <b>three proximity zones with different news copies for each zone: over 500m away (town), 100-500m (neighbourhood), 0-100m (here)</b>
 	- zoom-in stories: for people who were more interested in visiting the place
 - difficult for journalist students to write news stories according to location (space) and not actuality (time)
 - used the app LocaReader, which users found intuitive
-- <i>problem of pitching this to anybody: the more local the story is, the lower the threshold of relevance, but the size of the audience is also lower</i>
+- <b>problem of pitching this to anybody: the more local the story is, the lower the threshold of relevance, but the size of the audience is also lower</b>
 
 ### Medium 2: NewsCloud
 - located in London April 2014 and Bergen June 2016
@@ -311,11 +311,11 @@ Conclusion: "Locative journalism is a futile endeavour."
 
 - Perec describes passer-bys: descriptors for anonymous strangers in public places seen from an anonymous onlooker perspective (except for a celebrity and a familiar stranger)
 - and there are repeated encounters with some people (who are either strangers or socially connected)
-	- <i>with Foursquare, these are not people to be seen, but clicked upon</i>
+	- <b>with Foursquare, these are not people to be seen, but clicked upon</b>
 	- strangers with available personal info (profiles and history)
 	- cannot be described within the frame of the passing anonymous stranger
 
-<i>- so: the onlooker stance, which is central to Perec, cannot be sustained completely when dealing with locative aware relations</i>
+<b>- so: the onlooker stance, which is central to Perec, cannot be sustained completely when dealing with locative aware relations</b>
 
 
 ### 2. Encounters with "Psuedonymous" Strangers in the Location-Augmented Metropolis
@@ -323,7 +323,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 	- e.g. being told to go see X and Y for something (like a hairdresser); psuedonymous stranger
 - compare with encounters with virtual acquaintances and the development of a digital service economy
 	- peer to peer platforms and social network applications
-	- increasing opportunities for virtual acquaintance encounters
+	- increasing opportunities for virtual acquaintance encounters: e.g. MOGI game in Japan
 - this is a trend that is reinforced with the move from computers to mobile devices
 
 - mobile locative media banalize chance encounters with virtual acquaintances and pseudonymous strangers
@@ -377,7 +377,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 
 ## PANEL: Place and Space: Chinese Cities in Digital Practices
 
-## Sun Wei - "Knitting a 'Chinese Knot' of Urban Places: Urban Communication as Localism -- A Study on the Space of Shanghai's 'Sinan Mansion'"
+## Sun Wei -- "Knitting a 'Chinese Knot' of Urban Places: Urban Communication as Localism -- A Study on the Space of Shanghai's 'Sinan Mansion'"
 
 ### Research Questions
 - how tech generate a novel sense of place, characterized by the practices of 'nodal subjectivity,' flowing mosaic space and multiple timelines
@@ -386,7 +386,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 - metaphorical comparison of Sinan Mansion to the meaning and implication of a Chinese Knot
 - Sinan Mansion in Shanghai is a local landmark
 	- in Luwan, a formerly French concession area--a district that serves as a symbol of Shanghai's cosmopolitanism in the mobile globalization era
-- Wei considers the value of locals in the Luwan region, their lifestyle hybridizing Western and Oriental cultures
+- Sun considers the value of locals in the Luwan region, their lifestyle hybridizing Western and Oriental cultures
 - local place identity is built on the ideal of "the classical old Shanghai," which knits together aspects of history and culture
 - municipal government draws from the French consession era to "re-globalize" Shanghai in the ways that it has previously been thought
 	- Shanghai isn't compared to Beijing or Xian, but Paris or New York
@@ -396,7 +396,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 - account shows the weaving of history, geographical factors, and interactions in virtual-cyberspace
 	- realistic activities and cultural imaginations are stressed--combo of present practices and French culture/history
 - Sinan is open to the public and offers a QR code-based tour with several routes
-- Wei argues that the line between virtual and material fades out
+- Sun argues that the line between virtual and material fades out
 
 - frequent branding of Sinan as pinnacle of Chinese cosmopolitanism or globalized culture (?)
 	- the local residents disagree because of poor living experience--e.g. bad plumbing
@@ -405,9 +405,8 @@ Conclusion: "Locative journalism is a futile endeavour."
 	- but through co-presence of these intricacies, comparable to a knot rather than node
 
 
-## Xie Jing - "Community Cartography: How Mobile Interfaces Generate Senses of Connectivity and Implacement"
+## Xie Jing -- "Community Cartography: How Mobile Interfaces Generate Senses of Connectivity and Implacement"
 - mobile interfaces as a method for locals to recognize and memorize community
-
 ### Mobility and sense of community
 - transportation and info tech create vast mobility
 - new mobility results in a new sense of community
@@ -424,7 +423,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 - discusses "Mapping Yiwu City by your Running" on WeChat as a collaborative project where people create patterns on maps by running them out
 
 
-## Zhao Min & Lu Ye - "Lawn Music Festivals as Landscape and Public Life in Cosmopolitanism"
+## Zhao Min & Lu Ye -- "Lawn Music Festivals as Landscape and Public Life in Cosmopolitanism"
 ### Shanghai's 2040 Plan
 - the imagination of cultural space in government-led top-down urban regeneration/renewal in Shanghai
 	- striving for excellence in "global city" idea
@@ -444,7 +443,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 	- in 2007, 24 lawn music festivals in China; 2012 -- 89, 2014 -- 148
 
 - Strawberry supported by music company MODERNSKY
-	- <i>expanding to Hong Kong **********</i>
+	- <b>expanding to Hong Kong **********</b>
 	- this is more mainstream, not underground rock
 	- strawberry connotes ideas of "spring, romantic, love" unlike underground rock (<b>LF</b>: rebellion??)
 - everyone attending is under 50-year-olds, especially girls 18-20 years
@@ -462,7 +461,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 	- the government thinks Midi is dangerous, whereas Strawberry is "safe" and "soft"
 
 
-## Pan Ji - "Our Places, Our Rule: How Weibo-Bloggers Create Digital Place Identification Protesting the Jingan-Zhabei Incorporation"
+## Pan Ji -- "Our Places, Our Rule: How Weibo-Bloggers Create Digital Place Identification Protesting the Jingan-Zhabei Incorporation"
 - Pan considers changes in geographical spaces and the meanings that the government gives to these spaces
 - Zhabei-Jingan incorporation: a proposed merge of two districts
 	- but Jingan is more Westernized (related to French concession era)
@@ -487,7 +486,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 	- Shanghainese citizens play the "Shanghainese ancestry" card to argue that the non-local officials don't have the historical knowledge to accurately represent and speak to necessary changes in Shanghai
 
 
-## Zhou Haiyan & Li Meihui - "The Fourth Pattern of the Public Bicycle Network: A Study on the No-Pile Sharing Bicycle Network in Urban China"
+## Zhou Haiyan & Li Meihui -- "The Fourth Pattern of the Public Bicycle Network: A Study on the No-Pile Sharing Bicycle Network in Urban China"
 ### Fourth pattern of urban comm network
 - three patterns of urban public bicycle network represents three patterns of urban comm network
 	- considered models of Copenhagen Pattern (wide coverage of networks, enhanced ability to cross different spaces), Paris Pattern (nodes finely distributed), and Developing Country Pattern (numerous network veins)
@@ -496,7 +495,9 @@ Conclusion: "Locative journalism is a futile endeavour."
 	- credit system where proper use of bike location sharing = 0.5-1 RMB for 30 min rent
 	- improper use costs a user 40 credits and low credits = 100 RMB for 30 min rent
 
+
 <hr />
+
 
 ## PANEL: Digital Spatial Ecologies: Geolocating the Layers of History and Memory in New Media
 
@@ -510,7 +511,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 - Topotext Digital Tool: location tool to map places mentioned in text
 	- Mergler looked at <i>Berlin Chronicle</i>
 - considers thinking how these maps can be used to map Benjamin's memories, as he had wished relative to an idea of the kind of Berlin of his time
-	- <b>LF</b>: if you're using photography, doesn't that participate in the loss of aura? This kind of representation is mediated nostalgia; issue of authenticity
+	- <b>LF</b>: if you're using photography, doesn't that participate in the loss of aura? This kind of representation is mediated nostalgia.  Photography always has the potential of mediated nostalgia.
 	- <b>LF</b>: reminds me of Baudrillard's Colliseum
 
 ### Geomedia in Benjamin?
@@ -585,7 +586,7 @@ Conclusion: "Locative journalism is a futile endeavour."
 ### Youth Climate Report
 - created through Fusion software
 - 250 film units on a GIS map; each is a standalone documentary produced by a student addressing various climate change aspects
-	- but lots of content formed through student interaction--<i>"hidden data discovered in the spaces in between"</i>
+	- but lots of content formed through student interaction--<b>"hidden data discovered in the spaces in between"</b>
 	- like data formed through spatial analysis
 
 - project goals:
@@ -634,13 +635,75 @@ Q from Maureen Engel for Jill and Lai-Tze: how much does this matter that this i
 
 ### Echo chambers
 - echo chambers: "largely closed, mostly non-interacting polarized communities centered on different narratives" Bessi 2016
-- <i>compared with filter bubble that may monitor digital activities through algorithms that subsequently shape your online activities</i>
+- <b>compared with filter bubble that may monitor digital activities through algorithms that subsequently shape your online activities</b>
 	- Adams has noticed that his ads in Sweden offer things like "how to learn a foreign language in a month" and "taxes for ex-pats"
 - cookies tracking personal info as surveillance mechanism
 	- forms a key part of attention economy: grabbing, catching, utilizing through digital surveillance
 
 ### Filter bubbles and "fake news"
 - alternative media lacks a way of "calling out" fake and invented stories
+
+
+## Christoph Borbach -- "Times of the In-Between. Towards the Epistemic Background of Locative Media"
+- U Siegen: "Locating Media" research training group
+
+- re: people who think they know what GPS is, which thinking traditions and epistemes inform geomedia?
+- thinking about how radar and sonar have also shaped geomedia
+	- sonicity (acoustic and electromagnetic phenomena)
+	- reads the frequency domain as an epistemological object
+
+### Spatial and temporal structures of communication
+- draws from Claude E. Shannon's "mathematical theory of communication"
+	- in addition to the chart's representation of spatial in-betweens, the physical characteristics of communication delay also suggest <i>temporal</i> aspect of commmunication
+	- indexical temporal effect that is a fundamental part of locative media
+	- things take time to be sent from one point to another
+
+- <b>Aristotle verbalized the concept of metaxy: <i>to</i> metaxy (<i>the</i> in-between)</b>
+	- <b>LF</b>: IN-BETWEENESS AND ACTION; RELATE TO DISSERTATION</b>
+
+### Shifts in acoustic episteme
+- time-delay property has been utilized by sonar and radar, and later GPS
+	- Ernst Florens Friedrich Chladni may have been the first to perceive delay as a function of the perception that could be calculable
+	- in <i>Die Akustik</i> (1802)
+	- demonstrates an epistemological shift in the conception of sound (in terms of measurement)
+- different method of sounding: Franz Algnor proposed a shift in the rhythm of sounding lines to rhythm of frequency (1922)
+- <b>LF</b>: Borbach seems to suggest a texturology of the ocean based on its materiality
+	- materiality of the ocean, a "fluid and liquid channel"
+	- readable but also computable
+
+
+## Tristan Thielmann -- "Towards a General Media-methodology of Navigation"
+- changes in discourses of geomedia
+- has previously tried to describe a <i>genre</i> of converging cartographic and geographic representations
+	- methodology now has to consider situated geography
+- case studies will be on the first GPS and first digital car navigation system
+
+### Early "virtual travel"
+- virtual travel through pre-recording tech can be traced to 1905
+	- attempts to capture residential routes through "photo-auto guides"
+	- navigation instructions were included as arrows within the photographs
+- numbered photo-auto guides correspond to a larger map with these numbers
+	- e.g. <i>Photographic Automobile Map Chicago to Milwaukee</i> (1905)
+	- only the chosen photographs were added to the network of the maps
+		- <b>LF</b>: issues of archival and selection/exclusion
+
+### GPS
+- compares to the ETAK Navigator in 1985 that later became the TomTom
+	- offered a first person navigational perspective
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
