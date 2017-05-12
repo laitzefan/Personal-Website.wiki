@@ -834,8 +834,29 @@ Q from Maureen Engel for Jill and Lai-Tze: how much does this matter that this i
 
 
 ## Q & A
-- Q:
+- Q Jacek Slomicki: relative to discussions of how to "improve" our mediated reality through geomedia, technologies are based on ontological principles
+- A: working with Indigenous youths in Australia to talk about digital storytelling
+	- had to first problematize what constitutes digital storytelling
+	- youths were quite technologically literate but also expressed issues of what kind of content they could/should include
+	- this revealed for McQuire the need for a re-elaboration of the technologies and how to use it
+	- distributing their content online on a mass-scale is problematic
 
+- Q Ruma Sen: Occupy New York spaces have been reappropriated by government; how to negotiate and keep the spirit of democracy where you acknowledge these spaces can indeed be taken over by the government
+- A: example of using flash mobbing for advertisement
+	- we "shouldn't look for purity in the end"
+	- these interventions are relatively small-scale
+	- ask instead: how are we imagining the infrastructure? What does this say about how people are inhabiting the city?
+	- meanwhile, can make moves towards that kind of participatory culture
+		- re: expectations of things like screens as being for only display, how about transforming ingrained modes of inhabiting the city and moving towards more participatory modes of inhabiting cities
 
+- Q: These are very specific interventions. Thoughts on future public life in an ordinary sense? Also have to ask questions about expertise of creators and journalists that are experts.
+- A: experts often don't think about implications of things like geomedia for people's privacy
+	- as humanities scholar, suggested that they have to tell people what they are doing and how they might benefit
+	- prepare to have convos in these disciplines; work with people in law re: intellectual property and policy
+	- this is what humanities scholars have to bring to the table
 
+- Q Heather Zwicker: Sense 8 Netflix sci-fi series as about connection that skips the screen. What is it that [you're moving towards]? Is it love? Something out of capitalism?
+- A: historical threshold to recognize: what it was versus is used for
+	- we're not going to get through the problems we're facing collectively (like capitalism) without considering the ways we're interacting with each other to figure out the levels of "sharedness"
+	- and start to build other layers of understanding
 
