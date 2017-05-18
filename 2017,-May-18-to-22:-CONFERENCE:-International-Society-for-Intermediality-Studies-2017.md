@@ -19,7 +19,7 @@
 
 Q Marcello Vitali-Rosati: materiality: how do you employ the term?
 - relationship between materiality and medium specificities;
-	does it emerge from clash of different specificities?
+	does it emerge from clash of different specificities
 
 Q: VHS: tendency towards dematerialization on the surface of media discourse
 - dematerialization and fetishism of noise of remediation
@@ -27,6 +27,7 @@ Q: VHS: tendency towards dematerialization on the surface of media discourse
 	- VHS noise: what relates to the failure to its function to re-present
 		> NOISE AS FAILURE TO PROPERLY REMEDIATE
 		> NOISE as Bolter and Grusin's hypermedia
+<b>LF</b>: authenticity through accident? (response to Aaron Finbloom); authenticity through VHS remediation that is actually not authentic bc of the use of line simulators
 
 
 ## Jari Kauppinen -- "The Voice is Out of Joint"
@@ -79,6 +80,93 @@ Q: VHS: tendency towards dematerialization on the surface of media discourse
 
 
 ## Aaron Finbloom -- "Graphemes and Phonemes -- A Ludic Interplay between Liveness and Mediation"
-- 
+- dialogic is not medium specific
+- playing field of mediation
+- monological presentation of the dialogic; question of reflection, for audience and for himself
+
+- Q Marcello: you ask a lot of concentration, very demanding exercise
+	- end of monologue: reader can just say you don't want this but they won't and will wait until it's over
+	- what's the place of institution in monologue versus dialogue
+- A: play with institution from the inside; nod to Derrida's institution
+	- how can one be within the monological and explode the dualism from within (<b>LF:</b> I guess by transversing different medium: visual, text, audio in sound and in person)
+
+- Q: we don't interrupt bc it's a performance. Relative to the voice, the voice is relational; you can hear yourself speak as the presenter; she felt much more addressed when Aaron spoke to her (and felt addressed in a different manner)
+- A: any material (voice, text, body) can be both dialogic and monologic
+	- elevation of voice has a liveness or presence that the text doesn't have
+	- speaker thinks of it as a rhetorical intensification, but Aaron wants to move away from live presence/dualism
+
+- <b>LF</b>: problem of trying to find the rhythm to match your text, making me anxious as a reader and I'm trying to rely on sound to understand the words
+	- the internalism of it is broken by the present voice
+
+- element of the accident; isn't this a facet of liveness
+	- accident is what reveals the "true"
+- question of citation; <b>LF</b>: I think you spoke as Plato as some point, hehe
 
 
+
+## Philippe Theophanidis -- "Mediation as Spacing: Defiling Authenticity"
+- video of a hand trying to grasp something that is falling through its hands, then it is released
+- Q: is he trying to grasp or is it releasing?
+- note that the hand is dirty
+- compares to Heidegger's releasement and grasp
+
+- four readings: threshold, inauthentic, improper, ethics
+- Mary Magdalene and Jesus painting where Jesus won't let her touch him post-resurrection
+	- idea of defiling authenticity, as the patient is being defiled
+	- will try to invert this proposition
+
+### Threshold: Reconsideration of "authentic artifice"
+- authentic artifice as paradox, as oxymoron, but also can be read as repeat of the same thing
+	- paradox is interesting: can we think of these two words differently, can we think of media in a different way?
+- need to rethink this articulation; if authentic artifice is not a contradiction, what could be the relation or articulation?
+- Theophanidis argues that they relate or perform a modification
+	- <b>authentic is the modification of artifice</b>
+	- it is possible to, it allows us to think of media as mode; media through the idea of modal technology
+	- so that mediation is modification
+	- so that mediation is spacing (medium as the middle)
+	- so that mediation is presentation
+		- interesting bc mediation is secondary to presence
+		- in contrast, mediation could be presence itself; or could be co-presenting
+
+### Inauthentic
+- Heidegger offers a way to think about authenticity and inauthenticity so that they're not opposed 
+	- re: argument of whether <i>Being in Time</i> is descriptive or prescriptive
+- whereas people think of inauth as derogatory
+- thinking of inauthentic as concept instead of value
+	- authentic is the one who works by itself; inauthentic means "not by myself"
+	- so that inauthentic can mean common, community, "in relation," "not being alone"
+
+### Improper
+- Heidegger's eigentlichkeit and uneigentlichkeit (sp?)
+- others have argued that authenticity should more be translated as "ownness"
+	- inauthentic would be not my own, "not proper to me"
+- Heidegger: authenticity is defined as authenticity when it grasps inauthenticity
+	- "authenticity is a modified grasp"
+- Being and Time is all about dasein; but mitdasein is necessary, is part of authentic structure
+	- dasein discovers that it has no foundation
+
+- refers to genealogy of Jean-Luc Nancy and Agamben (originary ethics in Heidegger)
+
+### Ethics
+- Spinosa: "truth manifests itself/exposes itself as it exposes falseness"
+	 - "if you light a candle, you have darkness" (the light reveals the darkness)
+
+- returning to authenticity and inauthenticity in relation of modification:
+- as long as we try to live in a good world by pushing out the evil, we will fail
+	- need to think in position without dichotomies of property and improperty, presence and presentation
+
+- BBC video of grizzly bear rubbing its back on a tree
+
+### Q & A:
+- Q Marcello: reading Heidegger's non-ethical treatment of authenticity and inauthenticity (moral is different from ethics)
+	- abandon moral but speak about ethics; more about ethics of spacing and creating?
+- A: in grizzly bear video, it is literal
+	- Artistotle: ethos is "the way," just a way of being that is used to describe the behaviour of animals
+	- ethics and moral as conflated today (like bioethics and biomoral): what set of rules should frame out behaviour
+	- Foucault wanted to separate these: there is something beside rules: we could behave towards others, an adequate behaviour/way/style--adequate for a specific space
+
+- Q Aaron Finbloom: curious about authentic/inauth within Heidegger
+	- progression from dasein to mitdasein
+- A: came back to Heidegger through Nancy bc Nancy is very careful; he recognizes the problems in Heidegger
+	- in Nancy's <i>Being Singular Plural</i>; there is the decision to exist
+	- Nancy promotes that when we read Heidegger, we have to decide if this is an authentic text
