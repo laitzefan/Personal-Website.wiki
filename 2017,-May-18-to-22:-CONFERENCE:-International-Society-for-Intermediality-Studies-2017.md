@@ -178,7 +178,7 @@ Q: VHS: tendency towards dematerialization on the surface of media discourse
 
 # May 29: DAY 2
 
-## Aesthetic Perspectives
+## PANEL: Aesthetic Perspectives
 
 ## Martin Laliberté -- "Authenticity and illusion in the music of Pierre Schaeffer"
 - Pierre Schaeffer, the inventor of concrete music, electronic music
