@@ -206,3 +206,40 @@ Q: VHS: tendency towards dematerialization on the surface of media discourse
 	- Stockhausen: horseshoe structure for one piece, and offered a schematic drawing that reminds one of surround sound structure
 
 - Stockhausen was pretty certain that "radio will start broadcasting stereophonically in the not too distant future. Then the listener has more speakers in the room and will get at least an approximate idea of such space music" (quote from Stockhausen in 1964)
+
+- idea of "artifice of artifice" bc recording tech is already an artifice, a first degree artifact
+- avant-garde artists have to walk a fine line, hooking their innovation to technology that will in a sense become obsolete
+
+
+## Christophe Collard -- "Adaptation as Artifice: Dramatizing Damnation via Digital Design"
+- LePage's La Damnation de Faust (1999) reflects the rise of digital production in theatre
+	- "new environments to tell the same story"
+- covers the history of adaptations of Faust
+	- it has always been a kind of media history
+- Chapple 2006 on LePage's digital opera: "constitutes an intermedial phenomenon located in-between the medium of instrumental music, the sung lyric and spoken word performed by the singing actor and mise-en-scene, which may or may not include multi-media representation"
+
+- LePage's work described by Marranca as "performance-as-design"
+	- design shifts attention from thematic to material dimensions of signification
+	- new applications therefore allow for new perspectives
+
+- hyperculture as an environment in which everything can potentially be mixed with everything else but which need not imply meaninglessness, as it involved old and new simultaneously
+	- Kramer 2008
+
+- LePage was interested in H Berlioz's time of composition, Paris' "century of light" in the 19th C
+	- so he sets his Faust in the same era to capture the cultural shift in technology
+
+- Collard explores adaptation, whereby artist communicates in an analogous mode
+- Kittler: aesthetics are revealed through patterns, pointing to inter-semiotic interconnectness
+- adaptation examined through aesthetics:
+	- influencing the perception of the original work, meta-transference, extending the original
+
+- LePage as an epistemological director: mise-en-scene as "more than merely a directorial arrangement"
+	- rather, it is an engine of spectatorship, so that LePage is more of a dramaturge than a director
+	- dramaturge isn't about transforming text into performance, but a conceptually coherent fitting that puts a text in dramatic and scenic tension
+	- LePage goes to add technology
+- conceptual blending at play with new associations formed (Fauconnier 2001)
+
+- Collard also brings in LePage as a scenographer
+	- scenography as the "sum-total of theatrical production's technical components"
+	- Steve Dixon 2007 on conjunction of performance and new media
+	- recasts "quiddity" of theatrical performance
