@@ -170,3 +170,39 @@ Q: VHS: tendency towards dematerialization on the surface of media discourse
 - A: came back to Heidegger through Nancy bc Nancy is very careful; he recognizes the problems in Heidegger
 	- in Nancy's <i>Being Singular Plural</i>; there is the decision to exist
 	- Nancy promotes that when we read Heidegger, we have to decide if this is an authentic text
+
+
+<hr />
+<hr />
+
+
+# May 29: DAY 2
+
+## Aesthetic Perspectives
+
+## Martin Laliberté -- "Authenticity and illusion in the music of Pierre Schaeffer"
+- Pierre Schaeffer, the inventor of concrete music, electronic music
+	- may see him as a reluctant messiah (Richard Bach's term) bc he proposed a structure for music but also denounced it
+
+- discusses musical crises of 1900-1950
+	- crises occurs after Wagner, who pushed music forward in all of its traditional dimensions
+	- searching for music beyond the vocal or music; the answer is percussion
+
+- resulted in search for musical authenticity
+- going back to tradition (Schaeffer's neo-classical training) felt as return to musical authenticity
+
+- as radio director of France, realized that the microphone changes everything
+	- concurrently, in 1940, foley art was emerging in cinema
+	- placing a microphone in the scene remediates the sound for foley artists in cinema; new sonic possibilities
+
+
+## Jonathan Goldman -- "Doubles, Groups and Rhymes and the stereo LP. Spatialized works by Boulez, Stockhausen and Pousseur"
+- re: Piere Boulez, Karlheinz Stockhausen, Henri Pousseur
+- RQ: how did listeners' new familiarity with stereo sound affect their experience of going to concerts?
+
+- orchestras that became divided into spatialized groups may have been produced in part in response to "historical artefacts of hi-fi culture" (Jonathan Sterne's quote)
+- seating plans may have reminded audience members of multi-speaker setups
+	- Boulez: woodwind groups form a triangle within a rectangle of brass
+	- Stockhausen: horseshoe structure for one piece, and offered a schematic drawing that reminds one of surround sound structure
+
+- Stockhausen was pretty certain that "radio will start broadcasting stereophonically in the not too distant future. Then the listener has more speakers in the room and will get at least an approximate idea of such space music" (quote from Stockhausen in 1964)
