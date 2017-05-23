@@ -119,7 +119,7 @@ L = Lori Emerson
 - talk about what you've been thinking about; springboard for conversation
 
 ### Alex Custodio
-- see Custodio's <a href=""http://residualmedia.net/a-feature-not-a-bug-fractals-and-video-game-glitches-as-nonnarrative-media/>original post</a>
+- see Custodio's <a href="http://residualmedia.net/a-feature-not-a-bug-fractals-and-video-game-glitches-as-nonnarrative-media/">original post</a>
 
 - read Wolfgang Ernst's "Media Archaeography"
 - Custodio draws upon Ernst's idea of "generative set of rules and material that produce the musical impression"
