@@ -116,5 +116,36 @@ L = Lori Emerson
 
 
 ## PROBES (class presentations)
+- talk about what you've been thinking about; springboard for conversation
 
 ### Alex Custodio
+- see Custodio's <a href=""http://residualmedia.net/a-feature-not-a-bug-fractals-and-video-game-glitches-as-nonnarrative-media/>original post</a>
+
+- read Wolfgang Ernst's "Media Archaeography"
+- Custodio draws upon Ernst's idea of "generative set of rules and material that produce the musical impression"
+	- focuses on algorithmic visual art and writing
+- fractals: recursive, iterative, and infinitely complex
+	- is a shape, but contains the shape on and on zoomed out or in
+	- occur in nature, music, the body, architecture, art, even trends in the stock market
+- fractals can be understood to have a place in MA bc they are non-narrative
+	- re: Ernst's description of MA against narratives of history
+
+- looked at Microsoft Windows and Media Player that use fractals in their visualizations of music
+	- but can think of these visualizations in terms of the visual and auditory output that human senses recognize as different as opposed to cause-and-effect of playing an mp3
+	- see quote on pg 66: "Digital memory ignores the aesthetic diferences ... betwen data formats."
+
+- looked at fractal art in Apothesis software
+	- take in more human input, but fractals made through mathematically rendered aesthetics
+	- have to be read differently than watercolour painting or a book
+
+- looked at games and consoles: will be softmodding the Nintendo Wii this week
+	- use Wiimote to change iterations of patterns
+
+- looked at glitches; found a lot for the N64
+	- glitches in texture, physics, graphics, sound
+		- many in Skyrim in particular
+	- not often game breaking, but little blips
+	- glitches interfere with the playthrough of games; from a non-narrative perspective, can be useful to offer insight into composition, hidden textures and models and banks of sound
+	- "noncultural dimensions of the technological regime" (Ernst 61)
+- fractal output created from a media subject that is inaccessible to the human senses
+
