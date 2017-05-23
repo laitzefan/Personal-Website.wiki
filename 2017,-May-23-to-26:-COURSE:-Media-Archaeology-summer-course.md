@@ -32,3 +32,10 @@ L = Lori Emerson
 	- offers a background story about thinking about video games studies being so presentist
 	- he built the Residual Media Depot in reaction to the idea of research collections, "rooms full of stuff to teach and research with"
 	- in the room, "you can see arguments start to emerge," "connections and affinities that would not have occurred to you otherwise"
+
+### Arcade Project discussion
+- conducted with Dr. Ann-Louise Davidson from the Communities and Differential Mobilities research cluster
+- moving towards technology as more than a set of convenient metaphors, something you actually have to do
+- using material objects to ask questions about cultural property, in relation to the yolk between object and law
+
+[going on a tour of TAG and the Depot]
