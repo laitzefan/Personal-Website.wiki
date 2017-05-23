@@ -194,7 +194,7 @@ L = Lori Emerson
 	- Reynolds: "society so obsessed with cultural artifacts"
 
 ### Case study: <i>Kung Fury</i> (2015)
-- Swedish kickstarter project, directed by David Sandberg
+- Swedish Kickstarter project, directed by David Sandberg
 - pastiche of 80s action films ... with time travel, kung fu, and Hitler
 - time machine of a power glove: use of retrospection in the idea of time travel
 - LF: wowwwwwwwwww, the Orientalism of this "kung fury" kung fu. x_X
@@ -203,7 +203,9 @@ L = Lori Emerson
 <hr />
 
 
-## Discussion Time!
+# Discussion Time!
+
+### Time, Fractals, Linearity
 - J: post-digital as a way to think of media history
 	- a concept that marks a place in relation to contemporary cultural production
 	- Florian Kramer and Alessandro Vico discussions of print history
@@ -211,3 +213,68 @@ L = Lori Emerson
 	- the retro occupies a place of historicizing of what we otherwise too-broadly think of "the digital"
 		- like 80s digital versus today's digital
 
+- D: fractals are an interesting allegory for what media studies does
+	- fractal as something between a line and a 3D object (a fraction between 2D and 3D)
+	- Pino curve: a single line can fill up a space and become a plane
+	- the very thing you exclusive ends up being constitutive of all natural geometry
+		- thinking of MA or British cultural studies in terms of disciplinary exclusion as well
+
+- J: the actual media history of fractals but there is also an element of camoflauge in the military for which fractals would be used
+	- non-entertainment history of fractals
+	- makes Parikka return to fun questions: what would Kittler say or do, Werner Herzog?
+- Alex: submarine signals could also use them; could use fractal signals to find sunken submarines as well
+
+- Jeffrey Moro: fractal makes us think about space and time and its boundedness and unboundedness
+	- in terms of scaling downwards, inwards, material constraints on the level of pixels
+	- atoms become ostensibly discrete, measurable to certain structured principles
+	- saving the fractal file fixes it so that it cannot be performed anymore
+		- Alex: by saving it, fractal becomes unable to be infinitely small; when you turn it into a jpeg, becomes limited in a file format
+
+- J: strategic dualism between frozen and processual time that becomes a way to think about notions of cultural production
+	- how do we mobilize in the form of objects/artifacts instead of narratives?
+	- living archive idea
+
+- D: fractal generation as a kind of cultural technique
+	- see Bernhard Siegert paper on the structures of the grid
+	- Strauven doesn't talk about the residual
+	- fetishism of discontinuity, and recurrence gets at this
+
+- <b>we're getting into a conversation about temporality and linearity</b>
+- LF: I made a comment about rhetorical forward-moving history in B&G's remediation: new media "fulfilling the wish" of "old" media
+- NAME: proposal of Indigienous time that is residual, always layered
+	- time is less about before and after, and is instead about simultaneity
+	- youths being treated with the same respect as the elders, bc they are the elders of the future
+
+- J: aren't we past the discussions of the old and the new
+	- esp re: Foucauldian notions of historical trajectory and how we uses the rupture
+	- why do we discuss things in terms of the old and obsolete?
+	- epistemological function of talking about rupture is: through which lens are we looking at the past as past?
+		- the function of the rupture
+	- how do cultural themes mark temporalities for us, such that we start doing things separately
+		- how do the afterlives of forgotten things make us start to encourage constant recursiveness that results in such ruptures?
+
+- non-documentability of the glitch; this encounter has a different timescale
+	- this encounter blocks our tools
+	- LF: what is the purpose of these tools that you're suggesting?
+
+- D: Yilenia: speak more to your resistance to Kittler's posthuman idea? Your aversion to this mode of inquiry, media history with an intact human subject
+	- Yilenia: other approaches, like Latours, recuperate the social aspects, the human's way of engaging with machines
+	- D: Foucault talking about "man": the Real, Imaginary, and Symbolic exist bc there is a real subject (not some 19th C one, a real one), but the one today doesn't believe that they're in control
+- J: approach of anti-humanism in the Deleuzean feminist tradition: way of thinking about posthuman as way of acknowledging postcolonial approach of what human never was, and in terms of radical nonhuman sense
+		- but for Kittler, way of thinking what the human is in relation to existing formative capacity of the human
+		- Deleuze might call this force, but Kittler it's more of a method of historicizing
+		- this is the legacy being mobilized here
+
+### E-books & Tech
+- D: e-book is networked, you never read it alone; tracked by Google and stored in a database of analytics (most popular for you, for everyone, etc.)
+	- vs. 18th C gentleman reading a novel bc he has the time/money to read a novel
+- Jeffrey: might have to re-think about the linear trajectory of book and print culture in itself
+- D: longer history of the book: there is no book that isn't electromechanically reproduced
+	- <b>"thinking about the e-book means you have to think about the book differently"--and this applies to all considerations of media and their complex histories</b>
+	- its circulation, its afterlife--all visible once you start to think of the materiality
+	- beyond imagery
+
+- Peter: limitations of feasability of technology??; vs. "human desire" that recurs as a sort of adjacent possible
+	- LF: this human desire doesn't hold ... it already assumes an idea of perfect representation that brings us back to B&G's remediation, as immediacy's ultimate aim is an "interfaceless" interface
+	- D: re: institutional push of universities for innovation that is kind of modernist
+		- LF: that is also really post-industrial neoliberal
