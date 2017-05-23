@@ -172,5 +172,42 @@ L = Lori Emerson
 - see Rozenkrantz's <a href="http://residualmedia.net/four-times-of-media-archaeology-reading-reflectionbasis-for-discussion/">original post</a>
 
 - read Strauven's "Media Arch: Where Film History, Media Art, and Media (Can) Meet"
+- mapping of the field of MA implies two types of temporality
+- briefly covers Strauven's three branches of media arch that are connected by four common interests
+- briefly covers four approaches of temporality in MA
+	- the old in the new
+		- draws upon Bolter and Grusin's remediation
+		- talking about remediation implies inherent linearity of time
+	- the new in the old
+		- Siegfried Zielinski on digging for singularities in the deep time of media
+	- recurring topoi
+		- Erkki Huhtamo (Jussi already covered this; see above)
+	- ruptures and discontinuities
+		- Thomas Elsaesser's skepticism towards cyclical understandings of history; Foucauldian study of historical ruptures and epistemic breaks
+		- Rozenkrantz intrigued by how Elsaesser circumvents a critique of Zielinkski's review of the new; instead of the new, Elsaesser talks about the otherness of the past
 
+### Rozenkrantz's Qs
+- what are the promises and pitfalls of engaging in the study of historical recurrences?
+- what are the promises and pitfalls of celebrating "the new in the old" or of framing media history as a non-cyclical series of ruptures, in order to affirm "the astonishing otherness of the past" (Elsaesser)?
+
+- thinks its an update of Debord on spectacle and Simon Reynold (2011)'s "retromania"
+	- Reynolds: "society so obsessed with cultural artifacts"
+
+### Case study: <i>Kung Fury</i> (2015)
+- Swedish kickstarter project, directed by David Sandberg
+- pastiche of 80s action films ... with time travel, kung fu, and Hitler
+- time machine of a power glove: use of retrospection in the idea of time travel
+- LF: wowwwwwwwwww, the Orientalism of this "kung fury" kung fu. x_X
+
+
+<hr />
+
+
+## Discussion Time!
+- J: post-digital as a way to think of media history
+	- a concept that marks a place in relation to contemporary cultural production
+	- Florian Kramer and Alessandro Vico discussions of print history
+	- not what comes after digital, but thinking of the digital as a historical form of cultural production
+	- the retro occupies a place of historicizing of what we otherwise too-broadly think of "the digital"
+		- like 80s digital versus today's digital
 
