@@ -130,18 +130,18 @@ L = Lori Emerson
 - fractals can be understood to have a place in MA bc they are non-narrative
 	- re: Ernst's description of MA against narratives of history
 
-- looked at Microsoft Windows and Media Player that use fractals in their visualizations of music
+- looks at Microsoft Windows and Media Player that use fractals in their visualizations of music
 	- but can think of these visualizations in terms of the visual and auditory output that human senses recognize as different as opposed to cause-and-effect of playing an mp3
 	- see quote on pg 66: "Digital memory ignores the aesthetic diferences ... betwen data formats."
 
-- looked at fractal art in Apothesis software
+- looks at fractal art in Apothesis software
 	- take in more human input, but fractals made through mathematically rendered aesthetics
 	- have to be read differently than watercolour painting or a book
 
-- looked at games and consoles: will be softmodding the Nintendo Wii this week
+- looks at games and consoles: will be softmodding the Nintendo Wii this week
 	- use Wiimote to change iterations of patterns
 
-- looked at glitches; found a lot for the N64
+- looks at glitches; found a lot for the N64
 	- glitches in texture, physics, graphics, sound
 		- many in Skyrim in particular
 	- not often game breaking, but little blips
