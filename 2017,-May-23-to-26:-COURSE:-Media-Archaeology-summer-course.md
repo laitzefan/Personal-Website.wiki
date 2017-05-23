@@ -149,3 +149,28 @@ L = Lori Emerson
 	- "noncultural dimensions of the technological regime" (Ernst 61)
 - fractal output created from a media subject that is inaccessible to the human senses
 
+
+### Yilenia Olibet
+- see Olibet's <a href="http://residualmedia.net/thinking-materialist-media-archaeology-through-the-e-book-reader/">original post</a>
+
+- read Parikka's "Media Theory and New Materialism"
+- legacy of Kittler's influence in MA
+- has difficulty accepting the posthuman agency that Kittler suggests; agency of machine?
+	- Olibet appears to read Kittler as potentially determinist, which is a common idea
+
+- agency attributed to machine may be a way of extending Foucault's notion of biopolitics
+	- expands to consider the technologies of media
+
+- chose to focus on the e-book reader because it's an object that demonstrates, for Olibet, a "transcendence of materiality"
+	- argues that through the e-book, tactical experience of the book is lost, the nostaglic characteristics of the physical book
+		- notes the disappearance of the book and broader book culture, network of social interactions
+- LF: I am wary of nostalgia in a revered way. The e-book as a digital reproduction of originally pritned text possesses a specific kind of materiality that Parikka notes through his note of the signifiance of medium specificity for media archaeology; this not a question of loss as Olibet frames it so much as it is a question of difference
+		- see: Lisa Gitelman on <i>Paper Knowledge</i> (2014)
+
+
+### Jonathan Rozenkrantz
+- see Rozenkrantz's <a href="http://residualmedia.net/four-times-of-media-archaeology-reading-reflectionbasis-for-discussion/">original post</a>
+
+- read Strauven's "Media Arch: Where Film History, Media Art, and Media (Can) Meet"
+
+
