@@ -109,10 +109,12 @@ L = Lori Emerson
 	- enough hermeneutics, let's do something in addition, to reapproach arch-canonical texts
 - can use MA talk about art, everyday life, material specificities, capacities of media as objects in a network (discourses, people, bodies, institutions), infrastructural questions thus start to expand
 
+- J: MA doesn't explain anything unless you give it context; do the work of explaining it
+
 
 <hr />
 
 
 ## PROBES (class presentations)
 
-### Alex Custodio: 
+### Alex Custodio
