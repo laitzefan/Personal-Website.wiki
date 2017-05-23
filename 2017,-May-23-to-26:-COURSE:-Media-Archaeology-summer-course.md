@@ -38,4 +38,81 @@ L = Lori Emerson
 - moving towards technology as more than a set of convenient metaphors, something you actually have to do
 - using material objects to ask questions about cultural property, in relation to the yolk between object and law
 
+
 [going on a tour of TAG and the Depot]
+
+
+<hr />
+
+### Jussi's discussion of MA
+- in this week, we will move towards ideas of cultural techniques, which build on MA, and then towards conceptions of the lab, then infrastructure
+	- theoretical "abstractions" and concrete spaces in which we practice things
+- MA is difficult to give an intro to; seems to be too eclectic, but it never claimed to be one theory
+	- it exists in some disciplinary boundaries, so it is similar to other fields that emerges in the 70s and 80s
+	- built in response as critiques of the blindspots of existing disciplines
+	- e.g. MA asking: what are the medial conditions of literature?
+
+### Historical and theoretical background
+- Friedrich Kittler offering input into what is not yet media studies at his time
+	- reading 19th C German lit in their medial conditions
+	- LF: also famous reading of Dracula
+- post-structuralism enters Germany through people who want to turn it towards media theoretical vocabulary
+- Kittler didn't really consider himself a MAist, but "K effect" still holds
+
+- consideration of different conditions of existence for technologies
+- film history starts to think in this way, esp through Thomas Elsaesser
+- Erkki Huhtamo on topoi and what comes back in relation to media cultural discourses
+
+- approach to media used as tools, but tools with contexts that we seek to understand
+- for Jussi, MA is born out of "how to write in as part of narratives, these neglected histories ... these accidents, their undiscovered pasts that problematize problems of press ... complexify what technological change is"
+- combo of theoretical practice, hands-on practice, alternative histories that are still present, alternative temporalities
+	- alternative times of media that are not merely written as this neat, tidy historical narrative, but much more of a messy temporal scheme or diagram
+	- <b>different solutions to the problem of time, how we narrative, count, or diagram time</b>
+- MA is not media history bc it doesn't write narratives of media in the same way, esp in relation to the other notion of technical time
+	- e.g. MAist Zielinski's deep time
+
+### Darren on MA
+- Harold Innis' bias is problematized; any medium and culture is a tension between how culture imagines its relation to spatiality and temporality
+	- same for media: will a webpage be here five months for now, for example
+	- vs. stuff you want to get rid of: eWaste will be there forever, circulating in other ways
+
+- Wanda Strauven's reading omits a lot of media history research and alternative approaches to MA:
+	- McLuhan and Innis cited in German media history; Innis having a bit of a renaissance
+	- feminist media history: Carolyn Marvin, Susan Douglas, maybe Janice Radway on romance novels
+	- Jonathan Sterne and Lisa Gitelman interested in format
+
+- German media history decides it can talk about culture again
+	- James Carey (ritual modes of comm), everyday practice (De Certeau, maybe Bourdieu)
+	- starts to look compatible with cultural technique
+	- has everything to do with cultural and temporal specificities
+
+### J: MA as a "traveling discipline"
+- never institutionalized in one place, even though it has this German story
+- Innis pops up more in Wolfgang Ernst -- esp time-specificity applied to really technical circumstances
+	- <i>Eigenzeit</i>, time specificity of technical constitution
+	- we narrate radio or the computer, but there is a specificity of time as it operates in that machine: e.g. harddrive's speeds
+	- these are the not-historical times that help to make these tech function
+
+- alternative histories of media that may be imaginary, things we forgot about (key since 1980s and 1990s)
+- lack of politics or awareness in social issues in MA perhaps owing to cultural discord
+	- Zoe Bello (sp?): how to use artistic, cinematic, audiovisual media to think about alternative histories, of gender, for instance, to address blindspots
+
+- pedagogy out of Kittler: taught literature, but also programming (Linux)
+	- not merely history and aesthetics of media
+	- his work on operational systems and hardware is housed at Marlburgh (sp?) Collection
+
+### D: Expansion of research questions: beyond canon, as part of network
+- kinds of spatial changes and opportunities that arise from MA, suddenly thinking of books as media
+- a room full of books becomes a different place, can ask different questions of them
+	- no longer exclusively about content and interpretation
+	- see: Gumbrecht's "Farewell to Interpretation"
+	- enough hermeneutics, let's do something in addition, to reapproach arch-canonical texts
+- can use MA talk about art, everyday life, material specificities, capacities of media as objects in a network (discourses, people, bodies, institutions), infrastructural questions thus start to expand
+
+
+<hr />
+
+
+## PROBES (class presentations)
+
+### Alex Custodio: 
