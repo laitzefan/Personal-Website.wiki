@@ -20,7 +20,7 @@ L = Lori Emerson
 - Darren notes that this course is part of an ongoing research network between Darren, Lori, and Jussi
 
 - D: media archaeology in response to neoloberalism of the university, particularly the push for funding under the label of humanities
-	- LF: media archaeology in response to, as Latour describes it, critique "running out of steam"
+	- LF: media archaeology as a response to, as Latour describes it, critique "running out of steam"??
 - J: talking about oneself in terms of a lab
 	-research is often conditioned by the site, the conditions
 	- towards ideas such as action-oriented theory; D: "archive in motion"
