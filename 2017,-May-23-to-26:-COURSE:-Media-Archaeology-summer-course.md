@@ -1,6 +1,9 @@
 ## <i>* Please check back regularly, as I will be updating these notes in real time* </i>
 
-<b>LF</b> = side note by Lai-Tze Fan
+LF = side note by Lai-Tze Fan
+J = Jussi Parikka
+D = Darren Wershler
+L = Lori Emerson
 
 # Media Archaeology summer course
 ### <i>Concordia University, Montréal, Canada</i>
@@ -10,3 +13,19 @@
 
 
 # May 23, 2017: DAY 1
+
+## Opening Notes
+- introductions around the table
+- Jussi introduces Southampton University's AMT (Archaeologies of Media and Technology) research group
+- Darren notes that this course is part of an ongoing research network between Darren, Lori, and Jussi
+
+- D: media archaeology in response to neoloberalism of the university, particularly the push for funding under the label of humanities
+	- LF: media archaeology in response to, as Latour describes it, critique "running out of steam"
+- J: talking about oneself in terms of a lab
+	-research is often conditioned by the site, the conditions
+	- towards ideas such as action-oriented theory; D: "archive in motion"
+- D: spaces make arguments; archaeology already has a split to it in its literal material sense vs. the underpinning importance of Foucauldian discourse
+	- discourse methodologies and assumptions are different than if you start with a room full of stuff
+	- offers a background story about thinking about video games studies being so presentist
+	- he built the Residual Media Depot in reaction to the idea of research collections, "rooms full of stuff to teach and research with"
+	- in the room, "you can see arguments start to emerge," "connections and affinities that would not have occurred to you otherwise"
