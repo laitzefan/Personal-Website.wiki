@@ -115,10 +115,10 @@ L = Lori Emerson
 <hr />
 
 
-## PROBES (class presentations)
+# PROBES (class presentations)
 - talk about what you've been thinking about; springboard for conversation
 
-### Alex Custodio
+## Alex Custodio
 - see Custodio's <a href="http://residualmedia.net/a-feature-not-a-bug-fractals-and-video-game-glitches-as-nonnarrative-media/">original post</a>
 
 - read Wolfgang Ernst's "Media Archaeography"
@@ -150,7 +150,7 @@ L = Lori Emerson
 - fractal output created from a media subject that is inaccessible to the human senses
 
 
-### Yilenia Olibet
+## Yilenia Olibet
 - see Olibet's <a href="http://residualmedia.net/thinking-materialist-media-archaeology-through-the-e-book-reader/">original post</a>
 
 - read Parikka's "Media Theory and New Materialism"
@@ -168,7 +168,7 @@ L = Lori Emerson
 		- see: Lisa Gitelman on <i>Paper Knowledge</i> (2014)
 
 
-### Jonathan Rozenkrantz
+## Jonathan Rozenkrantz
 - see Rozenkrantz's <a href="http://residualmedia.net/four-times-of-media-archaeology-reading-reflectionbasis-for-discussion/">original post</a>
 
 - read Strauven's "Media Arch: Where Film History, Media Art, and Media (Can) Meet"
