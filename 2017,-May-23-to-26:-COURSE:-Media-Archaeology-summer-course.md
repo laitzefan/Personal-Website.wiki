@@ -404,3 +404,87 @@ L = Lori Emerson
 - <i>discussion style of presentation</i>
 - considers the idea of epistemological break
 - construct the object of study and then find the right lens to approach it for study
+- L: Sterne getting us to think about how we think we understand
+	- Lori thinks concretely, so like a water bottle
+	- common sense understanding is that it's just a water bottle, and then idea of construction: what bodies has this been designed for?
+
+- quote from Parikka: new software culture archaeologies as a doubled lens:
+	1. genealogies in which media are always formed in intermedial relations, and as conditions for sensation
+	2. archaeologies of media in the technical sense; digging under the screen in order to reveal the conditions of the present
+- Sterne: study of tech to think about "relationship between embodied experience, organized movement and the organization of society"
+	- in comparison to Lisa Gitelman's social protocols and delivery systems
+
+- habitus as embodied social knowledge
+	- LF: embedded in the way of cultural technique?
+	- LF: compare with Vilém Flusser's habit of writing ... no longer thinking about the process of writing
+
+- brings in Andy Clark's idea of humans as "natural born cyborgs"
+- LF: but his description of the affinity of humans for technology does not acknowledge the move away from anti-human and the non-human
+	- my repeated question about media archaeology and cultural technique: who do cultural techniques exclude or omit?
+
+- Jeffrey Moro: iconography and key names as cultural techniques; the non-human body of the computer has to be trained out of older ways of thinking and structuring
+
+- L: glass to give the illusion of transparency despite spatial exclusion
+- J: rituals as a parallel to cultural techniques
+
+
+## Abelardo G. Fournier
+- read Geoffrey Winthrop-Young's "Cultural Techniques: Preliminary Remarks" (2013)
+
+- will look at agriculture itself
+- water reservoirs and draining paths, to implement agriculture that is a part of environmental engineering
+- probe of one of these techniques: WATERING
+
+- GWY on the contrast between culture and nature
+- LF: I am suddenly reminded of Wallace Stevens: "I placed a jar in Tennessee, and round it was, upon a hill. It made the slovenly wilderness surround that hill.""
+
+- Fournier covers Spanish history of agriculture and space-making vis-à-vis a move towards technocratic social system (LF: see Neil Postman)
+- chains of operation starting with immigration (ww??) techniques connect land to water reservoirs, represented through the image
+- opening and closing flood gates linked to instrumental role of aerial photography had in the land-design of the system
+
+- GWY incites Eigenpraxis--a mix of agencies involved
+	- no sort of master-slave relation, more of a dialogue or negotiation of possibilities opened by bodies of instructure (soil, human participation, "human glue" in the assemblage)
+	- ends on the role of soil itself in relation to dust bowls
+
+
+## Jason Lajoie
+- see Lajoie's <a href="http://residualmedia.net/working-notes-on-sternes-reformulation-of-bourdieu/">original post</a>
+
+- also read Jonathan Sterne's "Bourdieu, Technique, and Technology" (2003)
+- Eugene Sandow's <i>Cabinet of Curiosities</i>
+- interested in closeted practices in which technologies become associated with 
+- Pillow Talk image playing footsies through the screen
+	- idea of their being brought into proximity through the telephone
+
+- Grindr offer digital proximity via the interface of Grindr photos and all of the images
+- instead of decorporializing of the body, this is the male body that is within your grasp, that you're literally holding in yoru hand
+- interested in thinking of best methods, suitable practices, applicable theories
+	- considering a Barthes-like reading of these images
+
+
+<hr />
+
+
+# Discussion Time!
+
+- D: stop thinking of symbolic content and start to think of form
+	- <i>Suspense</i> as a film directed by a woman and one of the only ones that uses a triangular screen
+	- as a woman runs away from a rapist, frantic race back to the house triangulated in sections of the screen
+
+- single screen of a post-card image to the kinethescope
+- getting past a semiotics of the image, past McLuhan's medium is the msg, have to think of chains of operation to understand what's going on
+	- LF: one of the readings we did made this comment that revisits "extensions of man"
+
+- L: MA is good at looking at static images, could be good for Jason's look at postcards vs. the system of Grindr
+	- LF: open source as a methodology?
+- for the digital, it is ephemeral (but also not ephemeral bc corporations have records) and the whole point of Grindr is that there is no record
+
+- L: re: looking at objects individually in a networked age, networked readings must be done with thorough qualifications
+	- Friday reading on things at the bottom of the ocean, but bracketing out the network part of it is important
+
+- <b>Alan Liu writes a paper from Network Archaeologies conference on how to construct an archaeology of networks</b>
+	- L: bc they're infrastructural, you can't do an archaeology of a network. Theoretically yes, pragmatically no.
+	- LF: how about Bourdieuan metaphor of a field as an organizing structure
+
+- <b>Sebastian Isman (sp?) has a book on archaeology of networks from nets and fishing</b>
+- Sterne on "What was Media Archaeology" -- Darren has the clip
