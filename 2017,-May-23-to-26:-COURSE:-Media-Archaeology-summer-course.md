@@ -278,3 +278,13 @@ L = Lori Emerson
 	- LF: this human desire doesn't hold ... it already assumes an idea of perfect representation that brings us back to B&G's remediation, as immediacy's ultimate aim is an "interfaceless" interface
 	- D: re: institutional push of universities for innovation that is kind of modernist
 		- LF: that is also really post-industrial neoliberal
+
+
+<hr />
+<hr />
+
+
+# May 24: DAY 2
+
+
+
