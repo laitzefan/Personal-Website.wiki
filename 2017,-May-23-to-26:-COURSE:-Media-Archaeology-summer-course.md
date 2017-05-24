@@ -119,9 +119,9 @@ L = Lori Emerson
 - talk about what you've been thinking about; springboard for conversation
 
 ## Alex Custodio
-- see Custodio's <a href="http://residualmedia.net/a-feature-not-a-bug-fractals-and-video-game-glitches-as-nonnarrative-media/">original post</a>
+- see Custodio's <a href="http://residualmedia.net/a-feature-not-a-bug-fractals-and-video-game-glitches-as-nonnarrative-media/"">original post</a>
 
-- read Wolfgang Ernst's "Media Archaeography"
+- read Wolfgang Ernst's "Media Archaeography" (2013)
 - Custodio draws upon Ernst's idea of "generative set of rules and material that produce the musical impression"
 	- focuses on algorithmic visual art and writing
 - fractals: recursive, iterative, and infinitely complex
@@ -153,7 +153,7 @@ L = Lori Emerson
 ## Yilenia Olibet
 - see Olibet's <a href="http://residualmedia.net/thinking-materialist-media-archaeology-through-the-e-book-reader/">original post</a>
 
-- read Parikka's "Media Theory and New Materialism"
+- read Jussi Parikka's "Media Theory and New Materialism" (2012)
 - legacy of Kittler's influence in MA
 - has difficulty accepting the posthuman agency that Kittler suggests; agency of machine?
 	- Olibet appears to read Kittler as potentially determinist, which is a common idea
@@ -171,7 +171,7 @@ L = Lori Emerson
 ## Jonathan Rozenkrantz
 - see Rozenkrantz's <a href="http://residualmedia.net/four-times-of-media-archaeology-reading-reflectionbasis-for-discussion/">original post</a>
 
-- read Strauven's "Media Arch: Where Film History, Media Art, and Media (Can) Meet"
+- read Wanda Strauven's "Media Arch: Where Film History, Media Art, and Media (Can) Meet" (2013)
 - mapping of the field of MA implies two types of temporality
 - briefly covers Strauven's three branches of media arch that are connected by four common interests
 - briefly covers four approaches of temporality in MA
@@ -279,6 +279,7 @@ L = Lori Emerson
 	- D: re: institutional push of universities for innovation that is kind of modernist
 		- LF: that is also really post-industrial neoliberal
 
+		
 
 <hr />
 <hr />
@@ -342,7 +343,64 @@ L = Lori Emerson
 - Jeffrey Moro: we talk a lot about training, what we're training in, and MA becomes space to extend or transform that training
 	- our sites of training are hybrid spaces like the Residual Media Depot
 
+### LF's response to Jeffrey's note on DH training
+- towards DH offering certificates, diplomas and Jussi's note on co-determination of cultural technique:
+- UK DH is rooted in archival and questions of funding but not with tool making, rather, statistics, preservation, reference
+- German DH on textual analysis that seems to be stemming out of German media theory and the literature and media lens in a way that is still quite fixated on the text but also still, like UK DH, has a lot to do with the specificities of their academic and research structures
+	- riffing on Siegert, there are culturally specific cultural techniques in play for DH and ideas of training and what needs to be known
+	- and this goes back to Darren's note about the intention of comparative study but then his later point about the significance of translation as a cultural technique albeit with that temporal lag, not just comparative literature but also comparative media as a lens that has been popping up in comp lit conferences that is becoming quite fun
+
+- D: translation and temporality
+	- work of translation as crucial but that there always will be a lag in temporality (of course)
+- J: see PhD of Kittler's assistant: Leibniz in China
+	- re: interpretation of the "perfect inscription system"
+
+- L: MA has helped her think about discipline formation; this is a blindspot in DH
+	- LF: <b>value of comparative study in DH</b>!!!!!!!!!! RETURN TO THIS
+- Jeffrey: there's this idea with D that these tools are portable across countries and disciplines
+- L: maybe its power relies on not talking about these things
+- D: it's aspirational and the claims are large
+	- Ted Underwood: "we've kind of had peak DH." Maybe it's not going to become more than this is, and the discourse starts to shift
+
+- D: thinking of national discourse, was in Florence and saw a sign that says phone was created in Italy
+	- "In Canada, not so much."
+	- "Remember that translation is never symmetrical."
+- L: the cultural technique of the development of ideas
+	- DH: 2008-2012 compressed history
+	- cultural technique has had a life of about 20 years so far
+
+- J: <b>what are CT in theory? Ad how we perform disciplines.</b>
+	- theory is not that thing where you go to books an read and think
+	- it involves questions of writing, expanding thoughts, disciplinary formations
+	- what is being written out (of a body, in a performance), in which ways are things written out or acknowledged
+		- this is a part of a discpline as a cultural technique, leaves out certain things, and this is how it becomes political
+		- think about in relation to different fields: object-oriented ontology is a thing that makes itself perform itself
+
+- Jeffrey Moro: is there a progressive idea with the idea of a technnology behind every cultural technique
+- D: mutually constitutive; this is why Siegert talks about chains of things
+	- technique is preceding the object, but there is a subjectivation project there (we are also produced)
+- L: number of different notions of time being used in cultural techniques
+	- it can be a cut up-and-down: layers of technology
+	- linear arcs of time
+
+- Jonathan Rozenkrantz: J Sterne seems to suggest not to describe objects in their own terms
+	- but he's trying to reconcile with his background in film studies: as precisely constructing our objects, with pre-constituted theories and materialities
+	- a way of silencing cinema by reading everything through, say, psychoanalysis
+	- what he wants to do is describe the material in its own terms instead of applying theory to it; tension of material and a precession of theory
+- D: Sterne is not doing MA, but Bourdieuan field theory
+	- difference in how Sterne talks about technique and GMT
+	- LF: compare with Jacques Ellul's technique
+	- D: problem of hermeneutics: take a theory and plop it on as hermeneutics and look for the gaps of the theory
+		- transition in the 60s from Derrida to Foucault: deconstruction and syntax --> an examination of discourse (symbolic relations, conditions under which it's possible to say something or not)
+		- see: pharmacon from Derrida's famous translator (missed the name; it was a woman, not Spivak)
+		- interpretive method can just offer lenses through which to re-legitimize the canon, so you never get to question your methods of thinking
+	- LF: hrm...maybe not the case through critique of critique (Latour)
 
 
+# PROBES (class presentations)
 
-
+## Peter Zakrzewki
+- read Jonathan Sterne's "Bourdieu, Technique, and Technology" (2003)
+- <i>discussion style of presentation</i>
+- considers the idea of epistemological break
+- construct the object of study and then find the right lens to approach it for study
