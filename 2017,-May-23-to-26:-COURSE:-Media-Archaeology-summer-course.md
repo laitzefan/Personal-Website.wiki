@@ -286,5 +286,63 @@ L = Lori Emerson
 
 # May 24: DAY 2
 
+## Opening Notes
+- J: going back to yesterday in the theory
+	- German Media Theory (GMT) in relation to Anglo-American tradition
+
+- Jussi addresses Darren's questions in e-mail:
+- What varieties of media-archaeological methods exist? Can we map them? Which ones are relevant to us?
+	What methodologies from different disciplines? What under broad umbrella of media theory (esp re. Wolfgang Ernst)?
+	- thinking of Aufschreibesystem, how are they also epistemological surfaces?
+	- what is the work of machines as temporal systems, as interpretive (not human-interpretive) systems? Specific and various temporalities
+- What is the relative import of the material archive and the discursive archive (in Foucault’s sense) to media archaeology?
+- What is the relationship of media archeology as a scholarly discipline to creative practice?
+	- media archaeology as creative practice
+	- and the other ways in which they can be performed
+- What are media archaeology’s blind spots, i.e., what does it NOt allow us to think?
+	- cultural technique as it emerges comes from people related to Kittler, who kind of think of him as a paternal scholarly figure and reference point
+
+### Hotspots of German media theory
+- the hotspot of German media theory, besides Berlin of 90s (Kittler's institute of aesthetics), but now the locations are Weimer (Institute for Cultural Techniques), Unenborg (sp??)
+	- really around CTs that a lot of conversation has emerged, esp through translation
+		- also see Kramer
+	- key reference points are probably classic reference of Thomas Macho
+		- ‘Symbolic work requires specific cultural techniques, such as speaking, translating and understanding, forming and representing, calculating and measuring, writing and reading, singing and making music’ (Macho, 2008: 99)
+- CT hovering between symbolic meaning systems and material systems: like doors (things that make anthropology work, constructing ideas of inside/outside)
+	- e.g. the significance of a line (re: agriculture)
+		- think about Karl Schmitz's ideas of normal through territorial lines, geopolitics--all about ploughing the line
+
+- always a lot of reference to Heidegger
+	- techniques through which we have general concepts; helps to make sense of abstractions
+	- <b>ASK JUSSI: who wrote the untranslated text on graphical notation systems that are pre-digital?</b>
+
+- Siegert has always been interested in spaces and how spaces work, especially ships
+	- they create specific kinds of realities
+	- other forms of writing and writing systems, like calculus; all about concrete practices of inscription
+	- things like cataloguing
+
+### Questions?
+- D: national crossings of theory; students learn this stuff backwards
+	- we tackle the thing in front of us and work backwards to provide context
+	- this is a problem of grad school: arriving thinking that you're already supposed to know
+	- advice: reading theory is a lot like water skiing; skim across surface, take a fall and get dragged over, and you will get back out again
+		- you will figure out the trajectories that are relevant to you
+		- so for this course, what can you take from it that you can use? What do you need to figure your problems or questions out?
+	- think of this as a collaborative process of knowledge
+	- think about the relationship between what you're doing and what you're reading
+
+- L: things come to you as if the field is already complete, stable, and transcendent
+	- but Siegert accounts for how things have come together; e.g. Anglo-American posthuman (Carey Wolf and Kate Hayles)
+- D: Siegert in full polemic mode, there's a kind of performative element to it in order to make a point
+- L: "Weird sensation of being looked at by German eyes."
+	- how to compare with Jonathan Sterne piece and his very different British-AngloAmerican tradition?
+- D: media historian and trained archival researcher, but also works with Marxist cultural studies
+	- his frequent notion of the "crystallization of social relations" is from Marx
+	- but draws from people not in German tradition
+- Jeffrey Moro: we talk a lot about training, what we're training in, and MA becomes space to extend or transform that training
+	- our sites of training are hybrid spaces like the Residual Media Depot
+
+
+
 
 
