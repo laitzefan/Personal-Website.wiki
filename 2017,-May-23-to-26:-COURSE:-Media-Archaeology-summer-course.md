@@ -439,7 +439,7 @@ L = Lori Emerson
 - LF: I am suddenly reminded of Wallace Stevens: "I placed a jar in Tennessee, and round it was, upon a hill. It made the slovenly wilderness surround that hill.""
 
 - Fournier covers Spanish history of agriculture and space-making vis-à-vis a move towards technocratic social system (LF: see Neil Postman)
-- chains of operation starting with immigration (ww??) techniques connect land to water reservoirs, represented through the image
+- chains of operation starting with irrigation techniques connect land to water reservoirs, represented through the image
 - opening and closing flood gates linked to instrumental role of aerial photography had in the land-design of the system
 
 - GWY incites Eigenpraxis--a mix of agencies involved
