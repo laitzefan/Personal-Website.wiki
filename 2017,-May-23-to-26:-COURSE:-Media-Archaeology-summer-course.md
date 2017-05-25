@@ -488,3 +488,113 @@ L = Lori Emerson
 
 - <b>Sebastian Isman (sp?) has a book on archaeology of networks from nets and fishing</b>
 - Sterne on "What was Media Archaeology" -- Darren has the clip
+
+
+<hr />
+<hr />
+
+
+# May 25: DAY 3
+
+## Opening Notes
+- L: relative to the Jentery Sayers reading on DIY, see Sterne quote on resisting technological WW:perfection
+	- nostalgia works in strange ways in media labs
+	- as we talk about MA, what does it actually look like to do a media archaeology project?
+	- there's very little reading that walks people through this, so labs are crucial
+	- stages of engagement with functionality and temporality with objects
+- labs as performative spaces in themselves
+- her own lab space is a basement of a house from the 1940s
+	- used to be for family housing, so she explains the structure
+
+- Bruno Latour - <i>Laboratory Life</i>--on lab spaces and infrastructural thinking
+- Lori compares with the work of DH vis-à-vis institutional pressure
+- J: institut<i>ing</i> as enabling a way to look at constructions of institutions without having to step outside of them (that is, as members of them already)
+	- why a lab, why now a lab?
+- L: no one has a clear idea of what ahumanities art lab looks like
+- D: so much of this is based on a cultural imaginary (psychoanalytic sense of what we would desire/imagine a lab to be)
+	- relative to our sense of what a lab is supposed to be
+
+- D: Stuart Hall's encoding-decoding, there are limits within which you can conceive something
+	- relative to the idea of how we define things such as art: how do we assert it, where does that come from, and from what position of privilege allows us to say it
+- J: gives the example of Bauhaus
+	- lab as entry of materials into the studio
+	- what kind of materials enter the lab, the studio, what materials are part of artistic process
+	- mix of heritage in tech labs and experiences of WWII and Cold War, among other influences
+	- a re-telling of the avant-garde that keeps coming back
+	- if you put Cold War studio lab descriptions in the contemporary circumstance, it could come across as another DH manifesto
+	- certain places working in and as part of lineage of avant-garde--referring to Bauhaus, US New Bauhaus, and then the ways they become crystallized as they self-narratve
+	- idea of MIT as the center of inventing future technologies
+- D: scientific practice gets picked up by artist
+	- information genres--recipe cards, shopping lists, phone books--are forms of writing that are artifacts of modernity, necessary as part of modernity
+	- but so much of avant-garde is about taking these boring things and using them from a critical aesthetic perspective
+
+- L: strangeness of importing scientificity, doing so in spaces that have nothing to do with labs
+	- it would be useful to read a text on how economic structures influence art funding
+	- Svensson reading has so much about what humanities labs should look like--but who has this kind of power and money?
+
+### Lori's presentation on the Boulder-Colorado Media Archaeology Lab
+- starts by talking about issues of accessibility
+- Lori discusses her <a href="https://blogs.loc.gov/thesignal/2013/02/archives-materiality-and-agency-of-the-machine-an-interview-with-wolfgang-ernst/">interview with Wolfgang Ernst</a>
+	- also mentions Nick Montford's Trope Tank
+- in a discussion of her own lab, the Media Archaeology lab at Boulder-Colorado
+	- originally called the Archaeological Media Lab in 2009
+	- meant to look at electronic literature
+	- had a look at bp Nicol's <i>First Screening</i> using the original Apple IIe
+	- Q: what could it look like on different platforms?
+- 2012, was given the basement that it's currently in
+- "If it's a museum at all, it's an anti-museum museum"
+	- but has been difficult to disrupt the museum aura and forbiddenness of the rows of machines
+- in Ernst's lab, he groups by functionality instead of type
+- interested in collecting computers not from North America, like from Sweden and East Germany
+- a lot of what happens in the lab occurs not through money but through people giving their time/effort, so she tries to make it a community endeavour
+
+- Printed Matter
+- has a lot of manuals about how to double click, how to use a mouse
+- and office manuals: lots of typewriter manuals, how to make photocopies
+	- <b>REVISIT: ARE THESE GENDERED IN RHETORIC? WHEN?</b>
+
+- sometimes she takes the lab on the road
+- part of new PhD program on Intermedia Arts, Writing, and Performance
+- Jamie Allen's term "apocrypha media," where Apocrypha were not authenticated books of the bible
+	- included but not officially; included but excluded
+
+
+### Further discussion
+- Jeffrey Moro mentions Food Lab cookbook; chef may have trained at MIT, but there's constant reference to his scientificity
+	- but the feminized aspects of home economics is completely omitted
+- the real politic of running a lab: being on display, being visual, in order to attract donor money
+	- weird salesforce for the university
+- D: re: elitism and exclusion of certain labs and academic circles (massive structural integrity), can we make a space, can we make arguments that argue otherwise?
+	- re: massive structural integrity, begins at a very humble level: at the interface
+	- blackbox aesthetic: not caring about the interface or design aspect of it, since "the only people that matter" are the ones who know what's going on inside the machine
+
+- L: how to set aside the human and just come to perceive the machine
+- J: <i>Critical Engineering Manifesto</i>
+
+
+- D: "technological folk knowledge": like blowing on cartridges, it's like giving chicken soup to sick people
+- L: have to keep bringing people into the space, new people, and end up kind of doing an ethnographic study
+	- and see what kind of folk knowledge they have to bring (like people in their 50s)
+	- can't just tell people to come; it takes years of building it into her courses, getting colleagues to put it into syllabi
+	- in her lab, there is a docent to walk people through how to use machines
+		- also useful to have little stickers on individual machines that say things like: How to turn on machine: one line; what does it do? one line; Try this!: one line.
+
+
+- Alex: in terms of people not coming, not using the space, is it bc they feel they don't belong in the space? Imposter of a space?
+	- public space versus curator space
+	- L: this is a gendered imposter syndrome, gendered space
+- L: slogans do nothing, have to actively work to bring people in
+- LF: museum aura and forbiddenness; the didacticism of curated spaces: the difference between an open space and directorial lines
+
+- D: see Tony Bennett on museum studies; museum creates a certain kind of reverence
+- J: lab and curatorial discourse; participatory element has emerged
+	- see: Exhibition Research Lab
+	- notion of the gallery as a space for experimentation?
+	- attempt to work with parameters that aren't always grassroots either
+	- top-lead as well; two-directional pull
+
+
+
+
+
+
