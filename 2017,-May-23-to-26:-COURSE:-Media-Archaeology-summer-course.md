@@ -593,6 +593,98 @@ L = Lori Emerson
 	- attempt to work with parameters that aren't always grassroots either
 	- top-lead as well; two-directional pull
 
+- WY pg 9: coalesce into entities--Lori thought he would then talk about objects, but no, spoke about subjects
+
+- Nicole Starosielski -- on heat media
+
+
+<hr />
+
+
+# PROBES (class presentations)
+
+## Jeffrey Moro
+- see Moro's <a href="http://residualmedia.net/anxieties-of-scale-and-infrastructure-aesthetics/">original post</a>
+
+- read Svensson's "Humanities Infrastructure" (2016)
+- Moro's question: who or what gets to be infrastructural?
+- putting pressure on: anything can be infrastructure
+- thinking infrastructurally to refine ways of looking at the humanities
+	- puts pressure on the fact that the idea of what the humanities are gets to be this strategic empty space that infrastructural thinking gets to help us map out
+- Svensson proposes three foci: translucence, flexibility, intensity
+
+### Examples
+- first looks at Maryland Institute for Technology in the Humanities
+- aesthetic tropes in these spaces, the classroom we're in
+	- kind of modular, tables and chairs on wheels, glass walls, dry-erase walls, saturated colours, tangle of cables, fridges, coffee machines, signs of recent catering, Sans Serif font, ample white space
+	- from tech start-ups to yoga studios
+- makes Moro think of the humanities centre relative to emerging aesthetic languages
+
+- returning to Svensson's transluence, flexibility, intensity
+	- when he says "big," not so much big data (but also big data); more big tent (welcome of DH into big tent of exclusivity and broadening of what the DH would/could be)
+- DH happens in public, interdisciplinary, requires DH to "merge in mutually non-threatening ways"
+	- seems like big DH can't keep still: chairs are always moving, roaming-ness as epistemic anxiety?
+- Miriam Posner to DH community: fund people and not projects
+	- difficulty of committing to a human being over time in such spaces
+- when we talk about objects of infrastructure, easy for people to fall out
+	- easy to theorize archive, but trickier to talk about archivists
+	- see: Robert Mcruer's <i>Crypt Theory</i>: compulsory able-bodiedness
+
+
+## Lilli Sihvonen
+- read Jentery Sayers' <a href="http://maker.uvic.ca/notbrand">"Make, Not Brand: DIY after Big Data"</a>, <a href="http://maker.uvic.ca/remaking/">"The Relevance of Remaking," and <a href="http://maker.uvic.ca/bclib15/">"The MLab: An Infrastructural Disposition"</a>
+
+- remake (a new version) versus re-version
+	- "an updated version of an individual cultural object or a product"
+- Sihvonen will consider how both remake and re-version apply to television series as well as other objects
+	- specifically looks at BumtsiBum!, which she argues serves as an archive
+
+- remaking as a way to understand history
+	- turns itself into an object of the past
+- re-version as a way to understand the history of an individual object
+	- looking at success, one understands why some things failed
+
+- example: TV show BumtsiBum! (original from 1997-2005) and remake from 2017
+- considerations of maker remake, scholarly purposed-remake, and commercial remake
+	- whereby watching the show in your living room turns the living room into a kind of lab
+
+
+<hr />
+
+
+# Discussion Time!
+- re-version and remake
+- Lilli: re-versions are about classics, but in order for something to be a classic, you have to give it time to rest
+- Jonathan R: death of cinema and rebirth of cinema in <i>Be Kind, Rewind</i>
+	- D: look up low-budget cosplay
+
+- Alex: spaces ostensibly designed to be used, re-designing space
+	- and putting up limitations to keep people from using it
+	- discriminatory usability can point to how things are usually designed to be usable, what is usable--in order to understand the "niceness" of design
+	- a kind of massive-scale infrastructural evilness is revealed
+
+- I mention grant forms and the difficulty to fill some of them out
+	- D: SSHRC forms used to be green and you couldn't use whiteout; maybe to limit number of applications
+	- J: difficulty and discrimination of filling out immigration forms as a kind of (Matthew Fuller's and SOMEONE's) evil media
+		- systematics of infrastructural that are evil
+
+- essay on "Exclusive Surfaces"--by whom?
+
+- D: English method as the shiny thing that's lying around, like deconstruction
+	- L: not convinced close reading is method
+- D: this is one reason DH is a problem for people outside of English; there's a dept of people over there that's been doing this for 80 years
+- Jeffrey: obsession with toolkits, different types of aural histories, configurations
+	- vs. English: produce methodology in concert with the thing that is the object of your study
+	- but that can become untenable at some point
+- D: one of the problems of interdisciplinarity is that "I can use your discipline but you can't use mine."
+	- how scientists talk about the poetic
+	- but poets don't get to talk about science?
+
+- Jeffrey: Timothy Morton using quantam physics in his writing, but there's the question of whether or not he's using the ideas correctly
+- D: that can be used against it; Nietzsche: "art is not a mirror, it is a hammer"
+
+- repeated idea over the past few days: the university as an institution creates certain kinds of subjects; disciplines and their discourses create certain kinds of knowledge
+- Renée Shar: "Develop your legitimate strangeness."
 
 
 
