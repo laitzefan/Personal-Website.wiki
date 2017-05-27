@@ -62,7 +62,7 @@ L = Lori Emerson
 - Erkki Huhtamo on topoi and what comes back in relation to media cultural discourses
 
 - approach to media used as tools, but tools with contexts that we seek to understand
-- for Jussi, MA is born out of "how to write in as part of narratives, these neglected histories ... these accidents, their undiscovered pasts that problematize problems of press ... complexify what technological change is"
+- for Jussi, MA is born out of "how to write it as part of narratives, these neglected histories ... these accidents, their undiscovered pasts that problematize problems of press ... complexify what technological change is"
 - combo of theoretical practice, hands-on practice, alternative histories that are still present, alternative temporalities
 	- alternative times of media that are not merely written as this neat, tidy historical narrative, but much more of a messy temporal scheme or diagram
 	- <b>different solutions to the problem of time, how we narrative, count, or diagram time</b>
