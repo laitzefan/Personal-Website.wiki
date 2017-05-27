@@ -65,13 +65,13 @@ L = Lori Emerson
 - for Jussi, MA is born out of "how to write it as part of narratives, these neglected histories ... these accidents, their undiscovered pasts that problematize problems of press ... complexify what technological change is"
 - combo of theoretical practice, hands-on practice, alternative histories that are still present, alternative temporalities
 	- alternative times of media that are not merely written as this neat, tidy historical narrative, but much more of a messy temporal scheme or diagram
-	- <b>different solutions to the problem of time, how we narrative, count, or diagram time</b>
+	- <b>different solutions to the problem of time, how we narrativize, count, or diagram time</b>
 - MA is not media history bc it doesn't write narratives of media in the same way, esp in relation to the other notion of technical time
 	- e.g. MAist Zielinski's deep time
 
 ### Darren on MA
 - Harold Innis' bias is problematized; any medium and culture is a tension between how culture imagines its relation to spatiality and temporality
-	- same for media: will a webpage be here five months for now, for example
+	- same for media: will a webpage be here five months from now, for example
 	- vs. stuff you want to get rid of: eWaste will be there forever, circulating in other ways
 
 - Wanda Strauven's reading omits a lot of media history research and alternative approaches to MA:
@@ -88,7 +88,7 @@ L = Lori Emerson
 - never institutionalized in one place, even though it has this German story
 - Innis pops up more in Wolfgang Ernst -- esp time-specificity applied to really technical circumstances
 	- <i>Eigenzeit</i>, time specificity of technical constitution
-	- we narrate radio or the computer, but there is a specificity of time as it operates in that machine: e.g. harddrive's speeds
+	- we narrate radio or the computer, but there is a specificity of time as it operates in that machine: e.g. hard drive's speeds
 	- these are the not-historical times that help to make these tech function
 
 - alternative histories of media that may be imaginary, things we forgot about (key since 1980s and 1990s)
@@ -107,7 +107,7 @@ L = Lori Emerson
 	- enough hermeneutics, let's do something in addition, to reapproach arch-canonical texts
 - can use MA talk about art, everyday life, material specificities, capacities of media as objects in a network (discourses, people, bodies, institutions), infrastructural questions thus start to expand
 
-- J: MA doesn't explain anything unless you give it context; do the work of explaining it
+- J: MA doesn't explain anything unless you give it context; have to do the work of explaining it
 
 
 <hr />
@@ -117,7 +117,7 @@ L = Lori Emerson
 - talk about what you've been thinking about; springboard for conversation
 
 ## Alex Custodio
-- see Custodio's <a href="http://residualmedia.net/a-feature-not-a-bug-fractals-and-video-game-glitches-as-nonnarrative-media/"">original post</a>
+- see Custodio's <a href="http://residualmedia.net/a-feature-not-a-bug-fractals-and-video-game-glitches-as-nonnarrative-media/">original post</a>
 
 - read Wolfgang Ernst's "Media Archaeography" (2013)
 - Custodio draws upon Ernst's idea of "generative set of rules and material that produce the musical impression"
@@ -130,7 +130,7 @@ L = Lori Emerson
 
 - looks at Microsoft Windows and Media Player that use fractals in their visualizations of music
 	- but can think of these visualizations in terms of the visual and auditory output that human senses recognize as different as opposed to cause-and-effect of playing an mp3
-	- see quote on pg 66: "Digital memory ignores the aesthetic diferences ... betwen data formats."
+	- see quote on pg 66: "Digital memory ignores the aesthetic differences ... between data formats."
 
 - looks at fractal art in Apothesis software
 	- take in more human input, but fractals made through mathematically rendered aesthetics
@@ -162,8 +162,12 @@ L = Lori Emerson
 - chose to focus on the e-book reader because it's an object that demonstrates, for Olibet, a "transcendence of materiality"
 	- argues that through the e-book, tactical experience of the book is lost, the nostaglic characteristics of the physical book
 		- notes the disappearance of the book and broader book culture, network of social interactions
-- LF: I am wary of nostalgia in a revered way. The e-book as a digital reproduction of originally pritned text possesses a specific kind of materiality that Parikka notes through his note of the signifiance of medium specificity for media archaeology; this not a question of loss as Olibet frames it so much as it is a question of difference
+- LF: I am wary of nostalgia in a revered way. The e-book as a digital reproduction of originally printed text possesses a specific kind of materiality that Parikka notes through his note of the signifiance of medium specificity for media archaeology; this not a question of loss as Olibet frames it so much as it is a question of difference
 		- see: Lisa Gitelman on <i>Paper Knowledge</i> (2014)
+
+- EDIT: Olibet notes for clarification:
+	- <i>the ebook reader (as many other devices that allows the storage of contents) is material itself and we should think about it as a material object, even though some rhetorical discourses say that it leads to the 'transcendence of materiality'. Moreover, I was not endorsing nostalgia about the paper book, but just reporting the major arguments that nostalgic people do."</i>
+	- LF: thank you for clarifying these important points, Yilenia.
 
 
 ## Jonathan Rozenkrantz
