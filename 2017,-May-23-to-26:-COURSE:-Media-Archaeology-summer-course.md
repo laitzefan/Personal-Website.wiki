@@ -1,5 +1,3 @@
-## <i>* Please check back regularly, as I will be updating these notes in real time* </i>
-
 LF = side note by Lai-Tze Fan
 
 J = Jussi Parikka
