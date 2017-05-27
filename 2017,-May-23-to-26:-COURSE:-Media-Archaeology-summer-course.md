@@ -166,7 +166,7 @@ L = Lori Emerson
 		- see: Lisa Gitelman on <i>Paper Knowledge</i> (2014)
 
 - EDIT: Olibet notes for clarification:
-	- <i>the ebook reader (as many other devices that allows the storage of contents) is material itself and we should think about it as a material object, even though some rhetorical discourses say that it leads to the 'transcendence of materiality'. Moreover, I was not endorsing nostalgia about the paper book, but just reporting the major arguments that nostalgic people do."</i>
+	- <i>"... the ebook reader (as many other devices that allows the storage of contents) is material itself and we should think about it as a material object, even though some rhetorical discourses say that it leads to the 'transcendence of materiality'. Moreover, I was not endorsing nostalgia about the paper book, but just reporting the major arguments that nostalgic people do."</i>
 	- LF: thank you for clarifying these important points, Yilenia.
 
 
@@ -221,7 +221,7 @@ L = Lori Emerson
 	- the very thing you exclusive ends up being constitutive of all natural geometry
 		- thinking of MA or British cultural studies in terms of disciplinary exclusion as well
 
-- J: the actual media history of fractals but there is also an element of camoflauge in the military for which fractals would be used
+- J: the actual media history of fractals but there is also an element of camouflage in the military for which fractals would be used
 	- non-entertainment history of fractals
 	- makes Parikka return to fun questions: what would Kittler say or do, Werner Herzog?
 - Alex: submarine signals could also use them; could use fractal signals to find sunken submarines as well
@@ -243,7 +243,7 @@ L = Lori Emerson
 
 - <b>we're getting into a conversation about temporality and linearity</b>
 - LF: I made a comment about rhetorical forward-moving history in B&G's remediation: new media "fulfilling the wish" of "old" media
-- NAME: proposal of Indigienous time that is residual, always layered
+- NAME: proposal of Indigenous time that is residual, always layered
 	- time is less about before and after, and is instead about simultaneity
 	- youths being treated with the same respect as the elders, bc they are the elders of the future
 
@@ -276,7 +276,7 @@ L = Lori Emerson
 	- its circulation, its afterlife--all visible once you start to think of the materiality
 	- beyond imagery
 
-- Peter: limitations of feasability of technology??; vs. "human desire" that recurs as a sort of adjacent possible
+- Peter: limitations of feasibility of technology??; vs. "human desire" that recurs as a sort of adjacent possible
 	- LF: this human desire doesn't hold ... it already assumes an idea of perfect representation that brings us back to B&G's remediation, as immediacy's ultimate aim is an "interfaceless" interface
 	- D: re: institutional push of universities for innovation that is kind of modernist
 		- LF: that is also really post-industrial neoliberal
@@ -302,7 +302,7 @@ L = Lori Emerson
 - What is the relationship of media archeology as a scholarly discipline to creative practice?
 	- media archaeology as creative practice
 	- and the other ways in which they can be performed
-- What are media archaeology’s blind spots, i.e., what does it NOt allow us to think?
+- What are media archaeology’s blind spots, i.e., what does it NOT allow us to think?
 	- cultural technique as it emerges comes from people related to Kittler, who kind of think of him as a paternal scholarly figure and reference point
 
 ### Hotspots of German media theory
