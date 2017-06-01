@@ -449,6 +449,10 @@ L = Lori Emerson
 	- ends on the role of soil itself in relation to dust bowls
 
 
+## Lai-Tze Fan
+- see my <a href="http://residualmedia.net/deform-destroy-erase-on-the-residue-of-cultural-techniques/">original post</a> here! (:
+
+
 ## Jason Lajoie
 - see Lajoie's <a href="http://residualmedia.net/working-notes-on-sternes-reformulation-of-bourdieu/">original post</a>
 
