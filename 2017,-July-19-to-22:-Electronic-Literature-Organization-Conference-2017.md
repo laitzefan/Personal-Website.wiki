@@ -53,3 +53,6 @@
 - drawing from these: getting Google to translate different forms of visual poems, from Mallarmé to Brathwaite
 - questions of translation from language to language to sound, for instance
 - Unikel and Kaiser are negotiating translation as well as hermeneutic issues: the question of users thinking of Google "sonifying" language, when this kind of attention doesn't occur in the types of machine-translation that happen everywhere and on an everyday basis, "from the finance sector to your Fitbit"
+
+- argue that differentiations are what make the text
+- see more info at: <a href="as-if.site">as-if.site</a>
