@@ -114,3 +114,30 @@ Shanmugapriya T and Nirmala Menon -- "Locating Literary Practices/Expressions in
 - ragamala paintings -- series of paintings comprising of classical music, poetry, art
 - chitra kavi -- renowned poetical form of Tamil literature
 	- word play with spatial exploration and structure of the poem is rendered in the form of an image
+
+- narratives of these works will affect several senses of the reader through its interfaces, images, audio, and videos
+- new literary expressions are re-imagining the e-lit in more pluralistic way in India
+
+
+Susie Cronin -- "Can we (still) Speak of a 'French' Digital Literature?"
+- looking at Oulipo writing group, considered latest and longest running experimental literary group 
+- offers a brief history of their development through French writers
+- compares with initial definitions of what e-lit is and supposed to do: "works with important literary aspects that take advantage of the capabilities and contexts provided by the stand-alone or networked computer"
+- categorical formulation of French digital literature suggests nationality more than practice
+	- but such lit is equally concerned with relationship with e-lit for creativity, as well as languages of creations
+- Serge Bouchardon's "Digital Literature in France" notes that Oulipan "poetry generated exclusively by the computer remains a European phenomenon, and more specifically French"
+
+- since Internet has made content more accessible, e-lit has only become more and more international, as seen in ELC Volume 3
+
+
+Roberta Iadevaia -- "(Ghosts of the) Generative Literature in Italy Between Past, Present and Future"
+- art created with the use of an autonomous system, generally not human system, by virtue of processes created by the artist
+- computer-generated work that is programmed by algorithms
+- looking at Nanni Balestrini's work, including series of works on Tristano
+	- including recycled 139 single-minute clips to generate 10 minute "chapters"
+	- but in a talk with Balestrini, he tells Iadevaia that he is deeply skeptical of notions of "electronic literature"
+
+- after Balestrini, Iadevaia considers a "classical period" of e-lit between 1985 and 1995
+- at the same time in Italy, there were other social hacking experiments, video and VR installations, generative works
+- also Italian automatic text generators, with more than 80,000 results
+	- popular approach: mostly satirical
