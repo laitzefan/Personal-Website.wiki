@@ -56,7 +56,7 @@
 - Unikel and Kaiser are negotiating translation as well as hermeneutic issues: the question of users thinking of Google "sonifying" language, when this kind of attention doesn't occur in the types of machine-translation that happen everywhere and on an everyday basis, "from the finance sector to your Fitbit"
 
 - argue that differentiations are what make the text
-- see more info at: <a href="as-if.site">as-if.site</a>
+- see more info: <a href="as-if.site">as-if.site</a>
 
 
 ## Gustaf Tempelhoff -- "Platform Design for Site-specific Digital Literature"
@@ -69,7 +69,7 @@
 ## Jody Zellen -- "News Wheel and Other News Art Projects"
 - scans copies of newspapers and uses them in large-scale installations
 - while Zellen has been working on news-consumption (and art) for a while, she has been adapting her approach to think about current ways in which we receive the news
-- offers examples of her new app: NewsReel, 2015
+- offers examples of her new app: News Wheel, 2015
 	- recently presented as an interactive installation
 - ex. Without a Trace (2009, updated 2016)
 	- current headline from NY Times juxtaposed with featured international news image
@@ -92,6 +92,7 @@
 - hubris-filled Tweets, when filtered through their Trumpet, at least offers some hidden digital poesis
 
 
+
 <hr />
 
 
@@ -103,13 +104,13 @@ Shanmugapriya T and Nirmala Menon -- "Locating Literary Practices/Expressions in
 - twitterfiction
 - Q: are these cultural practices considered electronic literature?
 
-- Souvik Mukherjee - "No Country for E-Lit: India and Electronic Literature"
+- considers Souvik Mukherjee's article "No Country for E-Lit: India and Electronic Literature"
 	- analyzes non-literarity and oral storytelling in India
 - embedded images and musical modes with text in literature
 
 - considers how we can consider types of lit in India in terms of e-lit
 
-- pattachitra (cloth + picture) -- monograph poem
+- pattachitra (cloth + picture), monograph poem
 	- reader has to interact with both text and image in order to understand poem
 - ragamala paintings -- series of paintings comprising of classical music, poetry, art
 - chitra kavi -- renowned poetical form of Tamil literature
@@ -137,7 +138,8 @@ Roberta Iadevaia -- "(Ghosts of the) Generative Literature in Italy Between Past
 	- including recycled 139 single-minute clips to generate 10 minute "chapters"
 	- but in a talk with Balestrini, he tells Iadevaia that he is deeply skeptical of notions of "electronic literature"
 
-- after Balestrini, Iadevaia considers a "classical period" of e-lit between 1985 and 1995
+- Iadevaia considers a "classical period" of e-lit between 1985 and 1995
 - at the same time in Italy, there were other social hacking experiments, video and VR installations, generative works
 - also Italian automatic text generators, with more than 80,000 results
 	- popular approach: mostly satirical
+
