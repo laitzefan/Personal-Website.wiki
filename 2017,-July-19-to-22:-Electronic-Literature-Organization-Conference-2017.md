@@ -1,5 +1,3 @@
-# 2017 July 19-22 - Electronic Literature Organization conference 2017
-
 ## <i>* Please check back regularly, as I will be updating these notes in real time* </i>
 
 <b>LF</b> = side note by Lai-Tze Fan
@@ -22,3 +20,4 @@
 - projection through a cylinder (3D spaces)
 - example of one experiment featuring an incantation of calmness and organicism, but still "structurally wondrous" in projections in public spaces
 
+- translation problem as they cannot represent Chinese in the code
