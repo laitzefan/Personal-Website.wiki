@@ -21,3 +21,11 @@
 - example of one experiment featuring an incantation of calmness and organicism, but still "structurally wondrous" in projections in public spaces
 
 - translation problem as they cannot represent Chinese in the code
+
+
+## Susana Sulic - "Mar Muerto"
+- Cyvers poem: configuration of words from French and English
+	- cyber, vers, verse, verset, poetry, and so forth
+- was able at the time of Cyvers to be free of copyright ("copyleft") in connection with scientific interests
+- presents Dead Sea poem as a discussion of her motivations; partly meant to be a performance
+
