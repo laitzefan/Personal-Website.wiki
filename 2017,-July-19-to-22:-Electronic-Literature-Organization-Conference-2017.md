@@ -141,5 +141,6 @@ Roberta Iadevaia -- "(Ghosts of the) Generative Literature in Italy Between Past
 - Iadevaia considers a "classical period" of e-lit between 1985 and 1995
 - at the same time in Italy, there were other social hacking experiments, video and VR installations, generative works
 - also Italian automatic text generators, with more than 80,000 results
-	- popular approach: mostly satirical
 
+- identifies main features of Italian automatic text generators:
+	- ludic approach, satirical intent, underground culture, prejudice against the possibility of using digital devices for literary purposes
