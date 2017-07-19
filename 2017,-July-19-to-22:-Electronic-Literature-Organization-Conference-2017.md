@@ -90,3 +90,27 @@
 	- a boy gets a trumpet for a mute swan so it can find love
 - the machine only works when Trump tweets from his @realdonaldtrump account, so he has the launch codes to this device
 - hubris-filled Tweets, when filtered through their Trumpet, at least offers some hidden digital poesis
+
+
+<hr />
+
+
+## PANEL: "E-lit World: S[outh]-N[orth]-E[ast]-W[est]"
+
+Shanmugapriya T and Nirmala Menon -- "Locating Literary Practices/Expressions in Indian Digital Spaces"
+- e-lit in India: digital culture includes textual practices, updating statuses, texting, digital photos, videos, etc.
+- new ways of practicing literature: SMS novels, social media network narratives, poetry, flash fiction
+- twitterfiction
+- Q: are these cultural practices considered electronic literature?
+
+- Souvik Mukherjee - "No Country for E-Lit: India and Electronic Literature"
+	- analyzes non-literarity and oral storytelling in India
+- embedded images and musical modes with text in literature
+
+- considers how we can consider types of lit in India in terms of e-lit
+
+- pattachitra (cloth + picture) -- monograph poem
+	- reader has to interact with both text and image in order to understand poem
+- ragamala paintings -- series of paintings comprising of classical music, poetry, art
+- chitra kavi -- renowned poetical form of Tamil literature
+	- word play with spatial exploration and structure of the poem is rendered in the form of an image
