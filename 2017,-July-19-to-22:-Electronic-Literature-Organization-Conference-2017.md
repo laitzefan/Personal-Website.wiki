@@ -46,9 +46,10 @@
 
 
 ## Joshua Unikel and Zachary Kaiser -- "As // If: Visual Poetry and Machine Translations"
-- The Reader's Project (John Caley) exhibits a lot of iterations
-- from Abraham A., roll of the dice as thinking about role of readers
-- Caplan and Swanson's 80 of a 1000 -- medium of posters and represented in Google
+- in conversation with previous projects: 
+	- The Reader's Project (John Caley) exhibits a lot of iterations
+	- from Abraham Avnisan, roll of the dice as thinking about role of readers
+	- Caplan and Swanson's 80 of a 1000 -- medium of posters and represented in Google
 
 - drawing from these: getting Google to translate different forms of visual poems, from Mallarmé to Brathwaite
 - questions of translation from language to language to sound, for instance
@@ -56,3 +57,7 @@
 
 - argue that differentiations are what make the text
 - see more info at: <a href="as-if.site">as-if.site</a>
+
+
+## Gustaf Tempelhoff -- "Platform Design for Site-specific Digital Literature"
+- 
