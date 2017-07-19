@@ -60,4 +60,16 @@
 
 
 ## Gustaf Tempelhoff -- "Platform Design for Site-specific Digital Literature"
-- 
+- in connection to Byderhand Tuinverse project (discussed earlier in this same panel), Tempelhoff further explores questions of site-specific literature
+- currently in early stages of development of an app that allows people to write site-specific lit and see what others have written
+	- searches most popular area based on site/GPS coordinates (so, famous bridges, etc.)
+	- then people can read and write literature or poetry tagged to these spaces
+
+
+## Jody Zellen -- "News Wheel and Other News Art Projects"
+- scans copies of newspapers and uses them in large-scale installations
+- while Zellen has been working on news-consumption (and art) for a while, she has been adapting her approach to think about current ways in which we receive the news
+- offers examples of her new app: NewsReel, 2015
+	- recently presented as an interactive installation
+- ex. Without a Trace (2009, 2016)
+	- current headline from NY Times juxtaposed with featured international news image
