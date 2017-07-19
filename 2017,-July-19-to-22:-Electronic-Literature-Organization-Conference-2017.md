@@ -39,7 +39,7 @@
 - interests: research, diversity knowledge/education, multi-sensory immersive experiences, aspects of performativity and embodiment, and tech/design aspects
 
 
-## Joshua Enslen and Alaina Enslen - "'As Aves que Aqui Twittam': Visualizing the Influence of 'Canção do
+## Joshua Enslen and Alaina Enslen -- "'As Aves que Aqui Twittam': Visualizing the Influence of 'Canção do
 Exílio' in New Media"
 - hundreds of pastiches as well as parodies from an old poem about Brazil
 - discusses a visualization of how many of these interactions with this poem came from projects with at least one female author
