@@ -86,7 +86,7 @@
 - custom-coded drawing robot that captures Tweets by Trump on a continuous scrolling sheet of paper
 	- a "single-serve drawing machine" that is build around Trump
 - feeds this paper into a paper shredder and a fan blows up the shreds to look like confetti (hahaha)
-- White's 1970 children's book, <i>The Trumpet of the Swan</i>
+- based on EB White's 1970 children's book, <i>The Trumpet of the Swan</i>
 	- a boy gets a trumpet for a mute swan so it can find love
 - the machine only works when Trump tweets from his @realdonaldtrump account, so he has the launch codes to this device
 - hubris-filled Tweets, when filtered through their Trumpet, at least offers some hidden digital poesis
