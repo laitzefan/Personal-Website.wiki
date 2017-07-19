@@ -81,6 +81,8 @@
 
 
 ## Andy Simionato and Karen Ann Donnachie -- "The Trumpet of the Swan, 2017"
+<img src="https://pbs.twimg.com/media/DFGooDMXkAAS8tG.jpg" width=300px height=500px>
+
 - custom-coded drawing robot that captures Tweets by Trump on a continuous scrolling sheet of paper
 	- a "single-serve drawing machine" that is build around Trump
 - feeds this paper into a paper shredder and a fan blows up the shreds to look like confetti (hahaha)
