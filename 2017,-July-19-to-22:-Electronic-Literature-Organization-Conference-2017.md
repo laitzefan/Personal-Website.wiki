@@ -71,5 +71,20 @@
 - while Zellen has been working on news-consumption (and art) for a while, she has been adapting her approach to think about current ways in which we receive the news
 - offers examples of her new app: NewsReel, 2015
 	- recently presented as an interactive installation
-- ex. Without a Trace (2009, 2016)
+- ex. Without a Trace (2009, updated 2016)
 	- current headline from NY Times juxtaposed with featured international news image
+- ex. News Wheels
+	- explores the poetics of ever-changing news headlines
+	- everyday brings in 9 pie shapes from 9 diff newspapers; spin the wheel and brings one of nine headlines; overlaps them to make them look like linear, coherent poetry
+	- can click and drag words like refrigerator magnets
+- exs. Four Square, Time Jitters
+
+
+## Andy Simionato and Karen Ann Donnachie -- "The Trumpet of the Swan, 2017"
+- custom-coded drawing robot that captures Tweets by Trump on a continuous scrolling sheet of paper
+	- a "single-serve drawing machine" that is build around Trump
+- feeds this paper into a paper shredder and a fan blows up the shreds to look like confetti (hahaha)
+- White's 1970 children's book, <i>The Trumpet of the Swan</i>
+	- a boy gets a trumpet for a mute swan so it can find love
+- the machine only works when Trump tweets from his @realdonaldtrump account, so he has the launch codes to this device
+- hubris-filled Tweets, when filtered through their Trumpet, at least offers some hidden digital poesis
