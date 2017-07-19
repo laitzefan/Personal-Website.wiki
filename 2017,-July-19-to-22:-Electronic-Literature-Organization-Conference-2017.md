@@ -36,3 +36,11 @@
 	- can read or look at the poem, watch an animation, listen to a musical piece
 - a reading experience that is multi-sensory
 - very collaborative project that led to more than 120 versions of the poems
+- interests: research, diversity knowledge/education, multi-sensory immersive experiences, aspects of performativity and embodiment, and tech/design aspects
+
+
+## Joshua Enslen and Alaina Enslen - "'As Aves que Aqui Twittam': Visualizing the Influence of 'Canção do
+Exílio' in New Media"
+- hundreds of pastiches as well as parodies from an old poem about Brazil
+- discusses a visualization of how many of these interactions with this poem came from projects with at least one female author
+- exhibition that visualized these poems in thread; Joshua describes this installation as "Brazilian history as text in motion"
