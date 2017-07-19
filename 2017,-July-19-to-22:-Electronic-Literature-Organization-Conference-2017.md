@@ -29,3 +29,10 @@
 - was able at the time of Cyvers to be free of copyright ("copyleft") in connection with scientific interests
 - presents Dead Sea poem as a discussion of her motivations; partly meant to be a performance
 
+
+## Franci Greyling, Bernard Odendaal, Gustaf Tempelhoff -- "Byderhand Tuinverse (At Hand: Garden Poetry)"
+- locative experiment with a botanical garden in South Africa called Byderhand Tuinverse
+- integrates garden poems through QR codes throughout green space, benches, etc.
+	- can read or look at the poem, watch an animation, listen to a musical piece
+- a reading experience that is multi-sensory
+- very collaborative project that led to more than 120 versions of the poems
