@@ -39,8 +39,17 @@
 - interests: research, diversity knowledge/education, multi-sensory immersive experiences, aspects of performativity and embodiment, and tech/design aspects
 
 
-## Joshua Enslen and Alaina Enslen -- "'As Aves que Aqui Twittam': Visualizing the Influence of 'Canção do
-Exílio' in New Media"
+## Joshua Enslen and Alaina Enslen -- "'As Aves que Aqui Twittam': Visualizing the Influence of 'Canção do Exílio' in New Media"
 - hundreds of pastiches as well as parodies from an old poem about Brazil
 - discusses a visualization of how many of these interactions with this poem came from projects with at least one female author
 - exhibition that visualized these poems in thread; Joshua describes this installation as "Brazilian history as text in motion"
+
+
+## Joshua Unikel and Zachary Kaiser -- "As // If: Visual Poetry and Machine Translations"
+- The Reader's Project (John Caley) exhibits a lot of iterations
+- from Abraham A., roll of the dice as thinking about role of readers
+- Caplan and Swanson's 80 of a 1000 -- medium of posters and represented in Google
+
+- drawing from these: getting Google to translate different forms of visual poems, from Mallarmé to Brathwaite
+- questions of translation from language to language to sound, for instance
+- Unikel and Kaiser are negotiating translation as well as hermeneutic issues: the question of users thinking of Google "sonifying" language, when this kind of attention doesn't occur in the types of machine-translation that happen everywhere and on an everyday basis, "from the finance sector to your Fitbit"
