@@ -190,3 +190,36 @@
 	- Scott: difference with an artwork that Jhave Johnston has done is that the code is retraining itself continuously
 	- becomes more like formal poetry with aesthetic decisions of how things go together
 
+
+<hr />
+
+
+## PANEL: "E-Lit &/as Memory"
+
+## Jessica Pressman -- "Remembering Books in Electronic Literature: Ice-Bound Compendium as Archive and Aesthetics of Bookishness"
+<img src="https://pbs.twimg.com/media/DFMCYY4WAAEUD4i.jpg" width=550px height=400px>
+
+- covers e-lit game piece <i>Ice-Bound Compendium</i> and thinks about its potential for deep, close-reading in the vein of an aesthetic of bookishness
+- ice-bound is about archival: literally freezing a thing in ice
+	- reading this provokes questions of how previous readers have read the text
+- the memory of books haunts the novel, book becomes a fetish symbol
+	- year of 2034 where someone has a leather-bound book, an arresting anachronism
+- in thinking about the book as an artifact, we're prompted to think about literary production
+- the ways the text uses books is as familiar (distantly), almost uncanny
+
+
+## Alex Saum-Pascual -- "Memory Traces: Printed E-Lit as a Site for Remembrance"
+- discussing Spanish text (eek, I didn't get the name! Does anyone have it??)
+- thinking about digital objects in terms of embodiment, and, in reference to German Sierra's argument that digital objects are performances
+- read new digital techniques for writing as building on decomposition of "novelistic" form
+- close-reads a page of text as an image of writing over writing--describes it as a palimpsest
+- printed page of code as "useless code"
+	- tension between the depth of code and the flatness of print
+	- illegible to the human as text, legible to the human eye, and illegible to the machine
+- Walter Benjamin: memory is the medium of experience
+	- his argument invites excavation and constant looping that separates ideas of memory and history
+- memory depicted as a current, running like a river
+	- she earlier made a reference to Steven Hall's <i>Raw Shark Texts</i>, which represents information as water as well
+- Wolfgang Ernst on memory of objects that create their own time (writing their own narratives?)
+	- machines constantly dealing with human information in a non-human way
+	- machines writing a memory of the past
