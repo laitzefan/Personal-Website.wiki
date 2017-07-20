@@ -144,3 +144,21 @@
 
 - identifies main features of Italian automatic text generators:
 	- ludic approach, satirical intent, underground culture, prejudice against the possibility of using digital devices for literary purposes
+
+
+
+
+<hr />
+<hr />
+
+
+
+# July 20: DAY 2
+
+## Workshop: Reading Infinity in 5 Minutes
+
+- workshop leader Hannah Ackerman asks:
+	- how do you read texts that are potentially infinite?
+	- knowing there's an algorithm towards infinity, how does this influence your reading?
+
+- round of introductions
