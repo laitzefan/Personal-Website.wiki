@@ -161,4 +161,22 @@
 	- how do you read texts that are potentially infinite?
 	- knowing there's an algorithm towards infinity, how does this influence your reading?
 
-- round of introductions
+- round of introductions, with descriptions of interests in e-lit and specific texts
+	- Sigrid
+	- Hannah: struggling between the system and the text
+	- Chris: working on creative poetry and generative text
+	- Ekaterina: artist therapy, interested by potential of the accident
+	- Scott Rettberg: history and conception of generative texts as being "infinite" re: machine-learning
+		- recommends reading Sunshine 69
+	- Lai-Tze Fan: ideas of finality and closure in reading text versus "infinite" texts, issues of finality and the finite: finite materiality, finite resources, etc.
+	- Dina/Dena: 
+
+
+## Discussion
+- Hannah: argument that if it is infinity, readers may make the decision to stop that much earlier
+	- when can you say "I have read it"?
+	- Or do you stop when you realize you've figured it out enough?
+- Dina/Dena: many different types of infinity; here has to be a taxonomy of infinity: ex. finite set of lines combined in infinite ways, etc.
+- Chris: it might be more correct to say that the text is unbounded than infinite
+- Scott: how do you read a text that can suggest infinitude, or has structures that we're just not accustomed to
+	- what's the role of the reader, what's a professional reading?
