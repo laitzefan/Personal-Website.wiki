@@ -12,7 +12,7 @@
 
 # July 19: DAY 1
 
-## PANEL: Session 7 Lighting Talks
+## PANEL: Lightning Talks: Digital Poesis, Digital Poetics
 
 ## Jhave Johnston - "CURVED: Literature for Bilingual Immersive Multi-Screen Environments"
 - presents CURVED, which explores the affordances of curved interactive 3D text--onto 3D objects and spaces
