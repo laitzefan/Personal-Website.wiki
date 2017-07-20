@@ -234,3 +234,10 @@
 - sound file of the mp3: behind the sound, the ghost in the mp3 is an inverse reading
 - towards creating genre-specific listening habits, every noise is read by the machine first and then fed back to the reader
 
+
+## Q & A
+- Jessica: in this cultural moment, we do not mean one thing by "book"; wants us to read for bookish content
+	- artists are already doing this, including artists that work in print/books
+
+- Q to Jessica: do bookish objects fall into specific genres or disciplines?
+- A: trying to categorize different objects according to genre or aesthetic or how they represent "book" is a larger intellectual question/problem
