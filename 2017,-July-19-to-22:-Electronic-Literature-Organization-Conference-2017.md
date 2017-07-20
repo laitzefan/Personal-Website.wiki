@@ -155,7 +155,7 @@
 
 # July 20: DAY 2
 
-## Workshop: Reading Infinity in 5 Minutes
+## Workshop: "Reading Infinity in 5 Minutes"
 
 - workshop leader Hannah Ackerman asks:
 	- how do you read texts that are potentially infinite?
