@@ -98,7 +98,7 @@
 
 ## PANEL: "E-lit World: S[outh]-N[orth]-E[ast]-W[est]"
 
-Shanmugapriya T and Nirmala Menon -- "Locating Literary Practices/Expressions in Indian Digital Spaces"
+## Shanmugapriya T and Nirmala Menon -- "Locating Literary Practices/Expressions in Indian Digital Spaces"
 - e-lit in India: digital culture includes textual practices, updating statuses, texting, digital photos, videos, etc.
 - new ways of practicing literature: SMS novels, social media network narratives, poetry, flash fiction
 - twitterfiction
@@ -120,7 +120,7 @@ Shanmugapriya T and Nirmala Menon -- "Locating Literary Practices/Expressions in
 - new literary expressions are re-imagining the e-lit in more pluralistic way in India
 
 
-Susie Cronin -- "Can we (still) Speak of a 'French' Digital Literature?"
+## Susie Cronin -- "Can we (still) Speak of a 'French' Digital Literature?"
 - looking at Oulipo writing group, considered latest and longest running experimental literary group 
 - offers a brief history of their development through French writers
 - compares with initial definitions of what e-lit is and supposed to do: "works with important literary aspects that take advantage of the capabilities and contexts provided by the stand-alone or networked computer"
@@ -131,7 +131,7 @@ Susie Cronin -- "Can we (still) Speak of a 'French' Digital Literature?"
 - since Internet has made content more accessible, e-lit has only become more and more international, as seen in ELC Volume 3
 
 
-Roberta Iadevaia -- "(Ghosts of the) Generative Literature in Italy Between Past, Present and Future"
+## Roberta Iadevaia -- "(Ghosts of the) Generative Literature in Italy Between Past, Present and Future"
 - art created with the use of an autonomous system, generally not human system, by virtue of processes created by the artist
 - computer-generated work that is programmed by algorithms
 - looking at Nanni Balestrini's work, including series of works on Tristano
