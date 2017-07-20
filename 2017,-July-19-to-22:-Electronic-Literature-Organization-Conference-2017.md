@@ -174,7 +174,7 @@
 	- Oscar: history of computation poetics, looking mostly at generative stuff and thinking about process- and output-oriented reading; questions of value that come from excess vs. bits that only you have read so it has a lot of singular value (reading something that no one else has read)
 	- Dina/Dena Larson: finite/infinite storytelling vs. how people read these kinds of output, input; Dena tends to read the algorithm
 
-## Discussion
+### Discussion
 - Hannah: argument that if it is infinity, readers may make the decision to stop that much earlier
 	- when can you say "I have read it"?
 	- Or do you stop when you realize you've figured it out enough?
