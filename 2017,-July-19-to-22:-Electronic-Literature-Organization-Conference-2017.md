@@ -223,3 +223,13 @@
 - Wolfgang Ernst on memory of objects that create their own time (writing their own narratives?)
 	- machines constantly dealing with human information in a non-human way
 	- machines writing a memory of the past
+
+
+## Lendl Barcelos -- "CMPRSSNST CNTRFCTS; or, Listening Away from Algorithmic Artifacts"
+- looking at Glenn McDonald's Every Noise at Once, an algorithmic website that organizes genres based on predicted listener interest
+- considering how sound files additionally exist as a textual condition mediated by its codes, markings, and markings that we give to it semantically
+- discusses xenopoetics (reference to Christian Bök?) as reading/writing in different points of view that are not only about the human experience or reading
+	- <b>LF</b>: the way Barcelos addresses it, sounds like a mediation of omission, erasure: what is lost
+	- <b>LF</b>: I quite like this as a form of rebellion or Oulipian writing
+- sound file of the mp3: behind the sound, the ghost in the mp3 is an inverse reading
+- towards creating genre-specific listening habits, every noise is read by the machine first and then fed back to the reader
