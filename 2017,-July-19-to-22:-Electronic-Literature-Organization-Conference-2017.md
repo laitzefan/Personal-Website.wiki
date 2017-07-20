@@ -169,8 +169,10 @@
 	- Scott Rettberg: history and conception of generative texts as being "infinite" re: machine-learning
 		- recommends reading Sunshine 69
 	- Lai-Tze Fan: ideas of finality and closure in reading text versus "infinite" texts, issues of finality and the finite: finite materiality, finite resources, etc.
-	- Dina/Dena: 
-
+	- Priya: digital culture in Indian literature, social media forms of writing
+	- Rico (?): questions of preservation and memory in libraries, thinking of online communities of preservation and relaying information for the future in a way that stays readable
+	- Oscar: history of computation poetics, looking mostly at generative stuff and thinking about process- and output-oriented reading; questions of value that come from excess vs. bits that only you have read so it has a lot of singular value (reading something that no one else has read)
+	- Dina/Dena Larson: finite/infinite storytelling vs. how people read these kinds of output, input; Dena tends to read the algorithm
 
 ## Discussion
 - Hannah: argument that if it is infinity, readers may make the decision to stop that much earlier
@@ -180,3 +182,11 @@
 - Chris: it might be more correct to say that the text is unbounded than infinite
 - Scott: how do you read a text that can suggest infinitude, or has structures that we're just not accustomed to
 	- what's the role of the reader, what's a professional reading?
+	- should you also be reading the code, which is indeed a finite experience?
+- Oscar: Jonathan Basile has a project online on Borges' library called <a href="https://libraryofbabel.info/">Library of Babel</a>
+- Oscar: gives example of infinite text of Twitter that's continous feed by humans (and bots, Scott adds)
+
+- D/D: is looking at generative work looking at a black box of output?
+	- Scott: difference with an artwork that Jhave Johnston has done is that the code is retraining itself continuously
+	- becomes more like formal poetry with aesthetic decisions of how things go together
+
