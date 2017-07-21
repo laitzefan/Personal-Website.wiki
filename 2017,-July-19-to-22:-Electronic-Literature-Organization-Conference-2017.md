@@ -453,3 +453,30 @@ Natalia Fedorova (Smolny Institute, Russia)
 
 ## Angelica Huizar -- "Poetic Transliteration, Metaphysical Transpositions in Brazilian Digital Poetries"
 <i>Sorry to have missed this; I had to run off to set up tech in my own roundtable!!</i>
+
+
+
+<hr />
+
+
+
+John Cayley and Daniel C. Howe -- "Reading Language Art"
+- The Readers Project is designed to explore culture of human reading, also to think about how reading is changing face of new economic and technological systems
+- how might reading be appreciated as art by the everyday art goer?
+- Jeremie Benquin (sp?) erased all volumes of Proust and kept the eraser bits
+
+- in project, space is organized via 2d cellular autonoma
+- word you're reading stays in one place, but the "neighbours" move around
+- the readers are often blocked from search engines bc of their terms of service
+	- but Daniel has his own browser with terms of service so what you surf and create belongs to him
+
+- question of ownership of data--these should be things we should be able to negotiate without regards to commercial values
+- Perigram reader uses frequency information to examine its broader neighbourhood, only looks at n-grams from a particular neighbourhood
+	- doesn't know its immediate text, but it knows its context
+	- "within its own world, within the world of reading"
+- if you look at it without the context of the page, just a generator; but on the page, indicates distracted, disrupted, perturbed reading patterns that are plausible
+- perigrammic 3-gram words can be thought of as natural language
+
+### Demo
+- compares spawning perigrammic reading to distracted reading when you are looking all over the place while you are reading
+- text is red (central), black (neighbours), and grey (background text), and text is highlighted based on whether it can "spawn" from the central red
