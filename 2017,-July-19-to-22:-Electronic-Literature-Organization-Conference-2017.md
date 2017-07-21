@@ -343,3 +343,24 @@
 	- for media studies, this might be the less interesting route to pursue
 	- as critics, free to explore other ways of approaching the problem
 	- as artists, expands what types or modes of production become available to us, but while necessitating letting go of the category of authorship
+
+- Q: Manuel: very active writing is creation of external recognizer that gives him his own subjectivity after the fact; when escalating the process with machine-learning neural network agents that produce automated writing, there's a sense in which subjectivity is being dispersed, delegated, capitalized. How do you see this in terms of the self, the human self, what's happening to the human self?
+- A: concrete example: Mind Virus performance from the other night--actors functioning as automaton; lag between input and output compressed as if no process occurs
+	- simulating the robotic, while it's of course improvisation
+	- invites us to think about shift between the two: moment of reflection claimed for the human vs. the dumb, stupid, immediate real time that gets claimed for the machine
+	- Facebotlish = non-human language for machines to speak among themselves; this will be used to re-write what we mean by self in itself; the interior vs. the exterior that the machine usually claims
+	- we have to rethink the heuristics to distinguish between human and machine, and this exercise of distinction might not even be a productive one
+	- ascemic as a strategy?
+	- re: Hayles, must accept that meaning-making is no longer the exclusive province of the human
+	- interior/exterior, automated/reflexive as necessary heuristics to approach problems, but they quickly become complicated and we will need a new heuristic
+
+- Q: how would you find the unconscious, where would you look for it, and would you?
+- A: moving away from automatic writing whereby automation in writing becomes a result of the unconscious
+	- What's happening now is slightly different
+	- not sure that the unconscious the primary term any longer; artists Raley have been working with are much more interested in the machine symbolic
+
+- Q: Kathi Berens: how do we have so many self-published authors. Can you contrast some of this writing with genre and constraints of genre as we understood it before machine writing? If one characteristic of genre is constraint, how do millions of self-pub authors correspond to older generic-based pleasures?
+- A: a certain pleasure in constraint, the formula, the restraint, that we imagine gives us the space for deviance
+	- also, removal of choice as experience of pleasure bc one doesn't have to confront oneself
+	- Calvino's early piece of cybernetics and ghosts: he has nice schema in terms of order vs. disorder, with latent sense of pleasure imagined for readers, perception of that distinction in perceiving a structure and then breaking it
+
