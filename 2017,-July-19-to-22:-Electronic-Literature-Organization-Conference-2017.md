@@ -406,3 +406,8 @@ Natalia Fedorova (Smolny Institute, Russia)
 	- <b>LF: I write about Bruno Schulz, loss and erasure of text, and Jonathan Safran Foer's <i>Tree of Codes</i> in a forthcoming article in <a href="https://wwwapps.cc.umanitoba.ca/publications/mosaic/"><i>Mosaic: An Interdisciplinary Critical Journal</i></a></b>
 - discusses serious difficulty in trying to translate Schulz's complexity
 
+### Ariane Savoie
+- translated three works, one of which was a text generator, creating challenges in sentence structure, choice of words, semantics, etc.
+- "translation" in Latin: passing from one light to another
+- "translation" old French: passing from one place to another
+- because of the challenge of finding French works in dominant English e-lit collections, for Savoie, Rendering project as a translation challenge became a task of finding artifacts--including through physical archives
