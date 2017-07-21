@@ -421,8 +421,24 @@ Natalia Fedorova (Smolny Institute, Russia)
 ## PANEL: "Forms of Translation: Experimental Texts Rewritten as Migrations to Digital Media"
 
 ## Marjorie Luesebrink and Stephanie Strickland -- "Axolotls and Perfume Bottles"
+
+- Strickland describes art work of Regina Célia Pinto’s <i>Axolotls</i>, walking through paths of Cortaza's story in various choices
 - migrated work transformed by idiosyncratic website
 - glass barrier becomes a portal in the idea of deep diving into the screen
-- Strickland describes art work of Regina Célia Pinto’s <i>Axolotls</i>, walking through paths of Cortaza's story in various choices
 - 1999-2004 webbooks by Pinto that are influenced by magic realism, and especially by Vilem Flusser
 	- esp. Flusser's treatment of technological apparatuses, where new affordances precede human use (the medium shapes its use to a degree)
+
+- fourth option: Ax-box, a mediation of changing perceptions
+- readers invited to participate by creating their own animations and are prompted to send them to author
+- fifth choice: reader asked to participate by playing a game
+
+- considers earlier text by MD Coverley and Stephanie Strickland, <i>To Be Here as Stone Is</i>
+	- traces a path that breaks out of the interior of a perfume bottle
+	- "no worlds but us, in chains of glass"
+- digital text that is technically reworked compensates for unwanted translation
+
+
+## Donna Leishman -- "Cautionary Tale: Stories Made and Distributed through the Internet"
+- plays slides of early print productions about Little Red Riding Hood
+
+
