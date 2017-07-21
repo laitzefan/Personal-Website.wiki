@@ -295,3 +295,51 @@
 - "Nonsense paper" by someone who has no knowledge of physics allowed him to write an accepted conference paper just through autocomplete with words like "nuclear"
 - Raley did the same thing about e-lit for the audience here (wish I had a photo of this slide, haha)
 - considers automated reporting bots, or machine generated political speeches
+- where we have single people putting the word "I" to collaborative (with machine) writing, non-human agents cannot be named in individualism: cannot be capital-N named
+	- in this sense, text generators are the last step in non-authorship
+
+### Modes of production
+1. Immanent critique
+	- ex. embracing Google as a control mechanism, like Google poetics
+	- but see project: 10 Poems ruthlessly mangled by Google Translate
+	- Google Translate Beatbox
+	- How it is by John Cayley and Daniel C. Howe
+	- The Apostrophe Engine by Bill Kenney and Darren Wershler
+
+2. Intensification
+	- not acceleration, but a kind of tunnelling in to the conditions of language in the contemporary moment
+	- spam poetry, "flarf"
+	- ex. Stewart Home's <i>Blood Rites of the Bourgeoisie</i>
+	- Hito Steyrl: "In a few hundred thousand years extraterrestrial forms of intelligence incredulously sift through our wireless communications"
+
+3. Translation
+	- translation of technolinguistic doxa that undergirds 
+	- ex. artists and writers that work with text generators, Twitter bots, MashBOT
+	- Johannes Helden and Hakan Jonson's <i>Evolution</i>--proper origins are unknown, so radical that it can only be representational
+
+4. Glitch aesthetics
+	- Andreas Jacob' works, including <i>Semantic Disturbances</i>
+
+5. Concatenation
+	- word chosen so not to suggest humans and machines working harmoniously together
+	- ex. John Cayley - <i>The Listeners</i>
+
+
+### Otso Huopaniemi's <i>love.abz</i>
+- human performers lie on the floor with their eyes closed and collective improvise love story for machines
+- machines capturing voices in database out of which next performance will emerge
+- demonstrates NK Hayles' latest book <i>Unthought: The Power of the Cognitive Nonconscious</i>
+	- argument: consciousness is a broader faculty shared by more than just humans
+- this art project becomes example of symbolic production without signification or understanding
+- deskilling of labour, reduction to rote procedures, recast procedures to something like a script--i.e. following an algorithm
+- again, reflective of condition today: machines impersonating people, and people impersonating machines
+
+
+### Q & A
+- Q: Oscar Schwartz: autonomous driving isn't really autonomous, still relies on our data; people say the same of Google translate
+	- how much of the imminent critique we can do relies on making the human behind the algorithms visible?
+- A: one could imagine the detection/identification of difference or origins of utterances, esp important in political contexts
+	- who said this, who wrote this
+	- for media studies, this might be the less interesting route to pursue
+	- as critics, free to explore other ways of approaching the problem
+	- as artists, expands what types or modes of production become available to us, but while necessitating letting go of the category of authorship
