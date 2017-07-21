@@ -400,4 +400,7 @@ Natalia Fedorova (Smolny Institute, Russia)
 - translating a metasimulator is translating the context (historical, philosophical, and anthropological)
 
 ### Aleksandra Małecka
-- looking at Leszek Onak’s computational conceptual work <i>Cierniste diody [Thorny diodes]</i>, in Polish, a comical remix of a Bruno Shulz story
+- looking at Leszek Onak’s computational conceptual work <i>Cierniste diody [Thorny diodes]</i>, in Polish, a comical remix of a Bruno Schulz story
+- see the work <a href="http://http404.org/thorny_diodes/">Thorny Diodes</a>
+- offers history of Bruno Schulz, including by talking about the complexity of his writing and discussing his untimely death, the loss of his ouevre, etc.
+	- <b>LF: I write about Bruno Schulz, loss and erasure of text, and Jonathan Safran Foer's <i>Tree of Codes</i> in a forthcoming article in <a href="https://wwwapps.cc.umanitoba.ca/publications/mosaic/"><i>Mosaic: An Interdisciplinary Critical Journal</i></a></b>
