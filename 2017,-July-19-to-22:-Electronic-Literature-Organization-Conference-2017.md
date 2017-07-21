@@ -254,13 +254,17 @@
 
 ## Rita Raley -- "Machine Writing: Translation, Generation, Automation"
 
+<img src="https://pbs.twimg.com/media/DFPqD_dXsAA_QYK.jpg" width=550px height=400px>
+
 - two parts to talk: general reflections in the field, then give encapsulation of some of her research on machine writing
 
 - affiliations implies an imaginary community in terms of networks
 	- and infrastructure is latent in issues of electricity, anthropocene, and so forth
 - we need to do more to bridge the gap between production and consumption--the gap between coding/articulation and reading practices
+- what happens in the visualized "here", in the connections between computers, is a question to be answered in terms of art
 
-- what happens "here" in the connections between computers is a question to be answered in terms of art
+
+<img src="https://pbs.twimg.com/media/DFPsbvpXcAAuH7D.jpg" width=550px height=400px>
 
 - infrastructuralism and media archaeology still positioned outside of conversation of electronic literature
 - is this because of illusion of immateriality that M. Kirschenbaum has written about?
