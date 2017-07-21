@@ -364,3 +364,41 @@
 	- also, removal of choice as experience of pleasure bc one doesn't have to confront oneself
 	- Calvino's early piece of cybernetics and ghosts: he has nice schema in terms of order vs. disorder, with latent sense of pleasure imagined for readers, perception of that distinction in perceiving a structure and then breaking it
 
+
+<hr />
+
+
+## PANEL: "Translations and Renderings"
+
+Nick Montfort (Massachusetts Institute of Technology, USA)
+Leonardo Flores (U. Puerto Rico Mayagüez, USA)
+Aleksandra Małecka (Jagiellonian U., Poland)
+Ariane Savoie (U. Québec Montréal, Canada)
+Natalia Fedorova (Smolny Institute, Russia)
+
+### Nick Montfort
+- introduces Renderings project with two examples from <a href="curamag.com">curamag.com</a>
+- ex. Commodore 64 emulator in the website called <i>Amílcar Romero</i>
+	- trying to replicate the experience for the user
+- ex. Andrew Campana's Seika No Kosho
+	- Japanese/English phrases translated--whereas oral text "seika no kosho" sounds the same in Japanese, means different things in English
+- when works are translated, consider accessibility across languages when certain projects aren't available online or in English
+- Montford offers examples of some of these poems: <a href="nickm.com/temporary/memslam">Memory Slam</a>
+- looking to find more linguistic diversity
+- he's looking to do work like this in Creole at MIT, post-renderings to share across borders in different ways and in different languages
+
+### Leonardo Flores
+- looks at <i>Enigma n</i>, 1998, by Jim Andrews
+- in seeking to translate this work, project started to grow in size: one word, "meaning," expands more and more
+	- minimalist poem that presents "meaning" with options to prod, stir, tame, spell
+	- different options appear across the menu
+	- questions the poem asks: what is the meaning of language in these kinds of circumstances, how is meaning an enigma?
+- looking at the surface of a poem is not this simple: also considered the source code, which led him into code reading
+
+### Natalia Fedorva
+- looking at translating a poetry generator based on the Russian poet Kouryokhin, from the Russian Silver Age of Poetry
+- translating a metasimulator is translating the context (historical, philosophical, and anthropological)
+
+### Aleksandra Małecka
+- looking at Leszek Onak’s computational conceptual work <i>Cierniste diody [Thorny diodes]</i>, in Polish, a comical remix of a Bruno Shulz story
+
