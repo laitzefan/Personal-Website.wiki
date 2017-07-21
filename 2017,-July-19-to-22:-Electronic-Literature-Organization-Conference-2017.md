@@ -411,3 +411,18 @@ Natalia Fedorova (Smolny Institute, Russia)
 - "translation" in Latin: passing from one light to another
 - "translation" old French: passing from one place to another
 - because of the challenge of finding French works in dominant English e-lit collections, for Savoie, Rendering project as a translation challenge became a task of finding artifacts--including through physical archives
+
+
+
+<hr />
+
+
+
+## PANEL: "Forms of Translation: Experimental Texts Rewritten as Migrations to Digital Media"
+
+## Marjorie Luesebrink and Stephanie Strickland -- "Axolotls and Perfume Bottles"
+- migrated work transformed by idiosyncratic website
+- glass barrier becomes a portal in the idea of deep diving into the screen
+- Strickland describes art work of Regina Célia Pinto’s <i>Axolotls</i>, walking through paths of Cortaza's story in various choices
+- 1999-2004 webbooks by Pinto that are influenced by magic realism, and especially by Vilem Flusser
+	- esp. Flusser's treatment of technological apparatuses, where new affordances precede human use (the medium shapes its use to a degree)
