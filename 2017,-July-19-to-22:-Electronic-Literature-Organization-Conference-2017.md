@@ -401,4 +401,3 @@ Natalia Fedorova (Smolny Institute, Russia)
 
 ### Aleksandra Małecka
 - looking at Leszek Onak’s computational conceptual work <i>Cierniste diody [Thorny diodes]</i>, in Polish, a comical remix of a Bruno Shulz story
-
