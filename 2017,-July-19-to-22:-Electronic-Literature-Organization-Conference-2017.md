@@ -254,4 +254,35 @@
 
 ## Rita Raley -- "Machine Writing: Translation, Generation, Automation"
 
+- two parts to talk: general reflections in the field, then give encapsulation of some of her research on machine writing
+
+- affiliations implies an imaginary community in terms of networks
+	- and infrastructure is latent in issues of electricity, anthropocene, and so forth
+- we need to do more to bridge the gap between production and consumption--the gap between coding/articulation and reading practices
+
+- what happens "here" in the connections between computers is a question to be answered in terms of art
+
+- infrastructuralism and media archaeology still positioned outside of conversation of electronic literature
+- is this because of illusion of immateriality that M. Kirschenbaum has written about?
+- on machines: "we only notice them when we break down"
+- Ansh Patel - <i>A Perfect World</i> (2015), mediating upon delay to bring tools to our conscious attention
+
+- besides cultural analytics and distant reading, what would macro reading look like to capture the complexities of infrastructure?
+- we could perhaps use systems model in the style of Bourdieu 
+
+- Shelley Jackson's Instagram account on snow: @snowshelleyjackson
+- Eduardo Kac's <i>Inner Telescope/Telescope Interieur</i>
+	- words and space become a literal formation
+	- in what sense does space poetic materialize the fatigue and plant exhaustion of Patel's <i>A Perfect World</i>
+
+- Raley explores contemporariness in terms of Agamben: having a singularity with one's time, adhering to it, being stuck to but not tied to the epic, "to be of a time but anachronistically"
+	- his essay on contemporariness comes alongside essay on the apparatus
+	- language compels attention
+
+- what can e-lit or language art teach us about the contemporary? How has it fixed its gaze on linguistic capitalism, and what we might call the soft power of technolinguistic consensus?
+- our writing is both visibly and invisibly adjusted: autocorrect in particular, intervention by machine
+	- a language that is no longer properly ours
+	- can no longer tell the difference between our writing, or an algorithmically intervened or independent text
+
+- to autocorrect, add phenomena of autocompose or Google reply (automatic e-mail responses based on e-mail content, like RSVPing in various ways)
 
