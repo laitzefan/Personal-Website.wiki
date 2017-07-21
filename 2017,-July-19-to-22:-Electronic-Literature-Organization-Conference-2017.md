@@ -288,5 +288,10 @@
 	- a language that is no longer properly ours
 	- can no longer tell the difference between our writing, or an algorithmically intervened or independent text
 
+
+### Autocorrect, autocomplete, autocompose
 - to autocorrect, add phenomena of autocompose or Google reply (automatic e-mail responses based on e-mail content, like RSVPing in various ways)
 
+- "Nonsense paper" by someone who has no knowledge of physics allowed him to write an accepted conference paper just through autocomplete with words like "nuclear"
+- Raley did the same thing about e-lit for the audience here (wish I had a photo of this slide, haha)
+- considers automated reporting bots, or machine generated political speeches
