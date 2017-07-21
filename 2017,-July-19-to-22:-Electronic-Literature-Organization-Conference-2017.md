@@ -159,7 +159,7 @@
 
 - workshop leader Hannah Ackerman asks:
 	- how do you read texts that are potentially infinite?
-	- knowing there's an algorithm towards infinity, how does this influence your reading?
+	- knowing there's a generative writing algorithm towards infinity, how does this influence your reading?
 
 - round of introductions, with descriptions of interests in e-lit and specific texts
 	- Sigrid
@@ -172,13 +172,13 @@
 	- Priya: digital culture in Indian literature, social media forms of writing
 	- Rico (?): questions of preservation and memory in libraries, thinking of online communities of preservation and relaying information for the future in a way that stays readable
 	- Oscar: history of computation poetics, looking mostly at generative stuff and thinking about process- and output-oriented reading; questions of value that come from excess vs. bits that only you have read so it has a lot of singular value (reading something that no one else has read)
-	- Dina/Dena Larson: finite/infinite storytelling vs. how people read these kinds of output, input; Dena tends to read the algorithm
+	- Deena Larson: finite/infinite storytelling vs. how people read these kinds of output, input; Dena tends to read the algorithm
 
 ### Discussion
 - Hannah: argument that if it is infinity, readers may make the decision to stop that much earlier
 	- when can you say "I have read it"?
 	- Or do you stop when you realize you've figured it out enough?
-- Dina/Dena: many different types of infinity; here has to be a taxonomy of infinity: ex. finite set of lines combined in infinite ways, etc.
+- Deena: many different types of infinity; here has to be a taxonomy of infinity: ex. finite set of lines combined in infinite ways, etc.
 - Chris: it might be more correct to say that the text is unbounded than infinite
 - Scott: how do you read a text that can suggest infinitude, or has structures that we're just not accustomed to
 	- what's the role of the reader, what's a professional reading?
@@ -186,7 +186,7 @@
 - Oscar: Jonathan Basile has a project online on Borges' library called <a href="https://libraryofbabel.info/">Library of Babel</a>
 - Oscar: gives example of infinite text of Twitter that's continous feed by humans (and bots, Scott adds)
 
-- D/D: is looking at generative work looking at a black box of output?
+- Deena: is looking at generative work looking at a black box of output?
 	- Scott: difference with an artwork that Jhave Johnston has done is that the code is retraining itself continuously
 	- becomes more like formal poetry with aesthetic decisions of how things go together
 
@@ -235,6 +235,7 @@
 - towards creating genre-specific listening habits, every noise is read by the machine first and then fed back to the reader
 
 
+
 ## Q & A
 - Jessica: in this cultural moment, we do not mean one thing by "book"; wants us to read for bookish content
 	- artists are already doing this, including artists that work in print/books
@@ -262,6 +263,7 @@
 	- and infrastructure is latent in issues of electricity, anthropocene, and so forth
 - we need to do more to bridge the gap between production and consumption--the gap between coding/articulation and reading practices
 - what happens in the visualized "here", in the connections between computers, is a question to be answered in terms of art
+
 
 
 <img src="https://pbs.twimg.com/media/DFPsbvpXcAAuH7D.jpg" width=550px height=400px>
@@ -357,7 +359,7 @@
 - Q: how would you find the unconscious, where would you look for it, and would you?
 - A: moving away from automatic writing whereby automation in writing becomes a result of the unconscious
 	- What's happening now is slightly different
-	- not sure that the unconscious the primary term any longer; artists Raley have been working with are much more interested in the machine symbolic
+	- not sure that the unconscious the primary term any longer; artists Raley has been working with are much more interested in the machine symbolic
 
 - Q: Kathi Berens: how do we have so many self-published authors. Can you contrast some of this writing with genre and constraints of genre as we understood it before machine writing? If one characteristic of genre is constraint, how do millions of self-pub authors correspond to older generic-based pleasures?
 - A: a certain pleasure in constraint, the formula, the restraint, that we imagine gives us the space for deviance
@@ -371,9 +373,13 @@
 ## PANEL: "Translations and Renderings"
 
 Nick Montfort (Massachusetts Institute of Technology, USA)
+
 Leonardo Flores (U. Puerto Rico Mayagüez, USA)
+
 Aleksandra Małecka (Jagiellonian U., Poland)
+
 Ariane Savoie (U. Québec Montréal, Canada)
+
 Natalia Fedorova (Smolny Institute, Russia)
 
 ### Nick Montfort
@@ -439,6 +445,11 @@ Natalia Fedorova (Smolny Institute, Russia)
 
 
 ## Donna Leishman -- "Cautionary Tale: Stories Made and Distributed through the Internet"
-- plays slides of early print productions about Little Red Riding Hood
+- plays slides of early print productions about Little Red Riding Hood in relation to her project <i>Red Riding Hood</i> (2000)
+- explores how the Internet "as locus influences/d [her] creative work"
+- representations of the wolf in LRRH stories as especially grotesque really affected her: especially a wolf on two legs with a hat and cane
+- considerations of printing Red Riding Hood
 
 
+## Angelica Huizar -- "Poetic Transliteration, Metaphysical Transpositions in Brazilian Digital Poetries"
+<i>Sorry to have missed this; I had to run off to set up tech in my own roundtable!!</i>
