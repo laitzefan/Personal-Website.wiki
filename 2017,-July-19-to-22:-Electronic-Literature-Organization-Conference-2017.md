@@ -241,3 +241,17 @@
 
 - Q to Jessica: do bookish objects fall into specific genres or disciplines?
 - A: trying to categorize different objects according to genre or aesthetic or how they represent "book" is a larger intellectual question/problem
+
+
+
+
+<hr />
+<hr />
+
+
+
+# July 21: DAY 3
+
+## Rita Raley -- "Machine Writing: Translation, Generation, Automation"
+
+
