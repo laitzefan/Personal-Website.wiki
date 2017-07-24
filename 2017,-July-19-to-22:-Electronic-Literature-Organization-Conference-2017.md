@@ -45,7 +45,7 @@
 
 ## Joshua Unikel and Zachary Kaiser -- "As // If: Visual Poetry and Machine Translations"
 - in conversation with previous projects: 
-	- The Reader's Project (John Caley) exhibits a lot of iterations
+	- The Reader's Project (John Cayley) exhibits a lot of iterations
 	- from Abraham Avnisan, roll of the dice as thinking about role of readers
 	- Caplan and Swanson's 80 of a 1000 -- medium of posters and represented in Google
 
@@ -458,7 +458,7 @@ Natalia Fedorova (Smolny Institute, Russia)
 
 
 
-John Cayley and Daniel C. Howe -- "Reading Language Art"
+## John Cayley and Daniel C. Howe -- "Reading Language Art"
 - The Readers Project is designed to explore culture of human reading, also to think about how reading is changing face of new economic and technological systems
 - how might reading be appreciated as art by the everyday art goer?
 - Jeremie Benquin (sp?) erased all volumes of Proust and kept the eraser bits
