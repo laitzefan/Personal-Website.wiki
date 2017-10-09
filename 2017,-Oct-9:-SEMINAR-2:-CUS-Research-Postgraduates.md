@@ -1,6 +1,3 @@
-## <i>* Please check back regularly, as I will be updating these notes in real time* </i>
-
-
 <b>SY</b> = Professor Soo Ryon Yoon
 <br>
 <b>LF</b> = Professor Lai-Tze Fan
@@ -41,7 +38,7 @@
 - (10-11) act of bearing witness as a necessity to respond -- compare with Austin's speech act
 	- (11) where ETHICS "also includes providing opportunities for others to gain access to the ability to respond"
 	- powerful: (11) "That person may then choose to do something or stand by but he may not turn away in ignorance" // <i>response, response-ability, and responsibility"
-	- LF: liability of the act of witnessing: to witness is to engage in already0--at partial action, you have been hailed. A sort of anti-ideological interpollation?
+	- LF: liability of the act of witnessing: to witness is to engage in already--at partial action, you have been hailed. A sort of anti-ideological interpollation?
 - I'm intrigued by the constant mirror commentary, esp re: Bertolt Brecht's mirror that becomes the hammer (12)
 - (12-3) performance ethnography requires that the researcher is self-reflexive  and accountable; "doubly reflexive"
 - performance on pages 14-5: why is it especially powerful to enact the struggle of activists? Personalizes the issues as well in the form of storytelling
@@ -63,6 +60,7 @@
 - (7) aesthetics of performing yellowface, including musical choices that are "Chinese-themed"
 - (9) <i>Flower Drum Song</i>'s shift from character Mei Li's "peasant garb" to an American-capitalist inspired qipao (Cantonese: kay po)
 - <i>didn't get to type up the rest ... sorry!</i>
+
 
 <hr />
 <hr />
@@ -245,4 +243,47 @@
 	- Butler: "Notes on Love and Commitment": in saying I love you, I am acting in a way I hope you receive and that I hope enacts a change in you
 	- line between constative and performative is not a hard and fast line
 
+- Yting: to say a constative "I am happy" during a seminar would be inappropriate bc it's out of context, and therefore it still has effect--and is therefore performative
+- is there a stage of non-performance? Especially if you're talking to yourself
+
+- SY: Madison: even if you're yelling in the forest and no one's around, it's still performance
+	- but other people would say you need someone to listen
+	- "navel-gazing" vs. self-reflexive performance
+
+- SY: not the point to say that everything is performance and therefore everything is fake
+	- you can study everything as performance but not everything is performance
+	- you can't necessarily read everything as fake if it's deliberate action on your part
+	- Richard Schechner: not-not-you: by repeating the actions that constitute everyday performance, you're not <i>not you</i>; twice-behaved behaviours
+	- LF: #ilooklikeaprofessor vs. white man with elbow patches
+
+- Lily: connotations of Mao suit in different historical period: invisibility in 50s and then re-appearance in 60s in relation to Communism
+- Mao suit as a signifier but can be ambiguous in this sense
+- LF: legibility of the signifier through concretization
+- SY: skein of race playing off of skin of race; perceptions of one's racial identity by looking at the surface
+	- making process of looking at one's surface as something of a product: political economic historicization
+	- uses to problematize given presuppositions of the look: what race looks like
+
+- Yting: end of chapter 5 of Metzger: "seeing and not seeing" the garment
+	- how to parse this out further?
+
+- Kristine: Madison referring to what kind of performance? Ritual? Theatre? Identity? Behaviour? Speech acts?
+	- SR: but also as a form of methodology
+	- by staging research topics as a performance, how are you articulating your theoretical as well as empirical methodology?
+
+- Toto: poetic representation for activists' uses of public spaces
+	- couldn't help but think of right wing rallies
+
+- Kelvin: Austin on not talking about true or false
+	- your subject is always in conversation with itself--not always in utterance but partially just in what you do
+	- activists doing a kind of performance; the meaning of what they are doing: not acting to be someone else, but co-habiting that adds to deeper meaning of what you're doing there
+- documentary <i>Act of Killing</i> by Joshua Oppenheimer--asking perpetuators of 1965-66 Indonesian mass killings to re-enact how they killed people; ethical issue
+	- apparently made perpetuators reflect and remorse; but someone can say they are sorry, as we have mentioned, and not mean it
+	- but documentary is itself a representation with performance
+- points out research difficulties; what does this mean, do these words mean anything?
+- SY: further complicate the intentionality of the researcher: how are we framing things? How are we interpreting the sincerity of sentences?
+
+- Wai Wai: if we stick to sincerity of interviewee, we fall into the trap of "are you really"
+	- and might have to compensate by always assuming partial falseness
+	- SY: gives us context to try to understand the meanings of these sentences
+	- and also make visible the contexts, staging it for people who might be watching
 
