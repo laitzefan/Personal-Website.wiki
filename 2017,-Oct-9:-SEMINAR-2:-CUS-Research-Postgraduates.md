@@ -83,8 +83,8 @@
 
 - performance as a field of research and as a mode of methodology to emphasize and augment ethnographic work
 	- Madison and Metzger as examples here: human rights work and performance vs. the Chinese look as represented in theatre and film
-	- Madison as archival research; ethnographer
-	- Metzger as more of a film historian
+	- Madison as ethnographer
+	- Metzger as more of a film historian, more archival work
 
 
 ### General visceral impressions
@@ -129,14 +129,65 @@
 	- how do you illicit a response of these audience members?
 
 - Toto: discomfort in reading the script, as performance is a medium that involves abstraction 
-
 - SY: thick description doesn't achieve that level of embodiment
 	- we do our best, but the text still fails to embody emphemeral bodily 
 	- accents and enunciations becomes the evidence of certain nuances that may be lost in textual write-up and representation later
 	- performance doesn't substitute for writings, but failures of the textual representation of the field vs. performance as a means to make the failure visible
 
 - Toto: would filming or documentation have been better?
-	- SR: theatrical performance is also one method
+	- SY: theatrical performance is also one method
+	- scholars have debated that performances are never the same, never a reproduced re-enactment: intonation and audience change, for example
+	- reveals a particular vulnerability of what's being represented
+
+- SY: staging the actual interlocuters goes against the idea of protecting their identities
+- making themselves more vulnerable by staging themselves
+- performance as a particular aesthetic form rather than just a re-enactment
+
+- Kristine: textual representations of the performance are not meant to make you engage politically like the audience members, but evoking affect in the reader--about visceral instead of intellectual understandings
+	- might make you want to learn more about it
+- SY: to Madison, if a performance fails to generate response & responsibility from audience members and spectators, it's not necessarily doing its job
+- Kristine: more comfortable to write than to try to perform yourself, perform myself
+	- mode of performance ethnography makes academic become destabilized in vulnerabiity
+	- makes the researcher more open to really listening to and engaging with interlocuters
+	- otherwise so easy to distance and intellectualize their work
+
+- SY: writing as a core method for European colonialism to talk about their relations with Indigenous cultures
+	- but orality is an equally important method to Indigenous cultures for representation
+- describes having to perform her own research at Northwestern; difficult to talk about works in progress, but also fruitful because changes your approach to research entirely
+	- not just about writing but implicating yourself--you're in on it, you're a co-conspirator in this scheme
+- tried to put herself in the shoes of a person based on interviews, scholarly texts on racial politics in Korea
+
+- Yting: not about formation, but about how we use medium: text, art, drawing, literature
+	- you can also transform spaces into a kind of literature
+	- how can we work without those materials? how can this perform to have certain effects to more people?
+
+
+<hr />
+
+
+## Presentation 1: Wai Wai
+- wondering to whom JL Austin is speaking/arguing
+	- arguing against linear relationship between ontology, epistemology, and language
+	- LF: yes, responding to positivism (based on verifiability) that would have held probabaly since Kant
+- Austin: not a linear relationship, but a "plus relationship": objective world + thinking + language, and as we act out, we live ourselves
+
+- Wai Wai offers summary of the text
+- interested in more dynamic and complex understanding of utterance in language
+- distinguishes between statements and ones that are not true
+	- ex. "Her mother is in England" when her mother is deceased
+	- ex. "I'm sorry" when you don't actually feel sorry
+- describes perlocution as reaction: promising to meet someone as a form of assurance made in reaction
+- "language as a means to observe human behaviours"
+- Judith Butler later describes the overlap of Austin's three types of locution--and complexity isn't really there
+- WW's criticism: lacks cultural context and understanding
+	- doesn't get too much into the content of the sentence
+
+- on Madison: performative witnessing and intimate habitation
+- how do researchers neutralize performance in their tactics?
+- questions of ethics, radicalism, political economy
+- focuses on political economy of Ghana--especially as WW sees that anthropology doesn't integrate political economies into their work
+- 
+
 
 
 
