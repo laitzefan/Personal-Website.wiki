@@ -1,9 +1,9 @@
 ## <i>* Please check back regularly, as I will be updating these notes in real time* </i>
 
 
-<b>LF</b> = Professor Lai-Tze Fan
-
 <b>SY</b> = Professor Soo Ryon Yoon
+<br>
+<b>LF</b> = Professor Lai-Tze Fan
 
 
 # Cultural Studies -- Research Postgraduate Seminar #2
@@ -62,7 +62,7 @@
 	- btw, how about fashion appropriation and utterance? Jeremy Lin's dreads right now
 - (7) aesthetics of performing yellowface, including musical choices that are "Chinese-themed"
 - (9) <i>Flower Drum Song</i>'s shift from character Mei Li's "peasant garb" to an American-capitalist inspired qipao (Cantonese: kay po)
-- <i>didn't type up the rest, sorry</i>
+- 
 
 <hr />
 <hr />
@@ -80,6 +80,76 @@
 	- how language shapes our formations of identity
 	- this was a particularly famous series of lectures delivered at Harvard
 	- has become the foundation of other essays on speech act as well as performance
+
+- performance as a field of research and as a mode of methodology to emphasize and augment ethnographic work
+	- Madison and Metzger as examples here: human rights work and performance vs. the Chinese look as represented in theatre and film
+	- Madison as archival research; ethnographer
+	- Metzger as more of a film historian
+
+
+### General visceral impressions
+- Kristine: on Austin, engaging language because it was funny
+	- reminds her of Wittgenstein's theories of language
+	- meaning of words as they are used in language; sentence meaning vs. speaker meaning
+	- on Madison: thinking about activism with regards to language
+	- curious about how author performs performance analytic
+	- problem of critical objectivity and distance vs. intimate/personal engagement
+	- Q. how to navigate tension between intimacy and distance?
+
+- Toto: on Madison, cringed to descriptions of performance
+	- echoes about performance itself when integrating as a way to represent your research especially through writing
+	- how to justify this?
+	- at times found the language too poetic
+
+- SR: what's at stake in terms of performance and ethnography
+
+- Chau/Chow: intimate habitations--distinguishing methods of witnessing vs. participant observation
+	- description is rather abstract to him, seems like an indirect treatment of the ethnographic material; observes and goes home to make notes
+	- LF: use of recorder as a distancing machine that allows one to be in the moment
+
+- SY: position of the researcher and ethnographer in the field and work of documenting these performances; how to translate this into writing and staged work?
+
+- "co-performative witnesses" researcher as a method Madison draws from Dwight Conquergood on performance ethnography
+	- people in communities in Chicago who couldn't address their own issues
+	- worked with them to create their own performance
+
+- highlights positionality of the researcher and the importance of the <i>level field in which researcher and interlocuters are occupying</i>
+	- enables the presence of oneself; research yourself and criticize your own biases
+	- LF: use of the mirror image over and over
+- "how to perform a researcher's position on stage"
+	- emphasizes vulnerability of the researcher herself
+	- singularity of voices is more prevalent than multitude of voices
+- researcher's own voice disappears and becomes an authoritative figure--negotiation of this tension
+
+- LF: Recorder description, recording device as a distancing machine, allows you to leave the moment and escape the moment, the affect, the experience of the moment and the community
+	- "doubly reflexive" in showing the use and failure of the recorder to capture in true ethnographic work
+
+- SY: responsibility of researcher
+- responsibility and response-ability
+- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
