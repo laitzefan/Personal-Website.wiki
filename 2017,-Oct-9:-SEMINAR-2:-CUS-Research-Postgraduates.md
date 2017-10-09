@@ -1,7 +1,7 @@
 ## <i>* Please check back regularly, as I will be updating these notes in real time* </i>
 
 
-<b>LF</b> = side note by Professor Lai-Tze Fan
+<b>LF</b> = Professor Lai-Tze Fan
 
 <b>SY</b> = Professor Soo Ryon Yoon
 
