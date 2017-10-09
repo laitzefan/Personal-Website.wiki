@@ -52,17 +52,17 @@
 
 
 ### Sean Metzger - <i>Chinese Looks: Fashion, Performance, Race</i> (2014)
-- missing pages; just going with pages of PDF
+- missing page numbers; just going with pages of PDF
 - (3) contrast between 1955 "baleful, blue dungaree uniform" and 1956 report of smart women in bright clothes "'instead of the sexless jackets and pants of recent years'" (in Time magazine)
 	- "liberation uniform" associated with revolution in 1949
 - "satorial codes of the military" especially described on pg 4 with regards to the masculinized and militarized women's dress
-- mass-produced (80,000) utfits of the "pusu" (fashion frugality)
+- mass-produced (80,000) outfits of the "pusu" (fashion frugality)
 - (5) descriptions of clothing that are not just appropriative but like downright racist
 	- the point is that they are published in a magazine of international standing: libel is just as bad as slander; the utterance is enacted still
 	- btw, how about fashion appropriation and utterance? Jeremy Lin's dreads right now
 - (7) aesthetics of performing yellowface, including musical choices that are "Chinese-themed"
 - (9) <i>Flower Drum Song</i>'s shift from character Mei Li's "peasant garb" to an American-capitalist inspired qipao (Cantonese: kay po)
-- 
+- <i>didn't get to type up the rest ... sorry!</i>
 
 <hr />
 <hr />
@@ -165,8 +165,9 @@
 <hr />
 
 
-## Presentation 1: Wai Wai
-- wondering to whom JL Austin is speaking/arguing
+## Presentation 1: Wai Wai on summaries of text and posing questions/problems
+### JL Austin
+- wondering to whom Austin is speaking/arguing
 	- arguing against linear relationship between ontology, epistemology, and language
 	- LF: yes, responding to positivism (based on verifiability) that would have held probabaly since Kant
 - Austin: not a linear relationship, but a "plus relationship": objective world + thinking + language, and as we act out, we live ourselves
@@ -182,41 +183,66 @@
 - WW's criticism: lacks cultural context and understanding
 	- doesn't get too much into the content of the sentence
 
-- on Madison: performative witnessing and intimate habitation
-- how do researchers neutralize performance in their tactics?
-- questions of ethics, radicalism, political economy
-- focuses on political economy of Ghana--especially as WW sees that anthropology doesn't integrate political economies into their work
-- 
+### Madison: performative witnessing and intimate habitation
+- how do researchers neutralize performance in their tactics; additional questions of ethics, radicalism, political economy
+- of these five research questions, WW focuses on political economy of Ghana--important to her as she sees that anthropology doesn't integrate political economies into their work
+	- in particular, helps to explain why activism rises up in Ghana
+- considers failure of representation of performance to represent nuances of Ghana politics and political economy
+	- not a true conversation with Ghanese people
+- views description of the University of Ghana protest and intruding students as a performance itself
+	- echoes as a eluctionary act in the style of Austin
+	- and students echo the same command, and she repeats their command
+	- she thinks this breaks down power relations of professor and student to make them equals
+
+### Metzger
+- qualitative movie analysis
+- WW thinks this analysis is messy with all of the texts analyzed
+- covers thematics of film representation: race, gender, politics
+- core idea in the "fashion, performance, and race" subtitle
 
 
 
+## Presentation 2: Yting on the relation between three texts
+- covers Austin's four conditions of "the performative" on pages 14-5
+- Metzger's distinction between Mao Zedong and Zhang Zheshi; qipao vs. Mao suit vs. American capitalist fashion
+	- distinction was key factor of identifying what Chineseness was and looked like during the Cold War era
+- Western media doing this kind of performative
+- additional development of a homogeneous American image developed in reaction to non-Soviet and non-Communist sensibilities
+- using media to try to unite others and make others imagine themselves as part of a homogeneity--achieved through performance
+	- LF: an American melting pot
+	- Y: building of an imaginary homogeneity
+	- LF: see Benedict Anderson
+
+- putting theory into action: discusses bottom of pg 5 in Madison
+	- "feelings and emotions inspired by a shared cause -- body to body and soul to soul -- become palpable, viscerally pressing forth toward collective, symbolic, and enlived (e)motions"
+- Richard Schechner: new third world or fourth world
+	- salient questions of how to become someone else and yourself at the same time, how to unite and have solidarity with other people, cross the given boundaries
+- can we make changes by imagining ourselves in the position of people in other places
+	- the problem of asking if a Caucasian man can position himself as an Asian woman
+	- changing via activism by saying I am, I do: LGBTQ+ people saying "I do" to get married
+- but does that change the legal situations of people like prostitutes by saying "I am a prostitute," "I do"? Is that effort enough?
+	- Yting's research is on prostitution
 
 
+<hr />
 
 
+## Discussion period
+- SY: while JL Austin seems to presuppose there's a context outside the doing/speech act, for Derrida and Butler, context is what is shaped by the speech act itself
+	- Derrida: "There's nothing outside the text."
+	- LF: knowing and instrumental language as violent language
+- biggest takeaway from Austin is to enlarge or expand the performative or performance
+- imagining everyday acts as performance
 
+- Lily: responding to presentations
+	- utterance of affect and emotion; where is the doing of uttering emotion or affect?
+	- when saying "I am happy," where is the doing? Saying "I love you" with a wrong tone--saying it angrily, is that a misfire?
+	- LF: Blanchot on instrumental language and to be (dead)--or to become (to live)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- Kristine: I am happy is a constative; but there is no way for you to verify
+	- it does not mean you are doing anything, you are not necessarily becoming happy
+	- but "I love you" is a performative thing
+	- Butler: "Notes on Love and Commitment": in saying I love you, I am acting in a way I hope you receive and that I hope enacts a change in you
+	- line between constative and performative is not a hard and fast line
 
 
