@@ -125,13 +125,18 @@
 	- "doubly reflexive" in showing the use and failure of the recorder to capture in true ethnographic work
 
 - SY: responsibility of researcher
-- responsibility and response-ability
-- 
+	- responsibility and response-ability
+	- how do you illicit a response of these audience members?
 
+- Toto: discomfort in reading the script, as performance is a medium that involves abstraction 
 
+- SY: thick description doesn't achieve that level of embodiment
+	- we do our best, but the text still fails to embody emphemeral bodily 
+	- accents and enunciations becomes the evidence of certain nuances that may be lost in textual write-up and representation later
+	- performance doesn't substitute for writings, but failures of the textual representation of the field vs. performance as a means to make the failure visible
 
-
-
+- Toto: would filming or documentation have been better?
+	- SR: theatrical performance is also one method
 
 
 
