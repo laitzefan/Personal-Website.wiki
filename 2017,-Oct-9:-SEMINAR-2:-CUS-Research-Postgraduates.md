@@ -70,7 +70,7 @@
 # Seminar Discussion
 ### Introduction
 - SR introduces the class as well as me
-- Wai Wai and Yting will be presenting today
+- Wai Wai and Iting will be presenting today
 - share visceral reactions of the texts
 
 - background info:
@@ -155,7 +155,7 @@
 	- not just about writing but implicating yourself--you're in on it, you're a co-conspirator in this scheme
 - tried to put herself in the shoes of a person based on interviews, scholarly texts on racial politics in Korea
 
-- Yting: not about formation, but about how we use medium: text, art, drawing, literature
+- Iting: not about formation, but about how we use medium: text, art, drawing, literature
 	- you can also transform spaces into a kind of literature
 	- how can we work without those materials? how can this perform to have certain effects to more people?
 
@@ -200,7 +200,7 @@
 
 
 
-## Presentation 2: Yting on the relation between three texts
+## Presentation 2: Iting on the relation between three texts
 - covers Austin's four conditions of "the performative" on pages 14-5
 - Metzger's distinction between Mao Zedong and Zhang Zheshi; qipao vs. Mao suit vs. American capitalist fashion
 	- distinction was key factor of identifying what Chineseness was and looked like during the Cold War era
@@ -219,7 +219,7 @@
 	- the problem of asking if a Caucasian man can position himself as an Asian woman
 	- changing via activism by saying I am, I do: LGBTQ+ people saying "I do" to get married
 - but does that change the legal situations of people like prostitutes by saying "I am a prostitute," "I do"? Is that effort enough?
-	- Yting's research is on prostitution
+	- Iting's research is on prostitution
 
 
 <hr />
@@ -243,7 +243,7 @@
 	- Butler: "Notes on Love and Commitment": in saying I love you, I am acting in a way I hope you receive and that I hope enacts a change in you
 	- line between constative and performative is not a hard and fast line
 
-- Yting: to say a constative "I am happy" during a seminar would be inappropriate bc it's out of context, and therefore it still has effect--and is therefore performative
+- Iting: to say a constative "I am happy" during a seminar would be inappropriate bc it's out of context, and therefore it still has effect--and is therefore performative
 - is there a stage of non-performance? Especially if you're talking to yourself
 
 - SY: Madison: even if you're yelling in the forest and no one's around, it's still performance
@@ -263,7 +263,7 @@
 	- making process of looking at one's surface as something of a product: political economic historicization
 	- uses to problematize given presuppositions of the look: what race looks like
 
-- Yting: end of chapter 5 of Metzger: "seeing and not seeing" the garment
+- Iting: end of chapter 5 of Metzger: "seeing and not seeing" the garment
 	- how to parse this out further?
 
 - Kristine: Madison referring to what kind of performance? Ritual? Theatre? Identity? Behaviour? Speech acts?
