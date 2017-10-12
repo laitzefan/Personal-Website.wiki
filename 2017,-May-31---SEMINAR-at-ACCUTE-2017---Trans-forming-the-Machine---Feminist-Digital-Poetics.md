@@ -42,7 +42,7 @@
 <hr />
 
 
-Kaitlin Tremblay -- "I Am Okay: Feminist Poetics of Self-Dismemberment in Video Games and Mental Health Activism"
+## Kaitlin Tremblay -- "I Am Okay: Feminist Poetics of Self-Dismemberment in Video Games and Mental Health Activism"
 - game development helps her address her vulnerability
 	- vulnerability as empowering and emboldening her
 - used to think about "monstrous feminine" in work in horror, feminism, and mental illness 
