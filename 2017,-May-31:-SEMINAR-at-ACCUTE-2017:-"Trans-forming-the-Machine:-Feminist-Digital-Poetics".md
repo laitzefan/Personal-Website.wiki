@@ -1,5 +1,3 @@
-# Trans/Forming the Machine: Feminist Digital Poetics
-
 ### Co-chaired by Drs. Dani Spinosa and Kate Siklosi (York University)
 
 <hr />
