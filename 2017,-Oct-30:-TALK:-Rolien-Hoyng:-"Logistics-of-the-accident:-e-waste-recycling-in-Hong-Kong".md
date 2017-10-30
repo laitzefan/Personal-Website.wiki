@@ -1,7 +1,5 @@
 # Rolien Hoyng - "Logistics of the accident: e-waste recycling in Hong Kong"
 
-## Please check back regularly over the next two hours, as I will be updating in real time.
-
 LF = Lai-Tze Fan
 
 ### <i>ABSTRACT
