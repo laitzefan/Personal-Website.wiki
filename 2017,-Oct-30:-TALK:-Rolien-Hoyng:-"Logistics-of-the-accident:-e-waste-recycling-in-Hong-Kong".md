@@ -108,10 +108,14 @@ This presentation explores the logistical practices, software, and narratives th
 
 
 - my Q: creativity --> transparency of materiality --> iPhone X immersion, all screen --> open source 
-- A: re: open data, Hoyng argues feels open data feels closed to many people, this is an issue of distribution of skills
+- A: re: open data and Fintech, maybe Fintech is more open than open source to some people; open data feels closed to many people, this is an issue of distribution of skills
 	- hierarchy of creativity of modding: who has this knowledge in the first place?
 	- versus informal open source, they're in it for the money, not the ethics
 	- open source isn't alive for them, they don't know about it
 	- bottom-up formulation of openness
 	- the politics of openness in open source; where in Hoyng's research, not aspiring to global notion of open source
 	- I do think she is considering a hierarchy of openness in which there is a kind of literacy that is not widely available to everyone; not everyone knows how to code, there are different levels of open and understandings, as with the hierarchy of creativity
+
+
+- Kelvin (comment > question): layers of meaning of recycling: in HK, layer of value-adding in corporate system
+	- two instances of what waste means: a man would rather put something aside instead of donating it or selling it; an NGO with donated materials to asylum seekers, including phones but not smart phones, as if asylum seekers don't deserve it
