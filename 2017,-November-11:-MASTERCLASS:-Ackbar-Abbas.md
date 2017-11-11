@@ -108,6 +108,9 @@
 - there is such a thing as failure as resistance: cannot be romanticization of failure (in Beckettian sense, lol, "let me fail beautifully")
 
 
+<hr />
+<hr />
+
 
 # Ackbar Abbas Talk
 
@@ -148,41 +151,45 @@
 	- the problem of the fake is how close the original is to the fake
 
 <b>- lying with the truth; lying is not the opposite of truth, truth is a form of lying: "Why do you tell me you're going to Krakow so that I think you're going to Lindberg. When in fact you are going to Krakow!"</b>
-
 - the hyperreal is when you can't tell the difference
+- master's discourse vs. hysterics discourse
+	- master's discourse is power as truth: someone has the power to make anything they say be taken as true (like Trump)
+	- hysteric is someone who doesn't understand power as truth, so they keep asking questions "why is this" bc they don't understand the equation
+	- one kind of hysteric becomes a documentary filmmaker--ex. <i>Bowling for Columbine</i>
+		- becomes a new form of documentary that is not doc; it's maybe "documenteria" (documentary + hysteria)
+- Bowling film ends with confrontation between master and hysteric: Charlston Heston (playing Moses, etc.) and Michael Moore
 
 
-- LF Q: in the case of the crisis of the real and nostalgia for the real, there seems to be the image that is taken for the real--particularly the digital image as you describe with photoshop. If this is our understanding of the real, or rather, if the real itself as it presents itself digitally as true phenomenological experience cannot be accepted as real, what happens to the event? You said "art as event" is that thing which has never happened before and that becomes a part of history. The inscription that happens in writing the event into history seems to slip against the inscription of the digital image as being true simply because we can see that it is true, it is before us.
-- A: 
+### Discussion of Kelvin Wu's Docu-Thon
+- problem with films like <i>Yellowing</i> as personal testimonial mode
+- also the way the political POV was a question of preaching to the converted; saying something about democracy that you expect audience to agree
+- is it true that narrative has a falsifying effect?: "You're telling me stories" means you are lying to me
+- maybe one way to avoid: maybe not to not tell stories (not as if docs can have no stories), but maybe multiple stories
+	- no stories, but multiple stories; multiplicity and betrayal and duplicity gets at something that we would probably have to address in contemporary documentary
+- when you're looking at installation, no longer looking at material: you're seeing the raw material of the documentaries being run past you, so you have to make your own story with these things that are happening
+- the question of boredom: 8 hours and most of the time no one knows what's happening
+	- boredom can take on a positive note: Benjamin: "Boredom is the dream bird that lays the egg of experience."
+	- boredom is the moment when you can let your imagination go; it doesn't mean you're not doing anything, you're in a suspended state
+	- boredom in contemporary art can have this kind of effect; think of <i>Stray Dog</i> in which there's a super long take of a man standing behind a woman for 20 minutes and there's nothing happening
+- boredom can be the result of our not knowing what's going on; it could be "I know everything you're going to say so don't tell me, I'm bored" or it could be "I have no idea what you're saying"
+	- boredom as a quality, esp in an installation, that you can play with
+- boredom was one of the things about the installation Abbas found most interesting
+
+### Kelvin's response
+- discusses ideas of installation with tons of documentary that raise questions about history and what HK is trying to document (political events, traditional cultural forms, migrational experience, etc.)
+- from viewing experience: while seeing all the same times across three screens, can't help but create your own meaning in narrative bc you can't follow only one
+- all films are calling for a kind of collective--identity, power, etc.
+- Vertov and notion of national identity in relation to homogeneous time; Benedict Anderson's imagined time that is enabled through a form (and frame) of technology
+	- but frames of tech enable a break from this homogeneity
+- at the Docu-thon, instead of viewing, "we're kind of creating our own scene"
+	- one of the intentions of the project was wondering if this would be part of the viewing experience
+- who are these collectives? Should we create a sharing structure?
+- could be related to blurring
 
 
+*
 
+- LF Q: in the case of the crisis of the real and nostalgia for the real, there seems to be the image that is taken for the real--particularly the digital image as you describe with photoshop. If this is our understanding of the real, or rather, if the real itself as it presents itself digitally as true phenomenological experience cannot be accepted as real, what happens to the event? You said "art as event" is that thing which has never happened before and that becomes a part of history, a writing of history. The inscription that happens in writing the event into history seems to slip against the inscription of the digital image as being true simply because we can see that it is true, it is before us. So what is the event of history when there is a crisis of the real?
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<i>Note to self: see personal notes for the longer version of this question...</i>
 
