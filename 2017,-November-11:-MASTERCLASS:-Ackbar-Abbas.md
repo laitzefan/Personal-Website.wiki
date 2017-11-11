@@ -14,3 +14,67 @@
 	- can't connect with the world with the Internet shutdown
 	- home is no longer a place
 	- dissolution of local neighbourhoods, livelihoods, and their affective memories
+
+- tie of Umbrella Movement ot deep cry of self-determination and autonomy
+- cinema engages spectators in affective voyages, driven to confront ongoing social drama amid waves of hegemonic encrouchments on our homeground
+	- also shows a clip from <i>Ten Years</i> regarding the difference between "local eggs" and "Hong Kong eggs"
+- positioning of localism in its affective state
+
+
+## Lisa Leung
+- reflects on her teaching the show Film and TV culture
+- how to politicize subjectivity through a medium like film
+- Q: what has been disappearing, reappearing, appearing
+	- Q. what are the conditions of different layers of appearance as shown in a variety of films?
+- discusses story from <i>Ten Years</i> about a couple that tries to embalm themselves so not to disappear
+- in the movie <i>The Midnight After</i>, colonial space (I guess as memories) can only be accessed through the Internet
+	- clip where they can't recognize the David Bowie lyrics: "No wonder they say HK people have no cultural understanding."
+	- record of colonial song signified by popsong "Space Oddity"
+	- dehistoricized by colonial void
+
+
+## Lau Kin Chi
+<i>Missed a lot of this talk; I ran off to get some water ...<i>
+- the situation we find ourselves in is similar to other locations, such as Thailand where there is the right to cancel a lecture just before it starts
+- suggests a comparative and maybe cross-cultural understanding to looking at what we share and how we deal with things--and what we can learn, of course
+
+
+## Michelle
+- works for Asia Arts Archive as a researcher
+- how can the art of a particular moment in the past, crystallized by writing, not be the art history of a place?
+	- is a history that's not chronological not qualified to be the history of a place?
+	- history and event--what bridges the two is writing
+- reverse hallucination: seeing what is not there
+	- part of HK's art history that is assumed by the art historical discipline as being linear and complete
+	- maybe it's this kind of idea that has trigged a reverse hallucination
+	- attn to: fragmented, incomplete history that is part of our lived experiences via: books, exhibitions, stories we are told, and stories we re-tell
+- "Colourful HK" as part project of painting over books on HK history and photography
+	- reality of histories lost, overwritten, etc.
+
+
+## Eunsoo Lee (Toto)
+- reflects reading Ackbar Abbas' <i>Politics of Disappearance</i>, especially the question of architecture
+- every building in HK confronts imminent ruin
+- having studied ruins and ruination, there's a retrospective perspective, that even as you observe current phenomena, regard them in their impending destruction
+	- critical difference that allows for different attention and analysis
+- question of spatial identity; how to build when buildings are impermanent
+	- buildings over 50 years are classified as "highly dangerous and problematic"
+- preservation movements in HK are often about gentrification and eviction
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
