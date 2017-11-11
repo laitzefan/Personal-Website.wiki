@@ -73,6 +73,9 @@
 	- should we continue a perpetual search for identity; self-reflexive process is what creates vitality
 
 
+<hr />
+
+
 ## Ackbar Abbas' response to the four speakers
 - translation doesn't give you the life of the text, but the afterlife
 - ruins as both decay and what's left over as one-sided development
@@ -82,6 +85,103 @@
 	- the one city in China that's most interested in urban preservation
 	- when Shanghai goes into preservation, it's not in order to balance the too-quick development of the city
 	- it's part of the same logic of development! Logic of global tourism
+- David Clark's book on HK art: art at a particular moment, this moment of danger or crisis
+	- in this moment, it's as if everything can come together
+	- the question of the event and what an event might be
+	- like art event and art as event: art event is something you recognize as event (you recognize Picasso and you know it's important in art history); art as event is not just something that is happening or happened, but something is happening that has never happened before
+		- unpredictable and volatile, and you also see history crystallized around certain forms
+		- a kind of history that can and should be written along those lines
+- "reverse hallucination": most powerful example may be HK culture itself
+	- the subject was a new subject; it never existed in the 1980s; in the old days, all HK stories became a story about somewhere else. All stories had to go elsewhere before they had any kind of legitimacy
+- "the local is always something that is dislocated; the local loses its locale ... you don't know where it is"
+	- not clearly situated in place, partly bc things are changing so quickly
+	- there is the important notion of local, but that is always dislocated
+- argument of Hyphenation: HK is not a nation, can never be a nation, is always a hyphenation
+- Singles Day: November 11, when lonely people console themselves by buying themselves things
+	- probably invented by Alibaba
+	- anomalous details are not accidental but signal larger structures taking place
+
+
+- Ashish Q: what does hyphenation mean?
+- A: Trump's notion of America first as a defensive measure
+	- when you feel you have to work with other countries and nations, you come up with this other notion to put America first that is a notion of independence rather than hyphenation that is short-sighted
+- there is such a thing as failure as resistance: cannot be romanticization of failure (in Beckettian sense, lol, "let me fail beautifully")
+
+
+
+# Ackbar Abbas Talk
+
+- discusses issues of documentation and archival
+- ex. Flaherty's <i>Nanook of the North</i> and the use of a dead seal
+- ex. Vertov's <i>Man with a Camera</i>
+	- critique of the time that the real is blurred by bourgeous ideology: kino-eye is exactly not a human eye
+	- the prejudices of the human are perhaps overcome
+	- uses cinematic technique to subvert cinematic illusion
+	- LF: Russian formalism
+
+- something that interrogates the real and tries to raise the question of truth
+- if you put Flaherty with Vertov, both imagine documentary gave us the real
+
+- Q. what precipitated that crisis?
+- still holds onto a claim of truth, a claim that continues to be made in documentary
+- documentary now: that are produced after this crisis--one that comes paradoxically as representative media became more sophisticated, when rep became more accurate
+	- Q. would this mean that you're showing actuality more accurately?
+- with high res, something happens to lie and truth: no longer the lie that lies (that was the point of documentary), but the truth that lies
+	- ex. photoshop image: you see the thing and it's right there
+	- LF: question of materiality that abstracts or separates content from the physical, while still offering immediacy and instantaneity of the form
+		- necessary modernist fragmentation of materiality for the purpose of flexibility
+- crisis of the real produces a crisis of documentary
+	- doc often now finds expression in fiction forms or fantastic sci-fi forms
+	- ex. <i>The Matrix</i>, a movie about high res media
+- Q. when the real is a simulation, how do you document it?
+	- <i>The Matrix</i> is on one level, very old-fashioned film bc of idea of crisis
+	- but produces a nostalgia for the real
+	- LF: the discussion of why chicken tastes like everything and the taste of Tasty Wheat
+- Antonioni's <i>Blow Up</i>: main figure Thomas is a fashion photographer who creates celebrities, someone who shows us the power of the image
+	- takes a book of documentary photos
+	- wants to buy something at an antique shop and it's closed, so he takes photos in a park that are very peaceful vs. miserableness of the homeless house
+	- it turns out a peaceful image is the most violent at all: blows up the image and sees a dead body
+	- this secret violence, part of the life he's documenting, makes everything uncertain: real and unreal
+	- the real is not where we think it to be (the homeless house)
+- gives example of Picasso stating that his own painting is a fake Picasso, and that he is perfectly able to design his own fake Picassos
+- gives example of Swiss watches that don't make their own movements, and the selling of movements to other companies--same insides, different brand name
+	- the problem of the fake is how close the original is to the fake
+
+<b>- lying with the truth; lying is not the opposite of truth, truth is a form of lying: "Why do you tell me you're going to Krakow so that I think you're going to Lindberg. When in fact you are going to Krakow!"</b>
+
+- the hyperreal is when you can't tell the difference
+
+
+- LF Q: in the case of the crisis of the real and nostalgia for the real, there seems to be the image that is taken for the real--particularly the digital image as you describe with photoshop. If this is our understanding of the real, or rather, if the real itself as it presents itself digitally as true phenomenological experience cannot be accepted as real, what happens to the event? You said "art as event" is that thing which has never happened before and that becomes a part of history. The inscription that happens in writing the event into history seems to slip against the inscription of the digital image as being true simply because we can see that it is true, it is before us.
+- A: 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
