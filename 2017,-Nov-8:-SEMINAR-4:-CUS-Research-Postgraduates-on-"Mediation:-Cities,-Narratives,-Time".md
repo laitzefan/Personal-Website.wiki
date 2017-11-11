@@ -181,7 +181,7 @@
 ### Further Discussion
 - Iting: question of prostitution that is supposed to be invisible, you're not allowed to exist and neither are the pedestrians
 - Wai Wai: problem of scholars who ask about so what but don't take account for the people who have no access; they don't think, they just perform
-- LF: this is what Lili means with regards to the flaneur's ability to 
+- LF: this is what Lili means with regards to the flaneur's ability to sit there and perceive, sitting in cafés, etc.
 
 
 - LF: the invisibility of people who are neither in power or have the power to utter: "we would love for you to be there, please don't remind us that you're there": liminality
