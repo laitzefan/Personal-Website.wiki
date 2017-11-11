@@ -4,7 +4,7 @@
 
 <b>LF</b> = side note by Lai-Tze Fan
 
-<img src="https://pbs.twimg.com/media/DOVg79rVwAATa76.jpg" height=400px width=500px>
+<img src="https://pbs.twimg.com/media/DOVg79rVwAATa76.jpg" height=400px width=550px>
 
 ## Stephen Chan
 - politics of disappearance and the relationshi between past and future in/of Hong Kong (HK)
