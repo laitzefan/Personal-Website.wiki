@@ -4,6 +4,8 @@
 
 <b>LF</b> = side note by Lai-Tze Fan
 
+<img src="https://pbs.twimg.com/media/DOVg79rVwAATa76.jpg" height=400px width=500px>
+
 ## Stephen Chan
 - politics of disappearance and the relationshi between past and future in/of Hong Kong (HK)
 - shows clip from film <i>The Midnight After</i>
@@ -61,19 +63,25 @@
 	- buildings over 50 years are classified as "highly dangerous and problematic"
 - preservation movements in HK are often about gentrification and eviction
 
+- looks at the Blue House and how it may be doomed to fail, despite being awarded by UNESCO for allowing existing working class to stay
+- threat of its demise: AA notes opportunity of post-colonial identity still throws local identity into the air
+	- <b>irony of situation: appearance becomes the occasion for the disappearance of identity</b>
+- while debate of use of Blue House is famous, visual representation couldn't be decided by community but instead by experts
+- question for poco identity does not result in a stable identity
+- Toto's provocation for Ackbar: comment on HK's poco'ty 20 years on, esp after yesterday's Docu-thon
+	- pursuing this question of local identity and poco identity; if not a stable identity, because as soon as you arrive, loses its vitality
+	- should we continue a perpetual search for identity; self-reflexive process is what creates vitality
 
 
-
-
-
-
-
-
-
-
-
-
-
+## Ackbar Abbas' response to the four speakers
+- translation doesn't give you the life of the text, but the afterlife
+- ruins as both decay and what's left over as one-sided development
+	- preservation of ruins in heritage, urban ruins, etc.; also preservation <i>as<i/> ruins
+	- preservation could be a form of decay
+- he wrote about Shanghai: the most modern city in China, really developed a lot after 1989
+	- the one city in China that's most interested in urban preservation
+	- when Shanghai goes into preservation, it's not in order to balance the too-quick development of the city
+	- it's part of the same logic of development! Logic of global tourism
 
 
 
