@@ -41,7 +41,7 @@
 - suggests a comparative and maybe cross-cultural understanding to looking at what we share and how we deal with things--and what we can learn, of course
 
 
-## Michelle
+## Michelle Wong
 - works for Asia Arts Archive as a researcher
 - how can the art of a particular moment in the past, crystallized by writing, not be the art history of a place?
 	- is a history that's not chronological not qualified to be the history of a place?
