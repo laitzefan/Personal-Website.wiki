@@ -5,7 +5,7 @@
 <img src="https://pbs.twimg.com/media/DOVg79rVwAATa76.jpg" height=400px width=550px>
 
 ## Stephen Chan
-- politics of disappearance and the relationshi between past and future in/of Hong Kong (HK)
+- politics of disappearance and the relationship between past and future in/of Hong Kong (HK)
 - shows clip from film <i>The Midnight After</i>
 	- depicts dystopic HK with flashbacks to a happier time
 	- "satirical horror comedy" about a virus that takes out a lot of people with a few survivors
@@ -15,14 +15,14 @@
 	- home is no longer a place
 	- dissolution of local neighbourhoods, livelihoods, and their affective memories
 
-- tie of Umbrella Movement ot deep cry of self-determination and autonomy
+- tie of Umbrella Movement to deep cry of self-determination and autonomy
 - cinema engages spectators in affective voyages, driven to confront ongoing social drama amid waves of hegemonic encrouchments on our homeground
 	- also shows a clip from <i>Ten Years</i> regarding the difference between "local eggs" and "Hong Kong eggs"
 - positioning of localism in its affective state
 
 
 ## Lisa Leung
-- reflects on her teaching the show Film and TV culture
+- reflects on her teaching the class Film and TV culture
 - how to politicize subjectivity through a medium like film
 - Q: what has been disappearing, reappearing, appearing
 	- Q. what are the conditions of different layers of appearance as shown in a variety of films?
