@@ -73,6 +73,7 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 		- LF: pretty sure they've called this "parametric politics" before
 
 
+
 ## Q & A
 - Q: data as farmed, milled, and modelled; a different and material way of thinking of data that he hadn't thought about
 	- copper as being a kind of "poor materiality"
@@ -88,7 +89,6 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 - audience member: dirty theory, dirty materiality--unstructured data is part of dirty theory
 
 - LF: there's a lot of value in dirt ... I wrote about this re: Georges Bataille
-
 
 
 <hr />
@@ -123,9 +123,11 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 - A: in terms of infrastructure, MR interested in space of the city
 	- gentrification through digital technologies; people who produce this choose these locations very carefully, and choices are influenced by imaginaries that are actually able to change the city
 
+- audience member note: Marina del Ray/Rey--the heart of the world's Internet infrastructure
 
 
-## Zhuoxiao Xie - "The making of consuming space: Digital infrastructure mentality and mobile communicative practices of Hong Kong Daigou practitioners"
+
+# Zhuoxiao Xie - "The making of consuming space: Digital infrastructure mentality and mobile communicative practices of Hong Kong Daigou practitioners"
 - group of practiationers called Daigou--"shopping on the behalf of ..."
 - collected data from March - December 2016 on parallel trading and online shopping
 	- but they also sell information
@@ -145,7 +147,7 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 
 
 
-## Shelley Tuazon Guyton - "Shifting, improvised and mobile infrastructures: Disaster communication in an urban coastal community of the Philippines"
+# Shelley Tuazon Guyton - "Shifting, improvised and mobile infrastructures: Disaster communication in an urban coastal community of the Philippines"
 
 - how do Filipinos most vulnerable to typhoons access the disaster communication infrastructure?
 - Guyton performs an ethnography of infrastructure
@@ -159,7 +161,7 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 
 
 
-## Maria Grajdian - "Love in the digital age: Online-dating and the resurgence of toxic humanity"
+# Maria Grajdian - "Love in the digital age: Online-dating and the resurgence of toxic humanity"
 - three parts: field and framework of fieldwork; behaviours in cyber-space of online dating; short video on "dick pic" culture (LF: Christ!)
 - refers to Maslow's Hierarchy of Needs in order to discuss the fulfillment or lack thereof of these categories--especially sex
 	- "digitalization of sex" has done something bad to the humanity of male subjects in particular
@@ -198,38 +200,8 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 - open-source hackathon: "Come to the dark side: we have cookies."
 	- we need to stop writing this moral highground, embrace our dark side, think beyond realms of probability and think about the possible
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- Shah uses example of revenge porn as the idea that there's an inability to prevent these kinds of data streams
+	- in the case of a revenge porn incident in the US in 2016, it was proven that the website's AI hacked the woman's iCloud and uploaded these photos
+	- not sexual harassment, misogyny, but because the US has better data protection laws than body protection laws
+- "Right now, data management and human rights do not seem to be talking to each other."
 
