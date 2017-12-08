@@ -1,0 +1,116 @@
+## <i>* Please check back regularly, as I will be updating these notes in real time* </i>
+
+# Digital Media & Borders: Infrastructures, Mobilities, and Practices across Asia and Beyond
+### <i>Lingnan University, Hong Kong</i>
+Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.wordpress.com/</a>
+
+<b>LF</b> = side note by Lai-Tze Fan
+
+<hr />
+<hr />
+
+<i>Sorry, I missed day one!</i>
+
+# December 8: DAY 2
+
+# Ned Rossiter (University of Western Sydney)
+
+- asking different sorts of questions around the political in media theory
+- another way Rossiter is thinking through the political: Deleuze's diagrammatic reading of Foucault's concept of power
+	- makes him think of externality of force, ontological horizons, sites of conflict of the world/worlds/logistical worlds
+- border struggles in an analysis of a cultural heritage map of Beijing
+	- in media theory: when comm goes awry (inoperability; inter-operability)
+	- comm force is imminent to the media situation
+	- involves movement across borders which enhances the chance of alien interpenetration
+- this interpenetratin is understood as an instantiation of the political
+- re: Paolo Vimo: "what is a non-sovereign public sphere?"
+	- Rossiter has been thinking about the notion of the public for a while; "who is the public?"
+- difficulty of phenemenology: its primary/centrality of the human subject
+
+## Noise and Contingency versus Logistical Power
+- management discourse of logistics; appeal to capacity of control to deal with breakdown is one of the chief fantasies of logistics
+	- "contingency haunts logistical power"
+	- strategies of evasion and unsettlment: against logistical power
+- creation of "noise that is in short ingovernable"
+	- if noise is a constitutive, primary force within the world, we're assuming that within political theory, it somehow identifable
+	- the imminence of datafication shows that it's not identifiable; calculative force of making the world measurable
+- within infrastructural settings, what constitutes forms of cultural engagement?
+
+- to think the political within digital environments is certainly something we can do
+- ask whether our methods for executing this sort of thought; how to orient ourselves within these infrastructural settings?
+- can this be translated into a media theory?
+
+- Rossiter currently working on a piece that is currently just called "Copper"
+	- making him ask: can we begin with a particle and lift out an agency of that element and the way it traffics through the world
+	- what is the smallest unit we can take and build them up in layers (not stacks, maybe more like partialities)
+	- what's the process of giving discursive power to objects?
+		- OOO (object-oriented ontologly) is probably best example
+		- to say that objects are saying things and we're giving voice to them; what is that voice if it's not already determined properties of those things?
+	- from here is where he asks confrontation between thing, object, and apparatus--but maybe another kind of instantiation
+- difficulty of drawing the line between software and infrastructure
+
+
+<hr />
+
+
+# Brett Nielson (University of Western Sydney)
+
+- Greek ports; Chinese shipment: in this case, goods are entering a space in Greece without being subject to border control
+- Nielson describes Chinese-ification; Chinese labour regime in Europe
+- Chinese manufacturing style versus European precarity regime
+- in these spaces, there are different softwares at work
+- other ports in Europe have adopted certain software systems coming out of China to aid more shipment into their ports
+
+- Malaysia example: border between Singapore and Malaysia was easily crossed
+- mapped image of Malaysian data centres, which are intimately connected to the appification (?) of people coming online
+- tour of one of these data centres made him ask: what are the relations between different work forces that are at different ends in a data centre
+	- what territories are made in these labour regimes, as shown in data centres?
+	- supply chain metaphor and concept dominates our understanding of international political economy and production
+- but this gives us a different diagram: challenges us to create new concepts around data, territory, capital, infrastructure
+	- thus their method: hiring service space
+		- for example: hiring 100 GB of space, throwing 200 GB of data at it, and seeing where the excess goes
+		- examining where the parameters lie
+		- LF: pretty sure they've called this "parametric politics" before
+
+
+## Q & A
+- Q: 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
