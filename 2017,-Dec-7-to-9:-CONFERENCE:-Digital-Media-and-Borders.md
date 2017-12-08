@@ -119,15 +119,41 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 - Reisenleitner connects startup culture along the beach with gentrification
 - beach imaginary is a fertile group for producing and mediating tech--but with colourblindness and sexism while continuing to define the chic associated with this area
 
-
-
 - Q: connection to colonial imaginary?
 - A: in terms of infrastructure, MR interested in space of the city
 	- gentrification through digital technologies; people who produce this choose these locations very carefully, and choices are influenced by imaginaries that are actually able to change the city
 
 
 
+## Zhuoxiao Xie - "The making of consuming space: Digital infrastructure mentality and mobile communicative practices of Hong Kong Daigou practitioners"
+- group of practiationers called Daigou--"shopping on the behalf of ..."
+- collected data from March - December 2016 on parallel trading and online shopping
+	- but they also sell information
+- approaches this project through "mobile interface theory": info in media potentially facilitates multiple ways of production
+- practitioners interacting with the interface in real-time
+	- but the mobile interface is not culturally or politically shaped (or even determined)
 
+- RQ 1: how do practitioners produce knowledge about consuming space of HK in their mobile comm practices?
+	- second research question regards communicative practices that thus emerge in relation to the production of space
+	- examines public posts and conversations in WeChat about Daigup participants
+- for future research, is interested in exploring multiplicities of mobilities
+
+- Q. how do digital technologies afford their different kinds of mobilities?
+
+- LF: there's something really interesting happening here with regards to mobile media, surveillance, and the kind of technological politics at work in China
+	- people use WeChat in China because they can't use Whatsapp; there is an element of control over consumption as well as production, which seems in tension with a communist anti-capital stance
+
+
+
+## Shelley Tuazon Guyton - "Shifting, improvised and mobile infrastructures: Disaster communication in an urban coastal community of the Philippines"
+
+- how do Filipinos most vulnerable to typhoons access the disaster communication infrastructure?
+- Guyton performs an ethnography of infrastructure
+	- looks at storm monitoring and disaster communication practices--especially through TV, radio, and cell phones
+- authors Guyton draws upon: Brian Larkin, Susan Leigh Star, Rosalind Fredericks, and Madianou and Miller
+
+- lack of communication of storm surges, and the term "storm surge" was changed from "tidal wave," which would have meant something to them
+- 
 
 
 
