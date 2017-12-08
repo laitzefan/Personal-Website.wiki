@@ -184,6 +184,20 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 - re-assessment of the Turing Test: originally wasn't even about a human, but about the fact that one would not be able to tell if they were talking to a man or a woman
 - describes FB as a moment of absolute self-gratification; FB's friend is you and an algorithm, which is in a friendship
 	- "You know no human will put up with the kind of banality you put on Instagram. But the algorithm loves it and puts it into a feedback loop."
+- reverse Turing test for bots: not a question of not being sure if something is a robot, but whether or not something is a human
+- the directionality of the algorithms is the vector; only one directionality, there is no negotiation or interpretation
+	- it is not linear but it is still directional
+- "lurking": the node that even if it is disconnected or emptied, it does not go away, it just lurks
+	- needs to be understood through materiality; the node is not a discrete entity, but a network in itself
+- LF: reminds me of Alan Liu's "data pours," esp as Shah mentions data streams
+	- what's with all of the water metaphors?
+
+- example of the problem of probability: the "Keep calm and rape a lot" meme-based t-shirt made it to an online market through an AI scanning Twitter for popular word clusters
+	- the shirt was selected through the high probability that it would become one of the most sellable items
+
+- open-source hackathon: "Come to the dark side: we have cookies."
+	- we need to stop writing this moral highground, embrace our dark side, think beyond realms of probability and think about the possible
+
 
 
 
