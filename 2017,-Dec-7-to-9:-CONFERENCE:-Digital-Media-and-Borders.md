@@ -74,7 +74,22 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 
 
 ## Q & A
-- Q: 
+- Q: data as farmed, milled, and modelled; a different and material way of thinking of data that he hadn't thought about
+	- copper as being a kind of "poor materiality"
+- data as neither hardware or software but what the question asker is calling "harmware"
+
+- A: Rossiter: how copper finds its way through supply chains
+	- question of process, what kinds of poisons; is there a stamp on the copper element that ends up being the machines we use that allow us to trace back the origins?
+	- what are the elements that refuse to become data in the traceable sense, and what does this offer us in terms of other possibilities?
+	- Nielson: it's not copper that comes out of the ground; it has to be refined out of the stuff that comes from the earth
+		- it has to be given value
+		- high political stakes of labour relations
+		- LF: I agree ... the question of materiality is entirely political; and the push of critical infrastructures is precisely what makes power infrastructures visible
+- audience member: dirty theory, dirty materiality--unstructured data is part of dirty theory
+
+- LF: there's a lot of value in dirt ... I wrote about this re: Georges Bataille
+
+
 
 
 
