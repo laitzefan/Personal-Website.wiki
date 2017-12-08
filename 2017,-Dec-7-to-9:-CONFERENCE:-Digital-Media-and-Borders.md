@@ -153,7 +153,37 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 - authors Guyton draws upon: Brian Larkin, Susan Leigh Star, Rosalind Fredericks, and Madianou and Miller
 
 - lack of communication of storm surges, and the term "storm surge" was changed from "tidal wave," which would have meant something to them
-- 
+
+- Q: what makes people trust the information coming out of communication outlets? Does official news count or is there more of a preference for public feedback?
+- A: some people trust TV bc of the style of how the info is being communicated; prefer to see a map or images of the flood so they can determine how serious the situations are or if they should evacuate
+
+
+
+## Maria Grajdian - "Love in the digital age: Online-dating and the resurgence of toxic humanity"
+- three parts: field and framework of fieldwork; behaviours in cyber-space of online dating; short video on "dick pic" culture (LF: Christ!)
+- refers to Maslow's Hierarchy of Needs in order to discuss the fulfillment or lack thereof of these categories--especially sex
+	- "digitalization of sex" has done something bad to the humanity of male subjects in particular
+	- partly due to absence of physical contact
+
+- <i>I was so busy taking photos of Grajdian's amazing power point slides, I could barely take notes.</i>
+
+
+
+# Nishant Shah - "Applified Politics: Prototyping an Internet of Survival"
+- misuse and overuse of the term "information overload"
+- discusses old example of grad students not being able to check out more than five books a week for fear of "information overload"
+- any tech produced is followed by the fear of "information overload"
+	- the new condition is that we have stopped worrying about information overload
+	- info overload is not an exception state; instead, we have accepted that we are ontologically, informationally, overloaded
+- old info subject worried about escape; new info subject understands themselves only through info over and tries to understand how to live as an info overloaded subject
+
+- Invisible Boyfriend app: way info overloaded subject can be understood
+	- ex. will check your Google calendar and contact you to ask if you have a busy day
+	- and people stop having fun when they realize they're not talking to AI, but about 80-100 people who work together to be that one single boyfriend
+
+- re-assessment of the Turing Test: originally wasn't even about a human, but about the fact that one would not be able to tell if they were talking to a man or a woman
+- describes FB as a moment of absolute self-gratification; FB's friend is you and an algorithm, which is in a friendship
+	- "You know no human will put up with the kind of banality you put on Instagram. But the algorithm loves it and puts it into a feedback loop."
 
 
 
