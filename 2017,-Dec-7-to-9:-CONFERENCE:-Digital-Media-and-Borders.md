@@ -91,6 +91,40 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 
 
 
+<hr />
+
+
+# Panel: Margins & Interstices
+
+# Markus Reisenleitner - "Surfing L.A.’s silicon beach: The infrastructures, mobilities and practices of Google & friends’ new locationality"
+
+- starts with image of a surfing robot
+- Apple Mavericks OS: deviates from "cat" theme to think about California's surfing locations
+	- romanticizing of surfing waves: film production of surfing movies and surfing culture--all thematized around "mavericks"
+
+- MR's focus: urban imaginaries of LA that takes its hue from these kinds of beaches
+- tech companies imagining themselves as potential sites for alternative lifestyles that challenge and disrupt mainstream
+- Jean Armour Polly discussion of "surfing the Internet": non-tech audience needs metaphors regarding taking "trips" and surfing, of course
+	- Polly chose the "surfer" metaphor to capture a sense of randomness, chaos, and even danger
+- surfing's polysemous meaning via imagination
+
+- LA's growth and affluence after WWII due to its locality as a hub of tech and engineering
+- pop culture's representation of scientists and engineers struggled with ties to politics and capital
+	- instead, framed them in Calfornia as geeky and loveable: nerds and hackers, ready for good-natured ridicule
+	- a specific kind of geeky aesthetic versus a "beach boys" aesthetic
+- countercultural group that balances their utmost power of surveillance and face recognition with their geeky looks, interest in video games
+	- LF: the exploitation of the cool: art is cool in tech, but tech can be controversial in art where people are asked to confirm whether they are artists or in the industry--the enemies!
+- "surfing" becomes a code word for a certain lifestyle: startup people as trendsetters for Silicon Beach
+
+- Reisenleitner connects startup culture along the beach with gentrification
+- beach imaginary is a fertile group for producing and mediating tech--but with colourblindness and sexism while continuing to define the chic associated with this area
+
+
+
+- Q: connection to colonial imaginary?
+- A: in terms of infrastructure, MR interested in space of the city
+	- gentrification through digital technologies; people who produce this choose these locations very carefully, and choices are influenced by imaginaries that are actually able to change the city
+
 
 
 
