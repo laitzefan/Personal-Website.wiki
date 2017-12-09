@@ -205,3 +205,21 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 	- not sexual harassment, misogyny, but because the US has better data protection laws than body protection laws
 - "Right now, data management and human rights do not seem to be talking to each other."
 
+
+
+<hr />
+<hr />
+
+
+
+# December 9: DAY 3
+
+# Roundtable: Digital Infrastructure in Hong Kong
+
+<u>Speakers</u>
+- Glacier Kwong, spokesperson of Keyboard Frontline, member of Internet Society Hong Kong, writer at Hong Kong Free Press
+- Lokman Tsui, Assistant Professor in Journalism and Communication, Chinese University of Hong Kong, fellow of the Berkman Center for Internet & Society, Harvard University, former Google’s Head of Free Expression in Asia and the Pacific
+- Pindar Wong, internet pioneer, co-­founder of the first licensed Internet Service Provider in Hong Kong, former Vice­Chairman of ICANN, former elected Trustee of the Internet Society.
+
+
+
