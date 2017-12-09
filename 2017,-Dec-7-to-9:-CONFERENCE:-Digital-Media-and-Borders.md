@@ -222,4 +222,100 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 - Pindar Wong, internet pioneer, co-­founder of the first licensed Internet Service Provider in Hong Kong, former Vice­Chairman of ICANN, former elected Trustee of the Internet Society.
 
 
+## Glacier Kwong
+- Keyboard Frontline: 2011 org. to fight "Internet Article 23" rights for an open and free Internet in HK
+	- intended to arouse local awareness of the significance of Internet freedom
+	- wrote and Internet Freedom Manifesto
+- foci include: privacy, freedom of access, rights to safe/secure, equal rights, freedom of dig economy, responsible data, transparency, and accountability
+- biggest HK struggle Q: who is watching over the Internet?
+	- Police?
+		- Section 161 Access policy has extremely wide scope--smart phones, laptops, anything that has access
+		- Interception of Communications and Surveillance Ordinance
+	- "Big Brother"? OSI
 
+
+## Pindar Wong
+- freedom in terms of the non-digital is in theory already there; how do I interpret the Internet dimension and why is it different?
+	- PW: "what Internet are you talking about?""
+	- interesting discussion, as HK has two Internets: "one country two Internets" (hahaha)
+- for HK's Internet dimension, no purview of defence and foreign affairs re: "the" Internet in HK vs. China
+	- so what do we mean by the Internet? Evolving past the notion of access; not about laptop or smart phone--they're all computers now
+	- how do you enforce law (which has a geographic view) with a topological (network) view?
+	- yin/yang tension: "borders in a borderless world"
+- how HK resolves this issue will be important for the rest of the world
+- it's not about "freedom" persay; instead, "how do we scale trust? How do we build an Internet of trust? How do we know the substrate is not trustworthy?"
+	- human to machine, machine to machine
+	- previously, scale trust through tribal relationships, familial, town, city, supercity, nation (LF: TRIBES & LIU)
+	- but cyberspace: can't divorce country neighbours (geography), but in topography, everyone is your neighbour and everyone is potentially a bad neighbourhood
+		- therefore, scaling trust when borders are not that important
+- our moment of the "Internet" is a moment of changing architectures
+- rule of law is not going to catch up to the rule of code
+	- so is "rule of law" even appropriate? Maybe instead: ethically driven info? How 
+- not about freedom of info but freedom to innovate
+	- refers to US net neutrality discussion
+- telephony expanded, but Internet of Threats/Things/Trust--extension of hearts and hands
+	- hands: kinetic effects, with material production
+	- we need ethic-driven innovation
+
+
+## Lokman Tsui
+- protection of freedom re: one country two Internets
+- reframing freedom to innovate: allowing ideas to travel
+- border becomes permission to travel; the Internet was borderless (don't need permission to click on a server) and decentralized
+	- re: HK has negative freedom: freedom from laws and regulations of Chinese Internet
+	- border thought of as a negative space bc it is "free" from these laws and regulations
+
+- rule of platforms: borders have to be in cooperation with platforms
+- Q: how do platforms decide which local law to comply with?
+
+
+## Discussion
+### Q. by Rolien Hoyng: thoughts on "constructive ambiguity"?
+
+- Pindar: constructive ambiguity may not be helpful: provides space for people to offer their own interpretations of what something is--like the Internet
+	- if we really must know that it's <i>that</i> and only that, must also consider rate of change
+	- "we know what we're not, but does that actually mean what we're about?"
+	- in HK, freedom is a notion: freedom is a software issue, not a hardware issue
+- Pindar warns against not being challenging enough and being too challenging: "challenges that are so ingrained that they are just rhetoric"
+
+- Glacier: golden forum in HK is where local activists discuss issues
+- as these may be subject to online policing, we do not have enough trust in the local online
+	- instead, HK people become more confident in giving data to Google, which can ignore Beijing's request
+	- so useful for local activists to get their msgs across
+
+- Lokman: ambiguity is great in the hands of citizens bc it gives them a bit more freedom
+	- but dangerous if institutional stakeholders have ambiguity; can use against users, sources, etc.
+
+
+### Q.: localizing norms; if HK is a micro-cosmos, how can we have this discussion? Should it be democratic, local--how do we have this discussion across borders?
+
+- Glacier: trying to localize global concerns: when HK people don't care enough about encrypting their own data and keeping it safe
+	- they are reluctant bc it's troublesome
+	- global trend for transparency is said to not apply to HK: there's no pressure/incentive if it doesn't affect their profit
+	- but slowly, people are seeing the importance of Internet freedom and the need to follow global standards
+
+- Pindar: agrees with Glacier that HK doesn't care about their freedoms until they're gone
+
+- Lokman: group he spoke with didn't think security was important bc they didn't think their work was important
+	- vs. another group that used low tech
+	- vs. "troublemaker" groups that expanded range of stories by seeking protection in particular
+		- uses example of Snowden forcing a journalist to use encryption--otherwise "he would have missed the story of his life"
+
+
+### Q. LF to Pindar: I disagree with a few things here ... the optimism with which Wong approaches this discussion on innovation is always wrapped up in startup and gift economy rhetoric that is neoliberal. 
+	- institutionalization of innovation in relation to tech savviness and maker culture: perpetuates forward-moving narrative of technological history
+	- innovation as exclusive: I do not believe we are all engineers because we are not all allowed to be--and this divide between expert and amateur is intrinsically infrastructural.
+
+A. danger of substitution of buzzword institutionalization for culture
+	- disingenuous bc traditional businesses that don't call themselves startup
+	- optimism through strategies of shaping narratives
+	- is interested in being the most evolvable, not survival of the fitness
+	- "fuzzy spaces"
+- idea of special source to innovate is false; it goes back to education
+- can have conversation with policy makers through a focus on innovation--the shared interest
+- it's "cool" to innovate--so why don't we shape this discussion?
+- win and lose capital has become about financial, social, natural, human capital
+- "grabbing innovation as a common narrative"
+- "linear incremental improvement" as something to focus on
+- we're very good at measuring risk but not disruptive change
+- but is interesting in sharing ideas towards action; thinks "we're not moving fast enough"
