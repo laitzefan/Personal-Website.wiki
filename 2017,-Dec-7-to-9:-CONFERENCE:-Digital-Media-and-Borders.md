@@ -62,7 +62,7 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 - other ports in Europe have adopted certain software systems coming out of China to aid more shipment into their ports
 
 - Malaysia example: border between Singapore and Malaysia was easily crossed
-- mapped image of Malaysian data centres, which are intimately connected to the appification (?) of people coming online
+- mapped image of Malaysian data centres, which are intimately connected to the applification of people coming online
 - tour of one of these data centres made him ask: what are the relations between different work forces that are at different ends in a data centre
 	- what territories are made in these labour regimes, as shown in data centres?
 	- supply chain metaphor and concept dominates our understanding of international political economy and production
