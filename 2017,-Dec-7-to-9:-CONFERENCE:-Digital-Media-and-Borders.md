@@ -303,8 +303,8 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 
 
 ### Q. LF to Pindar: I disagree with a few things here ... the optimism with which Wong approaches this discussion on "innovation" is always wrapped up in startup and gift economy rhetoric that is post-industrial and neoliberal. 
-	- institutionalization of innovation in relation to tech savviness and maker culture perpetuates forward-moving narrative of technological history
-	- innovation as exclusive: I absolutely do not believe we are all engineers because we are not all allowed to be--education, class, gender, and race divide this knowledge, and these divides between expert and amateur are intrinsically infrastructural. 
+- institutionalization of innovation in relation to tech savviness and maker culture perpetuates forward-moving narrative of technological history
+ - innovation as exclusive: I absolutely do not believe we are all engineers because we are not all allowed to be--education, class, gender, and race divide this knowledge, and these divides between expert and amateur are intrinsically infrastructural. 
 
 A to me: danger of substitution of buzzword institutionalization for culture
 	- thinks he has been disingenuous bc traditional businesses that don't call themselves startup
