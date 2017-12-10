@@ -1,5 +1,3 @@
-## <i>* Please check back regularly, as I will be updating these notes in real time* </i>
-
 # Digital Media & Borders: Infrastructures, Mobilities, and Practices across Asia and Beyond
 ### <i>Lingnan University, Hong Kong</i>
 Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.wordpress.com/</a>
@@ -257,6 +255,8 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 	- hands: kinetic effects, with material production
 	- we need ethic-driven innovation
 
+<b>- LF: I have so many comments. See my main question directed at PW below.</b>
+
 
 ## Lokman Tsui
 - protection of freedom re: one country two Internets
@@ -287,7 +287,7 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 	- but dangerous if institutional stakeholders have ambiguity; can use against users, sources, etc.
 
 
-### Q.: localizing norms; if HK is a micro-cosmos, how can we have this discussion? Should it be democratic, local--how do we have this discussion across borders?
+### Q. by RH: localizing norms; if HK is a micro-cosmos, how can we have this discussion? Should it be democratic, local--how do we have this discussion across borders?
 
 - Glacier: trying to localize global concerns: when HK people don't care enough about encrypting their own data and keeping it safe
 	- they are reluctant bc it's troublesome
@@ -302,20 +302,21 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 		- uses example of Snowden forcing a journalist to use encryption--otherwise "he would have missed the story of his life"
 
 
-### Q. LF to Pindar: I disagree with a few things here ... the optimism with which Wong approaches this discussion on innovation is always wrapped up in startup and gift economy rhetoric that is neoliberal. 
-	- institutionalization of innovation in relation to tech savviness and maker culture: perpetuates forward-moving narrative of technological history
-	- innovation as exclusive: I do not believe we are all engineers because we are not all allowed to be--and this divide between expert and amateur is intrinsically infrastructural.
+### Q. LF to Pindar: I disagree with a few things here ... the optimism with which Wong approaches this discussion on "innovation" is always wrapped up in startup and gift economy rhetoric that is post-industrial and neoliberal. 
+	- institutionalization of innovation in relation to tech savviness and maker culture perpetuates forward-moving narrative of technological history
+	- innovation as exclusive: I absolutely do not believe we are all engineers because we are not all allowed to be--education, class, gender, and race divide this knowledge, and these divides between expert and amateur are intrinsically infrastructural. 
 
-A. danger of substitution of buzzword institutionalization for culture
-	- disingenuous bc traditional businesses that don't call themselves startup
+A to me: danger of substitution of buzzword institutionalization for culture
+	- thinks he has been disingenuous bc traditional businesses that don't call themselves startup
 	- optimism through strategies of shaping narratives
 	- is interested in being the most evolvable, not survival of the fitness
 	- "fuzzy spaces"
 - idea of special source to innovate is false; it goes back to education
 - can have conversation with policy makers through a focus on innovation--the shared interest
-- it's "cool" to innovate--so why don't we shape this discussion?
+- it's cool to innovate--so why don't we shape this discussion?
+	- LF: do you recognize the irony of using the word "cool" this way? Alan Liu!
 - win and lose capital has become about financial, social, natural, human capital
 - "grabbing innovation as a common narrative"
 - "linear incremental improvement" as something to focus on
 - we're very good at measuring risk but not disruptive change
-- but is interesting in sharing ideas towards action; thinks "we're not moving fast enough"
+- but is interesting in sharing ideas towards action; thinks in academia, "we're not moving fast enough." Ok.
