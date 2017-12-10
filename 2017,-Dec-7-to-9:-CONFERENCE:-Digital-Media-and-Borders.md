@@ -314,9 +314,9 @@ A to me: danger of substitution of buzzword institutionalization for culture
 - idea of special source to innovate is false; it goes back to education
 - can have conversation with policy makers through a focus on innovation--the shared interest
 - it's cool to innovate--so why don't we shape this discussion?
-	- LF: do you recognize the irony of using the word "cool" this way? Alan Liu!
+	- LF: do you recognize the irony of using the word "cool" this way? Alan Liu
 - win and lose capital has become about financial, social, natural, human capital
 - "grabbing innovation as a common narrative"
 - "linear incremental improvement" as something to focus on
 - we're very good at measuring risk but not disruptive change
-- but is interesting in sharing ideas towards action; thinks in academia, "we're not moving fast enough." Ok.
+- but is interesting in sharing ideas towards action; relative to speed of innovation, thinks that in academia "we're not moving fast enough." 
