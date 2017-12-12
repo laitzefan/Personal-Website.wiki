@@ -189,8 +189,7 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 	- it is not linear but it is still directional
 - "lurking": the node that even if it is disconnected or emptied, it does not go away, it just lurks
 	- needs to be understood through materiality; the node is not a discrete entity, but a network in itself
-- LF: reminds me of Alan Liu's "data pours," esp as Shah mentions data streams
-	- what's with all of the water metaphors?
+- LF: reminds me of Alan Liu's "data pours," esp as Shah mentions data streams in relation to nodes
 
 - example of the problem of probability: the "Keep calm and rape a lot" meme-based t-shirt made it to an online market through an AI scanning Twitter for popular word clusters
 	- the shirt was selected through the high probability that it would become one of the most sellable items
@@ -243,7 +242,7 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
 - how HK resolves this issue will be important for the rest of the world
 - it's not about "freedom" persay; instead, "how do we scale trust? How do we build an Internet of trust? How do we know the substrate is not trustworthy?"
 	- human to machine, machine to machine
-	- previously, scale trust through tribal relationships, familial, town, city, supercity, nation (LF: TRIBES & LIU)
+	- previously, scale trust through tribal relationships, familial, town, city, supercity, nation (LF: TRIBES)
 	- but cyberspace: can't divorce country neighbours (geography), but in topography, everyone is your neighbour and everyone is potentially a bad neighbourhood
 		- therefore, scaling trust when borders are not that important
 - our moment of the "Internet" is a moment of changing architectures
@@ -307,14 +306,14 @@ Website: <a href="https://digitalinfra.wordpress.com/">https://digitalinfra.word
  - innovation as exclusive: I absolutely do not believe we are all engineers because we are not all allowed to be--education, class, gender, and race divide this knowledge, and these divides between expert and amateur are intrinsically infrastructural. 
 
 A to me: danger of substitution of buzzword institutionalization for culture
-	- thinks he has been disingenuous bc traditional businesses that don't call themselves startup
-	- optimism through strategies of shaping narratives
-	- is interested in being the most evolvable, not survival of the fitness
-	- "fuzzy spaces"
+- thinks he has been disingenuous bc traditional businesses that don't call themselves startup
+- optimism through strategies of shaping narratives
+- is interested in being the most evolvable, not survival of the fitness
+- "fuzzy spaces"
 - idea of special source to innovate is false; it goes back to education
 - can have conversation with policy makers through a focus on innovation--the shared interest
 - it's cool to innovate--so why don't we shape this discussion?
-	- LF: do you recognize the irony of using the word "cool" this way? Alan Liu
+	- LF: do you recognize the irony of using the word "cool" this way? See Alan Liu's <i>The Laws of Cool</i>
 - win and lose capital has become about financial, social, natural, human capital
 - "grabbing innovation as a common narrative"
 - "linear incremental improvement" as something to focus on
