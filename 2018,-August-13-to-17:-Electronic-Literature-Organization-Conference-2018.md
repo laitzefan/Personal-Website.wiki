@@ -109,10 +109,28 @@ Q audience: how does work intersect with (couldn't hear, sorry)
 ## Kyle Booten - "Reading with the Swarm"
 
 - mechanical turk: labourers do small amounts of work for small amounts of money, but there are also creative projects using mechanical turk
-	- e.g. Emoji Dick = Moby Dick translated into emojis
+	- e.g. Emoji Dick = Moby Dick translated into emojis; Fred Benenson
 - Mei-mei Berssenbrugge's <i>Hello, the Roses</i> as an example of deformative criticism through deforming the poem
 	- releases the poem's possibility of meaning--what the poem could have meant or almost means
 - offers example of a sort of mad libs-based poem generator, and compares different crowdsourcing (swarm-generated) user predictions
 	- argues that this is a hermeneutic technique; or are they not tools but interesting poems in their own right?
 
+
+## Allison Parrish - "A Project Gutenberg Poetry Corpus"
+
+- describes Project Gutenberg Poetry Corpus: over three million lines of poetry automatically curated by PG
+- filters and identifies lines of poetry, making creative use of the corpus
+
+- example of us: articulations: electricity series in computer-generated books
+- used by Kit Armstong "Betting the Under"
+- another example: "Plot to Column"
+- potential uses: mixed-initiative interfaces, computational cut-ups, computational sytlistics, etc. (couldn't type that fast!)
+
+- why this poetry corpus?
+
+
+## Q & A
+- Joe Tabbi Q to John Cayley: how to distinguish roles of our voices from programmata?
+- A: the way we behave in language can be radically distorted by many processes that are humanoid, not necessarily the processes we engage in
+	- distinguishes language practices with the substances and weird materiality of language, in reference to Derridean notion of voice
 
