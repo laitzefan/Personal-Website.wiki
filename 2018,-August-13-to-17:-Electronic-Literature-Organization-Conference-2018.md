@@ -75,10 +75,27 @@ Abstract:
 
 # PANEL: "Machine Reading: Literary "Deformance," Electronic Literature, and the Digital Humanities"
 
-## David Jhave Johnston -- "From Stochastische Texte to t-Distributed Stochastic Neighbor Embedding (t-SNE)""
+## David Jhave Johnston - "From Stochastische Texte to t-Distributed Stochastic Neighbor Embedding (t-SNE)"
 
+- t-SNE (t-Distributed Stochastic Neighbor Embedding) is a technique for dimensionality reduction--good for high-dimension datasets
+	- look up <a href="https://lvdmaaten.github.io/tsne/"">Laurens van der Maaten</a>
 - describes his poem ontology corpus as a "fluid, flexible form of epilepsy"
 - dimensionality reduction--reading about textured bodied, perfumed space, psychological necessity--this reduces it to x and y
+
+
+## John Cayley - "The Language that Machines Read"
+- if you transcribe vernaculars, probably not authographic
+- the languages that machines read are what Walter Ong would call a <i>grapholet</i>
+	- Ong: "a transdialect language formed by deep commitment to writing"
+	- machines read encoded transcriptions of grapholectic language
+- what is language ontologically?
+	- it is something interpersonal (depends on [and constitutes] "society") that we have evolved to "have"
+- not using the word "language" metaphorically; must be brought into being by the active response of another, to a person (or entity) making formal gestures of language
+	- this active response may be called "reading"
+	- if we need to distinguish it from conventional reading (scanning and processing a grapholect), we call it grammoleptic
+
+- grammalepsy: these events of (sudden, discrete) grasp/seizure occur when gestures (in any support medium) become reiterable, shared symbolic forms and simultaneously elements (at any level of linguistic structure) of language, thus bringing language into being
+
 
 
 
