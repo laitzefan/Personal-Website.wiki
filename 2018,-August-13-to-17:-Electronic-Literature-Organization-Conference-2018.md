@@ -69,3 +69,16 @@ Abstract:
 	- but has been very hermetic so far
 	- how do Natives involved with digital media/tech show that you can be a programmer/artist while still bringing that Indigeneity
 
+
+<hr />
+
+
+# PANEL: "Machine Reading: Literary "Deformance," Electronic Literature, and the Digital Humanities"
+
+## David Jhave Johnston -- "From Stochastische Texte to t-Distributed Stochastic Neighbor Embedding (t-SNE)""
+
+- describes his poem ontology corpus as a "fluid, flexible form of epilepsy"
+- dimensionality reduction--reading about textured bodied, perfumed space, psychological necessity--this reduces it to x and y
+
+
+
