@@ -21,7 +21,8 @@ Abstract:
 
 
 ## Opening Questions and Observations
-- question of "are you Indian enough?" relative to their choices in creativity
+- Skawennati and Jason Edward Lewis' project is the <a href="http://abtec.org/iif/">Initiative for Indigenous Futures</a>
+- question of "are you Indian enough?" relative to choices in creativity
 - relative to the idea of what Indigeneous people look like or how they are represented in literature, Shawennati and Lewis want to explore to be Mohawk or Cherokee in the future
 
 - describes their Skins workshop on Aboriginal storytelling, which started in 2006
@@ -35,7 +36,5 @@ Abstract:
 	- all choreographed with people on computers, pressing arrows to tell a story
 	- Shawennati uses "Second-Life" because it's customizable and mod-able
 	- shows her video game <i>Time Traveller TM</i>
-	- see more at: <a href="http://www.timetravellertm.com/">timetravellertm.com</a>
-
-
+	- see more at: <a href="www.timetravellertm.com">timetravellertm.com</a>
 
