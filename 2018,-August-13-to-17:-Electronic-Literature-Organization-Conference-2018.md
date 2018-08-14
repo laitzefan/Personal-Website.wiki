@@ -103,6 +103,12 @@ Abstract:
 
 
 ## Kyle Booten - "Reading with the Swarm"
-- 
+
+- mechanical turk: labourers do small amounts of work for small amounts of money, but there are also creative projects using mechanical turk
+	- e.g. Emoji Dick = Moby Dick translated into emojis
+- Mei-mei Berssenbrugge's <i>Hello, the Roses</i> as an example of deformative criticism through deforming the poem
+	- releases the poem's possibility of meaning--what the poem could have meant or almost means
+- offers example of a sort of mad libs-based poem generator, and compares different crowdsourcing (swarm-generated) user predictions
+	- argues that this is a hermeneutic technique; or are they not tools but interesting poems in their own right?
 
 
