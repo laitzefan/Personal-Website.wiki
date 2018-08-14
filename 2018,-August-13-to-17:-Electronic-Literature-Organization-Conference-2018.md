@@ -35,7 +35,7 @@ Abstract:
 	- all choreographed with people on computers, pressing arrows to tell a story
 	- Shawennati uses "Second-Life" because it's customizable and mod-able
 	- shows her video game <i>Time Traveler TM</i>
-	- see more at: <a href="timetravelertm.com">timetravelertm.com</a>
+	- see more at: <a href="www.timetravelertm.com">timetravelertm.com</a>
 
 
 
