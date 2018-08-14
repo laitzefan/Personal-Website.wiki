@@ -34,8 +34,8 @@ Abstract:
 	- use of real-time computer graphics engines to create cinematic production; "making movies in virtual space" with avatars
 	- all choreographed with people on computers, pressing arrows to tell a story
 	- Shawennati uses "Second-Life" because it's customizable and mod-able
-	- shows her video game <i>Time Traveler TM</i>
-	- see more at: <a href="www.timetravelertm.com">timetravelertm.com</a>
+	- shows her video game <i>Time Traveller TM</i>
+	- see more at: <a href="http://www.timetravellertm.com/">timetravellertm.com</a>
 
 
 
