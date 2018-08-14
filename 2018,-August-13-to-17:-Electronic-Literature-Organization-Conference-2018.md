@@ -49,7 +49,7 @@ Abstract:
 
 
 ## Q & A
-- > Q Scott Rettberg: sci-fi is often about utopias and dystopias--imagining a future and working through the present
+> Q Scott Rettberg: sci-fi is often about utopias and dystopias--imagining a future and working through the present
 > 	- Timetravellertm.com shows that some dystopic futures have come to pass, but there are also some things abandoned
 > 	- how do dystopia/utopia play out in your work?
 - A Skawennati: I'm trying to show the tragic story of Indigenous people from the 1950s to sometime in the future
@@ -57,11 +57,15 @@ Abstract:
 	- what happened, partly to Civil Rights, Indigenous people turned to their heritage--remembering it and bringing it back
 - A Jason: a lot of work is struggling with Q: how do we retain some of the utopic elements of what that imagining of the past was like, but also be people in Montréal enjoying things to be enjoyed in Mtl, while being open to change?
 
-> - Q audience: re: Skins workshop--what are the big challenges? Changes, and maybe different things unexpected?
+> Q audience: re: Skins workshop--what are the big challenges? Changes, and maybe different things unexpected?
 - A Skawennati: first challenge was getting Skins workshop into a classroom
 	- Q of: Why would we want to put our culture out there for people to steal, for appropriation?
 	- personal, familial connection finally got them into the school through Skawennati's cousin, a high school teacher
 	- tension between being authentic and using these tools; wanted to empower them instead of "consuming all of this crap that has terrible stereotypes about us"
 - A Jason: told the kids that they are the storytellers of the future, involves them in agency and response to society around them, or else they will die off
 
+> Q audience: how does work intersect with (couldn't hear, sorry)
+- A Jason: recent pieces brought more of his own reflections and working out what does it mean to be Cherokee, Hawaiian, adopted by white people in the US
+	- but has been very hermetic so far
+	- how do Natives involved with digital media/tech show that you can be a programmer/artist while still bringing that Indigeneity
 
