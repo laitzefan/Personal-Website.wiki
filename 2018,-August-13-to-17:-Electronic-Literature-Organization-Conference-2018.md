@@ -84,6 +84,7 @@ Abstract:
 
 
 ## John Cayley - "The Language that Machines Read"
+
 - if you transcribe vernaculars, probably not authographic
 - the languages that machines read are what Walter Ong would call a <i>grapholet</i>
 	- Ong: "a transdialect language formed by deep commitment to writing"
@@ -95,7 +96,13 @@ Abstract:
 	- if we need to distinguish it from conventional reading (scanning and processing a grapholect), we call it grammoleptic
 
 - grammalepsy: these events of (sudden, discrete) grasp/seizure occur when gestures (in any support medium) become reiterable, shared symbolic forms and simultaneously elements (at any level of linguistic structure) of language, thus bringing language into being
+- all traces of language constitute "arch-writing," in Derrida's sense
+
+- "distant reading" is not (hardly ever) reading
+- what AI is: not if it's smart, but if you socialize it and it passes the AI test
 
 
+## Kyle Booten - "Reading with the Swarm"
+- 
 
 
