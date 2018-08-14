@@ -38,3 +38,11 @@ Abstract:
 	- shows her video game <i>Time Traveller TM</i>
 	- see more at: <a href="www.timetravellertm.com">timetravellertm.com</a>
 
+
+## Indigenous Computational Practice
+- in Indigenous Futures, Jason has had to think about Indigenous computational practice
+- in the 2017 at the Skins workshop, there were Hawaiian language speakers and also programmers
+	- brought Hawaiian language into their program in space
+	- really think about what programming languages might be from this perspective
+	- there are Native Hawaiian-immersion language schools until grade 6, but found that there are no resources--and no programming languages
+	- so Lewis asks: "How do we use these Native-based programming languages to keep them in immersion?"
