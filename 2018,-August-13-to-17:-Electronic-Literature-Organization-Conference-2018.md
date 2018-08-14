@@ -23,18 +23,18 @@ Abstract:
 ## Opening Questions and Observations
 - Skawennati and Jason Edward Lewis' project is the <a href="http://abtec.org/iif/">Initiative for Indigenous Futures</a>
 - question of "are you Indian enough?" relative to choices in creativity
-- relative to the idea of what Indigeneous people look like or how they are represented in literature, Shawennati and Lewis want to explore to be Mohawk or Cherokee in the future
+- relative to the idea of what Indigeneous people look like or how they are represented in literature, Skawennati and Lewis want to explore to be Mohawk or Cherokee in the future
 
 - describes their Skins workshop on Aboriginal storytelling, which started in 2006
-- Shawennati and Lewis show trailer from a recent workshop in Hawaii, resulting in the video game <i>Heaohoi</i> (sp?)
+- Skawennati and Lewis show trailer from a recent workshop in Hawaii, resulting in the video game <i>Heaohoi</i> (sp?)
 
 
 ## Machinima
-- Shawennati discusses her Machinima workshops
+- Skawennati discusses her Machinima workshops
 - Machinima = machine + cinema
 	- use of real-time computer graphics engines to create cinematic production; "making movies in virtual space" with avatars
 	- all choreographed with people on computers, pressing arrows to tell a story
-	- Shawennati uses "Second-Life" because it's customizable and mod-able
+	- Skawennati uses "Second-Life" because it's customizable and mod-able
 	- shows her video game <i>Time Traveller TM</i>
 	- see more at: <a href="www.timetravellertm.com">timetravellertm.com</a>
 
@@ -49,22 +49,26 @@ Abstract:
 
 
 ## Q & A
-> Q Scott Rettberg: sci-fi is often about utopias and dystopias--imagining a future and working through the present
-> 	- Timetravellertm.com shows that some dystopic futures have come to pass, but there are also some things abandoned
-> 	- how do dystopia/utopia play out in your work?
+Q Scott Rettberg: sci-fi is often about utopias and dystopias--imagining a future and working through the present
+	- Timetravellertm.com shows that some dystopic futures have come to pass, but there are also some things abandoned
+	- how do dystopia/utopia play out in your work?
 - A Skawennati: I'm trying to show the tragic story of Indigenous people from the 1950s to sometime in the future
 	- Native people were on the brink of extinction
 	- what happened, partly to Civil Rights, Indigenous people turned to their heritage--remembering it and bringing it back
 - A Jason: a lot of work is struggling with Q: how do we retain some of the utopic elements of what that imagining of the past was like, but also be people in Montréal enjoying things to be enjoyed in Mtl, while being open to change?
 
-> Q audience: re: Skins workshop--what are the big challenges? Changes, and maybe different things unexpected?
+
+
+Q audience: re: Skins workshop--what are the big challenges? Changes, and maybe different things unexpected?
 - A Skawennati: first challenge was getting Skins workshop into a classroom
 	- Q of: Why would we want to put our culture out there for people to steal, for appropriation?
 	- personal, familial connection finally got them into the school through Skawennati's cousin, a high school teacher
 	- tension between being authentic and using these tools; wanted to empower them instead of "consuming all of this crap that has terrible stereotypes about us"
 - A Jason: told the kids that they are the storytellers of the future, involves them in agency and response to society around them, or else they will die off
 
-> Q audience: how does work intersect with (couldn't hear, sorry)
+
+
+Q audience: how does work intersect with (couldn't hear, sorry)
 - A Jason: recent pieces brought more of his own reflections and working out what does it mean to be Cherokee, Hawaiian, adopted by white people in the US
 	- but has been very hermetic so far
 	- how do Natives involved with digital media/tech show that you can be a programmer/artist while still bringing that Indigeneity
@@ -78,7 +82,7 @@ Abstract:
 ## David Jhave Johnston - "From Stochastische Texte to t-Distributed Stochastic Neighbor Embedding (t-SNE)"
 
 - t-SNE (t-Distributed Stochastic Neighbor Embedding) is a technique for dimensionality reduction--good for high-dimension datasets
-	- look up <a href="https://lvdmaaten.github.io/tsne/"">Laurens van der Maaten</a>
+	- look up <a href="https://lvdmaaten.github.io/tsne/">Laurens van der Maaten</a>
 - describes his poem ontology corpus as a "fluid, flexible form of epilepsy"
 - dimensionality reduction--reading about textured bodied, perfumed space, psychological necessity--this reduces it to x and y
 
