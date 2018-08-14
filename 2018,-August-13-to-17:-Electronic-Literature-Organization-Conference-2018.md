@@ -12,7 +12,7 @@
 
 # August 14, 2018: DAY 2
 
-# Keynote: Shawennati and Jason Lewis
+# Keynote: Skawennati and Jason Lewis
 ## "Mod Cyberspace, Mod the World!" (UQAM)
 
 Abstract:
