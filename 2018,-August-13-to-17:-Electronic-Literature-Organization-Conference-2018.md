@@ -69,8 +69,7 @@ Q audience: re: Skins workshop--what are the big challenges? Changes, and maybe 
 
 
 Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous approaches to computing intersect with your P.o.E.M.M. series? Or do you consider those projects to be on separate tracks?"
-
-	- <i> thanks to Caleb for this; I didn't hear it originally (: </i>
+- <i> thanks to Caleb for this; I didn't hear it originally (: </i>
 - A Jason: recent pieces brought more of his own reflections and working out what does it mean to be Cherokee, Hawaiian, adopted by white people in the US
 	- but has been very hermetic so far
 	- how do Natives involved with digital media/tech show that you can be a programmer/artist while still bringing that Indigeneity?
