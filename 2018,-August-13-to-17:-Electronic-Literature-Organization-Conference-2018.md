@@ -135,3 +135,40 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - A: the way we behave in language can be radically distorted by many processes that are humanoid, not necessarily the processes we engage in
 	- distinguishes language practices with the substances and weird materiality of language, in reference to Derridean notion of voice
 
+
+
+
+
+<hr />
+<hr />
+
+
+
+
+
+# August 16: DAY 3
+
+# ROUNDTABLE: "Translating Electronic Literature: A Few Conclusion, Methodologies and Insights"
+
+## Søren Bro Pold
+
+- variations of sentences result from translating poems
+- making language play with decontextualizing and recontextualizing sentences
+	- audience can participate in this kind of remixing
+- our work demonstrates what Pold argues in the <i>ebr</i> essay, <a href="http://electronicbookreview.com/essay/electronic-literature-translation-translation-as-process-experience-and-mediation/">Electronic Literature Translation: Translation as Process, Experience and Mediation"</a>
+	- translations at a linguistic level, but also interface and material levels as a way of interpreting from both poets' and users' perspective
+- understanding of interfaces as translating us, us translating them
+	- we need more focus of this in software and digital culture
+- e-lit can be a lab (??) for translating culture itself
+	- including analysis of how our actions/interactions are translated
+- maybe we could dream of a more literary software environment, a more literary Google
+
+
+including the "Translating E-Lit" panel that features the @ebrbark essay by Portela, Mencía, and Pold.
+
+
+## María Mencía
+
+- offering the view of the artist
+
+
