@@ -204,7 +204,7 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - Excel file lost, only image remained, with no text search, so recreated lexia in Google spreadsheets
 - shows images of what this visual re-structure looks like in Twine:
 
-<img src="https://pbs.twimg.com/media/Dkvmy3ZVAAAGvYl.jpg" width="400" height="300">
+<a href="https://pbs.twimg.com/media/Dkvmy3ZVAAAGvYl.jpg"><img src="https://pbs.twimg.com/media/Dkvmy3ZVAAAGvYl.jpg" width="600" height="450"></a>
 
 
 
