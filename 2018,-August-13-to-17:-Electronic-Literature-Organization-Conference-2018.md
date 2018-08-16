@@ -155,7 +155,7 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - variations of sentences result from translating poems
 - making language play with decontextualizing and recontextualizing sentences
 	- audience can participate in this kind of remixing
-- our work demonstrates what Pold argues in the <i>ebr</i> essay, <a href="http://electronicbookreview.com/essay/electronic-literature-translation-translation-as-process-experience-and-mediation/">Electronic Literature Translation: Translation as Process, Experience and Mediation"</a>
+- our work demonstrates what Manuel Portela, María Mencía, and Søren Pold argue in the <i>ebr</i> essay, <a href="http://electronicbookreview.com/essay/electronic-literature-translation-translation-as-process-experience-and-mediation/">"Electronic Literature Translation: Translation as Process, Experience and Mediation"</a>
 	- translations at a linguistic level, but also interface and material levels as a way of interpreting from both poets' and users' perspective
 - understanding of interfaces as translating us, us translating them
 	- we need more focus of this in software and digital culture
@@ -174,7 +174,13 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - Mencía explores her own family history through this project, finding her grandfather's name in the archives of migration
 - expands on the dimensions of translation to consider, including: translinguistic, transmedial, transcoding, and transcreational
 	- also see Nick Montfort's <i>ebr</i> <a href="http://electronicbookreview.com/essay/minding-the-electronic-literature-translation-gap/">response</a> to the original essay
+- Mencía found the additional four dimensions of translation helpful in her reflection of creative points
 
 
+## Arnaud Regnauld -- "Beyond the Cybernetic Loop: Redrawing the Boundaries of E-Lit Translation"
 
-
+- quotes Alexander Galloway to note communication between different systems amounts to a problem of code between two different linguistic systems
+	- two consequences for translation:
+	1. necessary bracketing of meaning found in Claude Shannon's theory of communication taken by Warren Weaver's cybernetic view of translation
+	2. encapsulation/obfuscation of natural langauges from the machinic agents stand point within encoded objects processed by machine, which entrails minimization of human agency
+		- Galloway on Heidegger: "Zuhandenheit problem"
