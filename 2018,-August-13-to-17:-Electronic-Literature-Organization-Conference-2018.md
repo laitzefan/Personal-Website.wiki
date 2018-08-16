@@ -197,11 +197,14 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 
 ## Gabriel Tremblay-Gaudette
 
-- translating Michael Joyce's <i>Afternoon, a story</i>
+- translating Michael Joyce's <i>Afternoon, a story</i> with Twine
 - used Twine bc of using platforms more accessible to contemporary reader (quoting Piotr Marecki and Nick Montfort)
 - refers to an comp artist (Joelle? didn't get name) who helped Tremblay-Gaudette to organize  <i>Afternoon</i> into a flowcharty structure, using Microsoft Excel
 	- for each lexia, title of lexia is stated, then links/pathways identified, then next lexia is where it links
 - Excel file lost, only image remained, with no text search, so recreated lexia in Google spreadsheets
+- shows images of what this visual re-structure looks like in Twine:
+
+<img src="https://pbs.twimg.com/media/Dkvmy3ZVAAAGvYl.jpg" width="400" height="300">
 
 
 
