@@ -184,3 +184,24 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 	1. necessary bracketing of meaning found in Claude Shannon's theory of communication taken by Warren Weaver's cybernetic view of translation
 	2. encapsulation/obfuscation of natural langauges from the machinic agents stand point within encoded objects processed by machine, which entrails minimization of human agency
 		- Galloway on Heidegger: "Zuhandenheit problem"
+
+- in digital tech, any action one performs is always already almost instanteously also an observation/recording, as one always already writes of constitutes onself as code
+	- David Savat
+- any act of translation arguably combined with invisible machinic processes
+	- link between archival and translation drive, exacerbated in the digital era
+- quotes Wolfgang Ernst on hypertemperal > hyperspatial [systems]
+	- based on the aesthetic of immediate feedback, recycling and refreshing, rather than on the ideal of locked-away storage for eternity
+- act of translation is more of textual performance
+- Deleuze: "the new status of the object no longer refers to its condition to a spatial mold--in other words, to a relation of form-matter--but to a temporal modulation (missed the rest, sorry)"
+
+
+## Gabriel Tremblay-Gaudette
+
+- translating Michael Joyce's <i>Afternoon, a story</i>
+- used Twine bc of using platforms more accessible to contemporary reader (quoting Piotr Marecki and Nick Montfort)
+- refers to an comp artist (Joelle? didn't get name) who helped Tremblay-Gaudette to organize  <i>Afternoon</i> into a flowcharty structure, using Microsoft Excel
+	- for each lexia, title of lexia is stated, then links/pathways identified, then next lexia is where it links
+- Excel file lost, only image remained, with no text search, so recreated lexia in Google spreadsheets
+
+
+
