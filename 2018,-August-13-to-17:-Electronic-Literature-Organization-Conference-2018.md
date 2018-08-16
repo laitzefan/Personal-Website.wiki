@@ -171,6 +171,10 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 	- story of migration and translation using remediation and remix practice-based methodologies in the production of multimodal, poetic, narrative spaces
 	- website + archive + poem
 	- interactive transatlantic poem
+- Mencía explores her own family history through this project, finding her grandfather's name in the archives of migration
+- expands on the dimensions of translation to consider, including: translinguistic, transmedial, transcoding, and transcreational
+	- also see Nick Montfort's <i>ebr</i> <a href="http://electronicbookreview.com/essay/minding-the-electronic-literature-translation-gap/">response</a> to the original essay
+
 
 
 
