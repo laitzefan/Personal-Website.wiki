@@ -164,11 +164,13 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - maybe we could dream of a more literary software environment, a more literary Google
 
 
-including the "Translating E-Lit" panel that features the @ebrbark essay by Portela, Mencía, and Pold.
-
-
 ## María Mencía
 
-- offering the view of the artist
+- offering the view of the artist of translation
+- examining example of <i>The Winnipeg: The Poem that Crossed the Atlantic</i>
+	- story of migration and translation using remediation and remix practice-based methodologies in the production of multimodal, poetic, narrative spaces
+	- website + archive + poem
+	- interactive transatlantic poem
+
 
 
