@@ -369,3 +369,22 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - A: that's why in French, they use numériques to note the tension between literature and technology, culture and technology, concerning data literature, or literariness
 
 
+<hr />
+
+
+# LIGHTNING TALKS
+
+## Natasha Ramoutar
+- interviewed female athletes and is creating a Twine game based on feedback of their self-motivation strategies, "Fight Like a Girl"
+
+## Scott Rettberg
+- coming out with a new book with Polity press called <i>Electronic Literature</i>
+- elit meant for non-specific actions: considers contexts of students, libraries, tech
+- five core genres of poetics: combinatory poetics, hypertext, interactive fiction, kinective and interative fiction, network writing, divergent strings
+	- <i>goes into details of each, couldn't type fast enough</i>
+
+## Andrew Demirjian
+- new book and collection of music called Pan-Terrestrial People's Anthem
+- played around with a corpus of text to create generative text
+- played with the percussiveness of the vibrants and wanted to take all of the drum samples of all of the 190-something anthems, combined them into a track; plays for us
+
