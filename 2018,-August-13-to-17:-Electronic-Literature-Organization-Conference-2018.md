@@ -208,3 +208,34 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 
 
 
+
+
+<hr />
+<hr />
+
+
+
+
+
+# August 17: DAY 4
+
+# PANEL: "Apprentissage profond et littérature électronique/Deep Learning and Electronic Literature"
+
+## David Jhave Johnston - "RERITES: Deep Poesis Process Research"
+
+- shows his project <a href="http://glia.ca/rerites/">RERITES</a>, "a machine-human hybrid durational writing project"
+- muses on the corporate control of creativity and thinks about individual creativity
+- shows excerpts of select respondents to RERITES, including Johanna Drucker, John Cayley, and Nick Montfort
+	- and me! Look for my response for the December issue (:
+- very little of remnants of RERITES that is still in the corpus
+- motivation: augmented poet, machinic-enhanced muse
+- capacity to write 60k lines of poetry a year
+	- 80,000 unique words used
+- recommends that everyone read John Cayley's <a href="www.politicalconcepts.org/reading-john-cayley">Reading"</a> in "The Trump Edition," vol. 1 of Political Concepts, July 2018
+
+
+
+
+
+
+
