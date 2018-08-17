@@ -416,7 +416,13 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 
 ## Deanna Radford
 - rightly acknowledges that we are on Indigeneous land; thank you Deanna
-- using the app <i>Architecture of Radio</i>, through which she performs poetry
-- 
+- using the app <i>Architecture of Radio</i> through which she performs poetry
+- it's a GPS sensor, visualization of our surroundings
+
+## Piotr Marecki
+- produced a work called <a href="https://twitter.com/cenzobot">Cenzobot</a>, a simple Twitter bot that tweets fragments from real historical censorship reviews of publications from the Communist era
+- don't know how many censors are in Poland, counted more than 800 people, 
+- each Tweet is structured like a censorship review
+
 
 
