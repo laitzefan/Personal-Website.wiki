@@ -317,7 +317,28 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 	- two types of text: coded text and text on screen (form of first text): thanks to mediation provided by computation
 - considering the digital not only as a means, but as a milieu (Simondon), namely that which surrounds us and exists between us
 
-### 9. Preservation: From a model of stored memory to a model of reinvented memory
+### 9. Preservation: From a model of stored memory to a model of reinvented memory?
 - offers example of Dene Grigar's <i>Electronic Literature Lab</i> at WSU
-- 
+- given intrinsic obsolescence of devices, becomes impossible to fight technical trend of digital medium
+	- best bet is to let time take its course; "absorbing aesthetics of ephemerality"
+- tension: archiving the original creation vs. allowing it to disappear/preserving it through continual reinvention
+	- <b>LF</b>: I think of Gabriel Tremblay-Gaudette's re-structuring (or even adaptation) of Michael Joyce's <i>Afternoon, A Story<i/> using Twine (see notes from Day 3)
+
+### 10. Research: From an epistemology of measure to an epistemology of data?
+- in the transition from epistemology of measure to epistemology of data, data within seconds, the sophistication of our tools has not yet been accompanied with critical interpretation of these tools
+	- <b>LF</b>: I completely agree ... critical digital humanities in particular needs this.
+- tension: extremely sophisticated representation tools vs. a much needed regime for critical interpretation
+
+## Conclusion: a passage to the limit
+- mind the gap: questions of continuity or rupture
+- the digital: a passage to the limit (Bachimont)
+	- thinking a break in the continuity
+- bridging a gap is above all a leap forward into the future which allows us to rethink the past
+
+
+## Q & A
+- Q audience: Donna Haraway on "new post-human narrative"; we should develop new post-narrative humans
+	- re: linear narrative trajectories of e-lit; what would a post-narrative canon look like?
+- A:
+
 
