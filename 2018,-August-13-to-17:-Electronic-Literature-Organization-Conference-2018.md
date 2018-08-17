@@ -225,7 +225,7 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 
 - shows his project <a href="http://glia.ca/rerites/">RERITES</a>, "a machine-human hybrid durational writing project"
 - muses on the corporate control of creativity and thinks about individual creativity
-- shows excerpts of select respondents to RERITES, including Johanna Drucker, John Cayley, and Nick Montfort
+- shows excerpts of select respondents to RERITES, including Johanna Drucker, John Cayley, Chris Funkhouser, and Nick Montfort
 	- and me! Look for my response for the December issue (:
 - very little of remnants of RERITES that is still in the corpus
 - motivation: augmented poet, machinic-enhanced muse
@@ -234,6 +234,11 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - recommends that everyone read John Cayley's <a href="www.politicalconcepts.org/reading-john-cayley">Reading"</a> in "The Trump Edition," vol. 1 of Political Concepts, July 2018
 
 
+## Tom Lebrun -- "​Aesthetics and copyright law facing AI generated literature"
+- LF: <i>Sorry, my French is not good enough to follow Lebrun's presentation fully, but I fully support Lebrun's decision to present the paper in whatever language in which he is most comfortable! (:</i>
+
+- automatic deep learning is more or less appropriation
+- discusses his text Proust_unlimited, which is generated from all of Proust's <i>In Search for Lost Time</i> texts
 
 
 
