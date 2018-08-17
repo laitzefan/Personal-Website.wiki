@@ -231,16 +231,18 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - motivation: augmented poet, machinic-enhanced muse
 - capacity to write 60k lines of poetry a year
 	- 80,000 unique words used
-- recommends that everyone read John Cayley's <a href="www.politicalconcepts.org/reading-john-cayley">Reading"</a> in "The Trump Edition," vol. 1 of Political Concepts, July 2018
+- recommends that everyone read John Cayley's essay <a href="www.politicalconcepts.org/reading-john-cayley">"Reading"</a> in "The Trump Edition," vol. 1 of <i>Political Concepts</i>, July 2018
 
 
 ## Tom Lebrun -- "​Aesthetics and copyright law facing AI generated literature"
-- LF: <i>Sorry, my French is not good enough to follow Lebrun's presentation fully, but I fully support Lebrun's decision to present the paper in whatever language in which he is most comfortable! (:</i>
+- LF: <i>Sorry, my French is not good enough to fully follow Lebrun's presentation, so I'll see what I can do. But I fully support Lebrun's decision to present the paper in whatever language in which he is most comfortable! (:</i>
 
-- automatic deep learning is more or less appropriation
+- automatic deep learning is aesthetic appropriation
 - discusses his text Proust_unlimited, which is generated from all of Proust's <i>In Search for Lost Time</i> texts
-
-
-
-
+- "données minoritaires" = very small data that is put into text (the text that is generated)
+- "primaires" = data used to generate text
+- goal: if Lebrun's goal is non-profit, it's ok
+- Q John Cayley: idea of mechanical copying is in the frame of copyright laws; a Xerox machinic does not infringe on the machine, but if you Xerox something, you're in trouble
+	- he wonders how legal Lebrun's project is
+- audience member mentions "non-consumptive use" from <a href="https://www.hathitrust.org/">HathiTrust</a>
 
