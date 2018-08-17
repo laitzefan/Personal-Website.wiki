@@ -241,8 +241,14 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - discusses his text Proust_unlimited, which is generated from all of Proust's <i>In Search for Lost Time</i> texts
 - "données minoritaires" = very small data that is put into text (the text that is generated)
 - "primaires" = data used to generate text
-- goal: if Lebrun's goal is non-profit, it's ok
+- if Lebrun's goal is non-profit, it's ok
 - Q John Cayley: idea of mechanical copying is in the frame of copyright laws; a Xerox machinic does not infringe on the machine, but if you Xerox something, you're in trouble
 	- he wonders how legal Lebrun's project is
 - audience member mentions "non-consumptive use" from <a href="https://www.hathitrust.org/">HathiTrust</a>
+- CCH is a 2004 Canadian law that Lebrun suggests we pay attention to
 
+
+## Q & A
+- Joanna: fascinated with European Union's stance on acknowledging copyright; sees an imbalanced relationship between corporate model of copyright vs. individual copyright rights
+	- notes that in the US, when you agree to terms of service, you give up the right to a free trial
+ 
