@@ -388,3 +388,20 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - played around with a corpus of text to create generative text
 - played with the percussiveness of the vibrants and wanted to take all of the drum samples of all of the 190-something anthems, combined them into a track; plays for us
 
+## Nick Montfort - "Literature after the Technological Singularity"
+- anxiety of influence about who might be reading our work after 100 years
+- superintelligence: what?
+	- intelligent behaviour orders of magnititude beyond humans
+- superstupidity: a global catastrophe resulting in human extinction
+	- so it would only be aliens reading
+- orthogonality thesis: superintelligences need not share human goals
+	- they could evolve/be developed to do almost anything
+- refers to Christian Bök's <i>Xenotext</i>
+	- attempting to embed in an extremophile so that it exists after the sun explodes
+- reads and re-reads "Ology" by NH Pritchard from <a href="http://eclipsearchive.org/projects/MATRIX/Matrix.pdf"><i>The Matrix Poems</i></a> 1960-1970
+
+## Jon Saklofske
+- while e-lit readers and gamers like reader texts determine their experience, they process presentation
+- e-lit players experience emergent potential of the work
+	- lived experiences that are more impactful than traditional forms of storytelling
+- 
