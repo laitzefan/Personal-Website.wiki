@@ -337,8 +337,35 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 
 
 ## Q & A
-- Q audience: Donna Haraway on "new post-human narrative"; we should develop new post-narrative humans
-	- re: linear narrative trajectories of e-lit; what would a post-narrative canon look like?
-- A:
+> Q audience: Donna Haraway on "new post-human narrative"; we should develop new post-narrative humans
+> 	- re: linear narrative trajectories of e-lit; what would a post-narrative canon look like?
+- A: we'd need to construct post-narrative together, the community
+	- re: post-narrative humans, notes Bernard Stiegler, would not separate technology from humans, so he would not think of post-narrative humans
+	- but the intrication of empathy and identification is interesting
+	- empathy as the tendency of affection (?), that you cannot help but connect with the characters
+	- if we only based our experiences on identification, there would be a lack of empathy
+	- notes his 17-year-old playing video games, he feels there will be a lack of empathy when video games are more based on identification than empathy, so would like to see more of a bridge in a post-narrative
+
+
+> Q Christy Sheffield-Sanford: poets think fiction writers should not focus on the arc of the story, and the irritation is reversed
+> 	- these impulses are not going to be squelched
+> 	- the poetic impulse and the impulse for the narration go with the person, but many of us interested in hybrids, fusions, so the tension is still there when you bring the forms together
+- A: we need to keep the tensions, not solve them
+	- double figuration of the word tension: Derrida's construct of the opposite, between opposites, and Levi-Strauss on bricolage negotiating opposites
+	- don't want tensions to be solved; this may construct our evolving field
+
+> Comment Scott Rettberg: idea of post-narrative archive
+> 	- there's a universe of objects and capability of collections with a narrative thread that provides a subset to these objects
+> 	- this is how we organize the infrastructure of our field
+> 	- on post-narrative human: thinks that's impossible bc of human consciousness; driven to be creative narrarators
+
+> Comment Kate Hayles: on post-human narratives, that narrative is first and foremost consciousness, so there are several directions: nonconscious cognition, but also from narrative to computer programming, but also semantic to asemantic or ascemic writing, where you're producing marks in a form that looks like writing, but that doesn't conform to alphabet, appropriating for a gestural rather than semantic practice
+> 	- at the foreground of semantic and literary writing
+
+<b>LF</b>: Sorry, couldn't hear Anna's question well, was sitting too far away.
+
+> Q Søren Pold: seeing this in lit vs. software, or talking about 3rd generation, notes that Bouchardon is pointing towards software/interface criticism
+>	- not only about literature, but also about software
+- A: that's why in French, they use numériques to note the tension between literature and technology, culture and technology, concerning data literature, or literariness
 
 
