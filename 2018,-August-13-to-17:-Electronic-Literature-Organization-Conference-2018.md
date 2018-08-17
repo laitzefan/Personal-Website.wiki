@@ -252,3 +252,31 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - Joanna: fascinated with European Union's stance on acknowledging copyright; sees an imbalanced relationship between corporate model of copyright vs. individual copyright rights
 	- notes that in the US, when you agree to terms of service, you give up the right to a free trial
  
+
+<hr />
+
+
+# KEYNOTE: Serge Bouchardon - "Mind the Gap! 10 Gaps for Electronic Literature?"
+
+- thinking about challenges (structural and creative) that ELO is facing
+- focusing on gaps of e-lit not yet bridged
+
+### 1. Creation: from building interfaces to using existing platforms?
+- cites work from Mark Marino, Rob Wittig, Leo Flores, and David Ciccoricco to discuss a tension between complicity and resistance vis-à-vis social media platforms
+	- LF: <i>ebr</i> is asking these kinds of questions about using existing media platforms (for publishing) versus creating new spaces dissemination, sharing and engagement
+
+### 2. Audience: from a private to a mainstream audience?
+- considering working in spaces with massive audience
+- tension between wide audiences and experimentation
+
+### 3. Translation: from global digital cultural homogeneity to cultural specificities
+- citing Leo Flores (hehe), argues that we might consider e-lit as an international or even post-national phenomenon
+- moving away from stereotype of homogeneous global culture in the digital age
+- bringing text closer to reader by using translated text that is more familiar to the reader
+- tension: over the role played by translation: domestication vs. foreignization
+
+### 4. The literary field: from literariness to literary experience?
+- in thinking of metamorphosis of literariness in reading, perhaps we should speak in a pragmatist manner (Dewey) of the literary experience rather than--in an essential manner--literariness
+- tension: legitimacy in the literary field vs. a position on the boundaries
+
+### 5. Gestures: from reading texts to interpretation through gestures?
