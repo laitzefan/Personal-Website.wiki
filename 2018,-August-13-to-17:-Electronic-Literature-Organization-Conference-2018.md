@@ -261,13 +261,16 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - thinking about challenges (structural and creative) that ELO is facing
 - focusing on gaps of e-lit not yet bridged
 
-### 1. Creation: from building interfaces to using existing platforms?
-- cites work from Mark Marino, Rob Wittig, Leo Flores, and David Ciccoricco to discuss a tension between complicity and resistance vis-à-vis social media platforms
+## The Field of Digital Literature
+
+### 1. Creation: From building interfaces to using existing platforms?
+- cites work from Mark Marino, Rob Wittig, Leo Flores, and David Ciccoricco to discuss a tension
+	- tension: complicity and resistance vs. social media platforms
 	- LF: <i>ebr</i> is asking these kinds of questions about using existing media platforms (for publishing) versus creating new spaces dissemination, sharing and engagement
 
-### 2. Audience: from a private to a mainstream audience?
+### 2. Audience: From a private to a mainstream audience?
 - considering working in spaces with massive audience
-- tension between wide audiences and experimentation
+- tension: wide audiences vs. experimentation
 
 ### 3. Translation: from global digital cultural homogeneity to cultural specificities
 - citing Leo Flores (hehe), argues that we might consider e-lit as an international or even post-national phenomenon
@@ -275,8 +278,46 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - bringing text closer to reader by using translated text that is more familiar to the reader
 - tension: over the role played by translation: domestication vs. foreignization
 
-### 4. The literary field: from literariness to literary experience?
+### 4. The literary field: From literariness to literary experience?
 - in thinking of metamorphosis of literariness in reading, perhaps we should speak in a pragmatist manner (Dewey) of the literary experience rather than--in an essential manner--literariness
 - tension: legitimacy in the literary field vs. a position on the boundaries
 
-### 5. Gestures: from reading texts to interpretation through gestures?
+## The Reading Experience
+
+### 5. Gestures: From reading texts to interpretation through gestures?
+- to what extent can we talk about gesturized reading?
+- refers to his text <a href="http://iloveepoetry.com/?p=152"><i>Loss of Grasp</i></a> (2010) with Vincent Volckaert
+- the digital introduces computation into the principle of manipulation
+	- with the digital, gestures are defamiliarized thanks to opacity of computerization
+- is it compatable with an aesthetic experience
+- tension: contemplation of the <i>revealing</i> of meaning vs. its physical accomplishment
+
+### 6. Narrative: From telling a story to mixing fiction with the reader's reality?
+- e.g.: <i>Lucette, garde de Clichy,</i> by de Françoise Chambefort (2017)
+	- on the temporal experience of passing of time vs. real-time experience for the reader and real-time data
+- could this lead to the emergence of a new narrative form?
+- e.g.: <i>The Cartographer's Confession</i> (2018), app by James Attlee
+- tension: narration vs. role play
+- the removal of the border between reality and fiction, or a new relationship between reality and fiction (Deleuze's "agencement")
+
+### 7. The digital subject: From narrative identity to poetic identity
+- Ricoeur's "narrative identity": narrative fiction provides a model which can help us to undersatnd ourselves, and to consider our own evolution over time as a fictional adventure
+- reader on the web becomes a fragmented and nomadic activity in which the reader "searches"
+- expressing our digital identity favours a gathering of isolated instants and fragments rather than a single trajectory
+	- the reader's self-identification process as a poetic experience (Mayer)
+- tension: an ever-increasing fondness for fictional narratives vs. a shift towards a poetic self-identification process
+
+## Teaching and Research
+
+### 8. Pedagogy: From literacy to digital literacy?
+- tension: theoretical learning vs. practical learning (coding)
+- coding allowing us to becoming aware of our choices and possibilities, contributing to our everyday writing and reading tools, and to potentially create new ones
+- studying links between technical and theoretical knowledge
+- how can gaps be closed in digital literature?
+	- two types of text: coded text and text on screen (form of first text): thanks to mediation provided by computation
+- considering the digital not only as a means, but as a milieu (Simondon), namely that which surrounds us and exists between us
+
+### 9. Preservation: From a model of stored memory to a model of reinvented memory
+- offers example of Dene Grigar's <i>Electronic Literature Lab</i> at WSU
+- 
+
