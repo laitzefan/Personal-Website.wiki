@@ -399,9 +399,24 @@ Q Caleb Andrew Milligan: "How does your work with ABTEC and your indigenous appr
 - refers to Christian Bök's <i>Xenotext</i>
 	- attempting to embed in an extremophile so that it exists after the sun explodes
 - reads and re-reads "Ology" by NH Pritchard from <a href="http://eclipsearchive.org/projects/MATRIX/Matrix.pdf"><i>The Matrix Poems</i></a> 1960-1970
+	- see performance <a href="https://twitter.com/i/status/1030523462497001472">here</a>
 
 ## Jon Saklofske
 - while e-lit readers and gamers like reader texts determine their experience, they process presentation
 - e-lit players experience emergent potential of the work
 	- lived experiences that are more impactful than traditional forms of storytelling
+- mentions several game examples: Life is Strange, PT, Her Story, motivating situation is an essential ingredient
+- PIE is a revitalization process of experience that follows processes of coding that can be translating into unique stories by and through us
+- rather than reaffirming story as an end of experience, e-lit PIE offers a way of braiding experience as a beginning for story with story as a beginning for experiential possibility
+
+## Aurelio Meza Valdez
+- <a href="https://poeticasonora.mx"><i>PoeticaSonora Prototype</i></a> -- a Latin poetry archive
+- uploading audio files to look at the info in a sharable platform
+- ended up with 32 tales
+
+## Deanna Radford
+- rightly acknowledges that we are on Indigeneous land; thank you Deanna
+- using the app <i>Architecture of Radio</i>, through which she performs poetry
 - 
+
+
