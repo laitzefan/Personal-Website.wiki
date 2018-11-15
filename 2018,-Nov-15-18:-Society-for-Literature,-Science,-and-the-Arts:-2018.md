@@ -110,6 +110,7 @@
 - as there's a rally outside, we stood around the microphone to listen to this art piece
 	- apologies, it was also difficult to hear Eagle's discussion of her work
 <img src="https://pbs.twimg.com/media/DsEWcY4UwAAKIIF.jpg" width="550px" height="400px">
+
 - <i>faces disguised for privacy (:</i>
 
 
