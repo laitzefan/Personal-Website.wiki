@@ -30,6 +30,17 @@
 - nonhuman spiritual interconnectedness between self and the environment
 - Hayles on co-evolution of contemporary technogenesis in How We Think--coordinated transformation
 
+- what if being human is less about expanding notions of subjectivity and more about increasing empathy?
+	- offers example from VR film <i>Clouds over Sidra</i>; viewer in passive role in which they live an alternative life or POV
+	- non-causal VR; can't do or change anything but can interact with it
+	- unique AR examples: <i>Very Nervous System</i> (1982-1990)
+		- AR in terms of art, where you're involved in an AR bc you as human are engaging with information
+		- the movements of the user creates the sounds
+	- these examples demonstrate human relations with non-human entities
+
+
+<hr />
+
 
 # PANEL: Activism, Excess, and Neurality
 
