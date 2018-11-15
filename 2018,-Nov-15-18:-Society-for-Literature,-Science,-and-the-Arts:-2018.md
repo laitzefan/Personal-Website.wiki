@@ -77,5 +77,15 @@
 - what conversations about implicit assumptions are in play about agencies and subjectivities when it comes to bots?
 - theoretical framework: feminist technoscience, Nakamura, Haraway, etc.
 - regarding Twitter bots: activist Twitter bots participate in debates over politics and/or identity, not necessarily through direct action
-	- examples: satire bots, 
+	- examples: satire bots, including Thinkpiece bot (covering media), Federalist Pitch bot, Glitch Logos, Only Two Genders bot, Which One bot
+	- documenting bots: St. Louis Manifest bot (turned away refugees), Stop and Frisk, Black Ops (surveillance society), NRA Ralley, FemBot Bot
+		- while these are fictional, might as well be non-fictional
+
+- as these bots contribute to activist labour, they could be considering helpful to activists, saving their time and labour
+	- for instance: Honeypot bots are meant to call the attention of online harassers, so that the harassers just argue with them
+
+- activist twitterbots and feminist technoscience
+	- activist twitterbots as cyborg figures (Haraway)
+	- as writing technologies (Katie King)
+	- as non-human agencies (Karen Barad)
 
