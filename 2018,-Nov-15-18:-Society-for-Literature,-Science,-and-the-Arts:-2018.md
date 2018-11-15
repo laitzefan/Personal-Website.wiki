@@ -72,6 +72,10 @@
 	- memes as neuro-clusters?
 
 
+## Ellen Moll - "Machine Activists and Citizen Bots: Social Media Agencies and the Distribution of Knowledge Work"
 
-
+- what conversations about implicit assumptions are in play about agencies and subjectivities when it comes to bots?
+- theoretical framework: feminist technoscience, Nakamura, Haraway, etc.
+- regarding Twitter bots: activist Twitter bots participate in debates over politics and/or identity, not necessarily through direct action
+	- examples: satire bots, 
 
