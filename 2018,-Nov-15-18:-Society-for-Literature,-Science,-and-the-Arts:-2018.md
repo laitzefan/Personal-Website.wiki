@@ -133,5 +133,26 @@
 - demonstrates a piece in which dance and composition are combined to express a death that happened in Kite's life
 	- listening is the driver: the body moves, and the sound moves out of the data from the body, then the body follows the sound
 
+- new work: <i>Brighter Than the Brightest Star I've Ever Seen</i> for the Whitney Museum
+	- performance piece that ties together UFO, violence against Indigenous women by white men, conspiracy theories, misleading information 
+	- teaches the audience Lakota phrases that she says means one thing, and when they say it back to her, she accuses them of violent language (the language actually means another thing)
+- rocks play a big part in Lakota culture, embodying things like breath, life, spirit
 
 
+## Hilary Bergen - "Posthuman Dancers: Re-Animating the Kinetic Trace from Kate Bush to Hatsune Miku"
+- disembodiment as a replacement or erasure of the natural body and replacement by the digital body
+- "natural" as a binary term also reinforces technophobia and technophilia
+- Siri, Alexa, etc. as digital secretaries who live in our phones and who are nothing but voices
+	- disembodied voice as being especially feminized
+	- their bodies are inconsequential to the emotional labour that these voices perform with their tones, etc.
+- example of CGI fashion models to increase diversity without actually having to hire women of colour
+	- also example of Hatsune Miku who is a Japanese hologram pop star who tours the world
+	- Heather Marren (last name?): girlishness had a digital nature before the digital
+
+- Bergen's research-creation project is on the disembodiment of the female body and dance
+	- dance transition between bodies: organic and digital
+	- looking at Kate Bush and then participated in organizing a giant group dance of Wuthering Heights, called "The Most Wuthering Heights Day Ever"
+	- Bergen taught the YouTube video to prepare for this public dance, so thousands of people learned the dance from Bergen's body
+	- also looks at Miku Miku dance: making Hatsune Miku dance through a program that combines choreography + digital manipulation
+	- Bergen points out that Miku's body is made to dance in ways that would be really painful for a human body
+	- feeds her own dance movements into the computer to see what Miku does; results in weird uncanny dance moves, like broken ankles
