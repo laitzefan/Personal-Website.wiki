@@ -108,11 +108,15 @@
 
 - 5 digital voices stringing lyrics of pop songs
 - as there's a rally outside, we stood around the microphone to listen to this art piece
-- <img src="https://pbs.twimg.com/media/DsEWcY4UwAAKIIF.jpg" width="550px" height="400px">
+<img src="https://pbs.twimg.com/media/DsEWcY4UwAAKIIF.jpg" width="550px" height="400px">
 - <i>faces disguised for privacy (:</i>
 
+
 ## Jasmine Idun Isdrake - "Digital Skin and Game Culture"
-- 
+- notes inherent racism of facial recognizing technologies
+- for instance, Isdrake has friends in Hong Kong who can unlock each other's phones bc the facial recognition technology reads their features as similarly Chinese
+- Isdrake discusses being neural diverse, whereas through dance, they were comfortable expressing themselves
+	- communicates with a computer through a magnet implanted into the finger--allows them to pause music, for instance
 
 
 
