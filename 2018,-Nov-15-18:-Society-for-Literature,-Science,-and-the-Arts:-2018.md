@@ -156,3 +156,5 @@
 	- also looks at Miku Miku dance: making Hatsune Miku dance through a program that combines choreography + digital manipulation
 	- Bergen points out that Miku's body is made to dance in ways that would be really painful for a human body
 	- feeds her own dance movements into the computer to see what Miku does; results in weird uncanny dance moves, like broken ankles
+
+- also see this <a href="http://www.concordia.ca/cunews/main/stories/2018/08/13/youre-tempted-to-test-siris-boundaries-phd-student-hilary-bergen-explores-how-we-interact-with-digital-assistants.html">interview with Bergen</a> on her work
