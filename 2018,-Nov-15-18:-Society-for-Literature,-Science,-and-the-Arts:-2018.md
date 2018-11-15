@@ -20,6 +20,15 @@
 - more definitions of posthumanism:
 	- ontological pohum: intensification of humanism à la Cary Wolfe, retaining Anthropocentric focus
 	- critical pohum: rejects human exceptionalism and human instrumentalism
+- transhumanism extends human exceptionalism, and idea of human permanently changed by technological entanglement
+
+- how about being human outside of science fiction, inside of technoculture?
+	- how to bring people closer, pulling more info towards us, being in contact with info/data anywhere in the world whenever we want	
+	- technoutopian discourses think of this as being <i>more human</i>
+
+- affirmative posthumanism--an embrace of flexible, multiple identity formation, which rejects the unitary human and liberal humanist subject
+- nonhuman spiritual interconnectedness between self and the environment
+- Hayles on co-evolution of contemporary technogenesis in How We Think--coordinated transformation
 
 
 # PANEL: Activism, Excess, and Neurality
