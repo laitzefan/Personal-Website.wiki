@@ -89,3 +89,6 @@
 	- as writing technologies (Katie King)
 	- as non-human agencies (Karen Barad)
 
+- universality of human participation in critical discourse is, as Haraway points out, sustaining a patriarchal system of universality
+- the term "robot" comes from an idea of describing human labour; so to say that bots don't get to participate in the conversation reinforces the discrimination against other groups
+
