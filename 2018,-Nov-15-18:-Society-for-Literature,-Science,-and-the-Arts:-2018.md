@@ -42,5 +42,14 @@
 	- memes as neuro-clusters?
 
 
+<i>Running off to another panel to see a friend's paper ... be back in a moment.</i>
+
+# PANEL: Media Futurities
+
+## Judy Ehrentraut - "The Posthuman Turn: Ethical Entanglements of Becoming through Virtual and Augmented Realities"
+- human vs. non-human turn in Richard Grusin
+	- Ehrentraut looks at the posthuman through associations of technological implications and human enhancement
+
+
 
 
