@@ -119,6 +119,8 @@
 - for instance, Isdrake has friends in Hong Kong who can unlock each other's phones bc the facial recognition technology reads their features as similarly Chinese
 - Isdrake discusses being neural diverse, whereas through dance, they were comfortable expressing themselves
 	- communicates with a computer through a magnet implanted into the finger--allows them to pause music, for instance
+- notes discriminations against cyborgs in western culture, including critique by doctors for Isdrake's implant which got in the way of an MRI
+	- compares this with Japanese culture, where people are taught to respect others as well as other objects
 
 
 
