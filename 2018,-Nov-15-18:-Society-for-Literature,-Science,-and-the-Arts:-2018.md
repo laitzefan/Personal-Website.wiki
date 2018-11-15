@@ -124,5 +124,14 @@
 	- compares this with Japanese culture, where people are taught to respect others as well as other objects
 
 
+## Suzanne Kite - "Never Dance Without Singing: Digital Embodiment and Lakota Ontologies"
+- discusses shift from being a violinist to a composer
+- interested in physicality of the relation of a rock in an art piece and music
+- Kite became interested in bringing the body into relation with the data--tactilization, where the body tries to listen to data and be it
+	- Kite's understanding of songs is that they come from knowing, listening, channeling, embodied in the physical being
+- uses an open-source software to navigate digital landscapes
+- demonstrates a piece in which dance and composition are combined to express a death that happened in Kite's life
+	- listening is the driver: the body moves, and the sound moves out of the data from the body, then the body follows the sound
+
 
 
