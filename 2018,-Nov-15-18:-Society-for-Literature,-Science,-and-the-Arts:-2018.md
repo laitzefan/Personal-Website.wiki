@@ -158,3 +158,27 @@
 	- feeds her own dance movements into the computer to see what Miku does; results in weird uncanny dance moves, like broken ankles
 
 - also see this <a href="http://www.concordia.ca/cunews/main/stories/2018/08/13/youre-tempted-to-test-siris-boundaries-phd-student-hilary-bergen-explores-how-we-interact-with-digital-assistants.html">interview with Bergen</a> on her work
+
+
+# PANEL: Experiences with Social Media Simulation
+
+## Tero Karppi - "Do you Mind: Facebook's Experiments with Emotion"
+
+- Facebook is boring, not much happening, yet we keep returning for happiness, or pursuit of happiness
+- describing FB's concrete attempt to target users' minds and emotions
+	- analyzing patterns for emotion detection
+
+1. Boredom
+- discusses boredom and how it has been defined as a cultural crux
+	- term came around 19th C, with interpretation of symptom of imprint of meaninglessness that characterizes disenchantment with the material world
+- to exploit state of boredom, FB needs to be able to recognize it
+- FB may rely on a patented boredom detector describes how body of user expresses boredom (idle time, for instance)
+
+2. Targeting
+- boredom's temporality is that of futurism; experience of time going too slow and body becomes affected
+- patent for boredom detector notes that uplifting and happy advertisements may be served to the user who seems sad, or interactive advertisements for bored people
+
+3. Collective
+- refers to massive-scale emotional contagion through social networks
+- while data from the collection is taken, it's the individual user who is targeted
+- also makes assumptions about "predictive likes" based on likes
