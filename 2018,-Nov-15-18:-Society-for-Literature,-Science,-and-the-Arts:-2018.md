@@ -92,3 +92,28 @@
 - universality of human participation in critical discourse is, as Haraway points out, sustaining a patriarchal system of universality
 - the term "robot" comes from an idea of describing human labour; so to say that bots don't get to participate in the conversation reinforces the discrimination against other groups
 
+
+<hr />
+
+
+# PANEL: Vanishing Ladies: The Disembodied Woman in Digital Arts and Culture
+
+## Mara Eagle - "Autoerotix"
+
+- 5 digital voices stringing lyrics of pop songs
+
+# PANEL: Vanishing Ladies: The Disembodied Woman in Digital Arts and Culture
+
+## Mara Eagle - "Autoerotix"
+
+- 5 digital voices stringing lyrics of pop songs
+- as there's a rally outside, we stood around the microphone to listen to this art piece
+- <img src="https://pbs.twimg.com/media/DsEWcY4UwAAKIIF.jpg" width="550px" height="400px">
+- <i>faces disguised for privacy (:</i>
+
+## Jasmine Idun Isdrake - "Digital Skin and Game Culture"
+- 
+
+
+
+
