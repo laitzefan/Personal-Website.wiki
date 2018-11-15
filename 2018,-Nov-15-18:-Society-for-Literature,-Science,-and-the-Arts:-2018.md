@@ -12,6 +12,16 @@
 
 # November 15: DAY 1
 
+# PANEL: Media Futurities
+
+## Judy Ehrentraut - "The Posthuman Turn: Ethical Entanglements of Becoming through Virtual and Augmented Realities"
+- human vs. non-human turn in Richard Grusin
+	- Ehrentraut looks at the posthuman through associations of technological implications and human enhancement
+- more definitions of posthumanism:
+	- ontological pohum: intensification of humanism à la Cary Wolfe, retaining Anthropocentric focus
+	- critical pohum: rejects human exceptionalism and human instrumentalism
+
+
 # PANEL: Activism, Excess, and Neurality
 
 ## Sean Braune - "When the 'Subject' becomes 'Subject-of': A Fractal Ontology of Future Temporality and Cognition"
@@ -40,19 +50,6 @@
 	- memes "leaping from brain to brain via a process which, in the broad sense, can be called imitation" (Selfish Gene 192)
 	- memes as building blocks for cultural signs 
 	- memes as neuro-clusters?
-
-
-<i>Running off to another panel to see a friend's paper ... be back in a moment.</i>
-
-# PANEL: Media Futurities
-
-## Judy Ehrentraut - "The Posthuman Turn: Ethical Entanglements of Becoming through Virtual and Augmented Realities"
-- human vs. non-human turn in Richard Grusin
-	- Ehrentraut looks at the posthuman through associations of technological implications and human enhancement
-- more definitions of posthumanism:
-	- ontological pohum: intensification of humanism à la Cary Wolfe, retaining Anthropocentric focus
-	- critical pohum: rejects human exceptionalism and human instrumentalism
-
 
 
 
