@@ -16,7 +16,7 @@
 
 ## Sean Braune - "When the 'Subject' becomes 'Subject-of': A Fractal Ontology of Future Temporality and Cognition"
 
-- paper rethinks contemporary theory of subjectivity
+- this paper rethinks contemporary theory of subjectivity
 - in fractal theory, beyond the single subject, thinking about the subject that goes beyond itself (without end)
 	- Nietzsche: the subject is multiplicity--cellular and molecular model of wholes
 - fractality of the subject-of as developing out of Language Parasites--project of speculative ontology and new materialism
@@ -25,17 +25,21 @@
 	- including neurocognitive, social, cultural influences
 	- the "of" is constantly shifting according to the environment
 
+- Baudrillard in <i>Ecstasy of Communication</i>
+	- online doubles that operate with a different temporality
+	- a language of the copy = "a hologrammar," language of copies and doubles that lacks essence
+- history of the subject-of: one in Althusser, writing of Marx: men if not the Subject of history, at least the subjects of history
+- Althusser works on dialectical materialism--relying on Marxist focus on matter
+- subject-of emerges in strange codes, like Lorenz factor, which is where butterfly effect comes from
+	- Lorenz points out that a strange attractor is the heart of a chaotic system
+	- if not near the heart, something might as well not exist--will never occur
 
-
-
-
-
-
-
-
-
-
-
+- study of genetics from the 50s started with mapping of genome
+	- genes are tiny coiled packets of information
+	- cultural evolution follows a similar pattern as biological evolution, from Dawkins' "meme" 
+	- memes "leaping from brain to brain via a process which, in the broad sense, can be called imitation" (Selfish Gene 192)
+	- memes as building blocks for cultural signs 
+	- memes as neuro-clusters?
 
 
 
