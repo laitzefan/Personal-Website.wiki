@@ -205,7 +205,7 @@
 
 
 ## Matt Ratto - "Beyond Complicit"
-- Gabby Resch presenting on behalf of Matt Ratto
+<i>- Gabby Resch (U Toronto) presenting on behalf of Matt Ratto</i>
 - what does it mean to be complicit when our design experiments find a home outside of academia?
 	- frames ideas by 1967 speech by McLuhan on first satellite transmission: "ended nature" when "earth becomes an art form and nature is over"
 	- idea of humans being complicit in design decisions that remove us from the natural
@@ -214,8 +214,13 @@
 
 - Lev Manovich on the anti-sublime of data visualization art
 	- data visualization artists aim at the opposite of Romantic sublime on phenomena and effects as un-representable and as something that goes beyond limits of senses and reason: to map such phenomena of representation whose scale is comparable to human perception and cognition
-- 
 
+- how are we complicit in remaking the world around us?
+	- Ratto and Resch worked with 14 blind citizens unable to access open data made available by Toronto
+	- interface literacy made designers oblivious to the fact that the that move towards interactive seamlessness would be alienating for blind users
+		- all participants asked for something tactile in an obvious way (like a big button)
+	- politics of care aren't enough; complicit in making new and and maybe unnatural disorienting worlds
 
+- final question: by encouraging data-driven world, esp for blind users, are we complicit of supporting smart city initiatives?
 
 
