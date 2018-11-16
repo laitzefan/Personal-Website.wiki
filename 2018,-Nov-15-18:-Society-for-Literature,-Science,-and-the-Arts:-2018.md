@@ -237,7 +237,7 @@
 
 - project: created an electronic quilt and also educated people to weave, revisiting stories while weaving together
 	- gave out of patch kits, and each kit became a square in a larger quilt
-	- @LOLweavers Twitter account tweeted the messages of these quilts
+	- <a href="https://twitter.com/lolweavers">@LOLweavers</a> Twitter account tweeted the messages of these quilts
 
 - Rosner contacted Frederick Dill, who said she focused on threads/wires, whereas he focused on cores
 - notes the tie of gender with disembodied labour 
@@ -272,4 +272,3 @@
 - not escapist in terms of getting outside of the work
 - not relying on assumption that you produce change through stuff
 - returning to Deb Chachra, this is about thinking of prototypes of irrational, rethinking "gendered capitalist venture of being a person who makes products"
-
