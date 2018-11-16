@@ -272,3 +272,42 @@
 - not escapist in terms of getting outside of the work
 - not relying on assumption that you produce change through stuff
 - returning to Deb Chachra, this is about thinking of prototypes of irrational, rethinking "gendered capitalist venture of being a person who makes products"
+
+
+<hr />
+
+
+# PANEL: Beyond Making 2: Remaking, Counterfunctionality, and Crapentry
+
+## Marcel O'Gorman - "Making Media Theory: On the Art of Crapentry"
+- discusses a pet rabbit in the Critical Media Lab, which had a lovely woven basket home and chewed through a hole to get to its food
+	- the rabbit was a maker
+- John Durham Peters - <i>The Marvelous Clouds</i>
+- refers to Ronald Grimes' <i>The Craft of Ritual Studies</i>
+	- theory making as craft making, so not to romanticize or elevate an activity, but judge a construction by its fruit
+	- making as useful labour
+
+- made a three-legged table and has no desire to give it a fourth leg later; it is crapentry but also has the ability to make people think
+	- it is an object to think with
+- discusses Samuel Beckett's famous quote about failure, which has been co-opted by maker and tech developments
+	- but the real quote
+	- embrace the non-sensical nature of it, not viewing failure as a drive towards the new or the perfect, but towards an encounter with your own finitude, with other things including non-human things
+- embracing uselessness, but not thinking about ethics as some box
+	- shouldn't be able ethics but ethos--why are you creating this in the first place? What is your shared series of values?
+	- not about prototype but prototyping; what are you bringing to it in the process of making?
+	- ethotic questions instead of ethical questions
+- applied media theory: thinking, writing, making, reading, thinking, etc.
+	- from O'Gorman's <i>Necromedia</i>
+
+- a provocation: all media theorists are neo-Luddites bc media theory is a form of Ludditism (or non-users) bc it involves the production of linear-based texts
+	- production rates of media theory are slow and reflexive; runs counter to technocapitalism
+	- term non-users from Christine Satchell and Paul Dourish
+- "pay attention" as a notion for economy; what you're paying is your attention
+	- including about FB being free
+	- but in French, it's Faites Attention (make attention)--O'Gorman prefers this notion of crafting of your attentionality, and also means be careful
+
+
+## Garnet Hertz - "Beyond Making: DIY Practices in Electronic Art"
+- explains his background in industrial design, though has a PhD in humanities
+- offers a few project examples, including using insects to drive a robot around to think about bio-inspired computing; a golf cart + driving video game, and game where phone is trapped in a machine by a button and people keep pressing it
+- 
