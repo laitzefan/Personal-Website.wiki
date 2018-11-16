@@ -310,4 +310,39 @@
 ## Garnet Hertz - "Beyond Making: DIY Practices in Electronic Art"
 - explains his background in industrial design, though has a PhD in humanities
 - offers a few project examples, including using insects to drive a robot around to think about bio-inspired computing; a golf cart + driving video game, and game where phone is trapped in a machine by a button and people keep pressing it
-- 
+- sees Matt Ratto's method as hands-on prototyping, whereas Hertz is more interested in the moving the critical side towards industial side and artists
+- in laying out history of maker movement, a lot fed out of what was happening in Arduino scene
+	- Arduino really set in motion what the maker movement capitalized on
+	- and the promise of 3D printing made it a "movement"
+- inverts the maker education initiative, updating their Maker's Bill of Rights
+
+## Q: difference between making and engineering, is there a difference? How do we flow it into society in general?
+A: like difference between computer science and digital humanities--sometimes the H gets left behind; making and critical making 
+
+## Q: making, critiquing and theorizing making--connecting to acts of vandalism or destruction, or also influencing institutional context and how that codes what we do as vandalism
+
+## Q: maker culture in broader education
+A: problematic about what kind of discipline this gets associated with; housing projects in which department?
+
+
+<hr />
+
+
+# PANEL: Beyond Making 3: Making Things Queer
+
+## DB Bauer - "Close Encounters of the Third Dimension: Exploring Transversal Media and Queer Embodiment via 3D
+Printing, Virtual Reality, and Projected Environment"
+- computational queerness
+- "a mode of materially productive engagement that is intended to bridge the gap between creative physical and conceptual exploration"
+- website with 3D prototypes of different things; looking up "woman" just turned up decapitated, disembodied female corpses
+	- creates animation file, noting the gendered classification of physical movements
+- queer remix: how to do queer remix with 3D printing?
+	- to foreground social role of play, with queerness as a destabilization of binary norms
+- how might a computer do queerness?
+- where/when is gender?
+- thinking of playing with dolls, Bauer has considered many ways of playing with the dolls
+	- created a VR experience called "elsewhere" in which you encounter the printed images and are smaller than them
+- dolls in their many variations become described as "transversal media"
+	- why transversal instead of transmedia? Draws from Kinder and Henry Jenkins
+	- 
+
