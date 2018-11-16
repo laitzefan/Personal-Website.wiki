@@ -198,6 +198,7 @@
 # PANEL: Beyond Making 1
 
 ### Opening
+
 - Jentery Sayers opens the conference to discuss Debbie Chachra's publication on why she is not a maker, later revised to "Beyond Making"
 - Chachra notes the mobilization/decision-making of men, but the performance and labour by women
 	- there is an implicit toxicity of maker culture
@@ -205,6 +206,7 @@
 
 
 ## Matt Ratto - "Beyond Complicit"
+
 <i>- Gabby Resch (U Toronto) presenting on behalf of Matt Ratto</i>
 - what does it mean to be complicit when our design experiments find a home outside of academia?
 	- frames ideas by 1967 speech by McLuhan on first satellite transmission: "ended nature" when "earth becomes an art form and nature is over"
@@ -222,5 +224,8 @@
 	- politics of care aren't enough; complicit in making new and and maybe unnatural disorienting worlds
 
 - final question: by encouraging data-driven world, esp for blind users, are we complicit of supporting smart city initiatives?
+
+
+## Daniela K. Rosner - "Critical Fabulations: Reworking the Methods and Margins of Design"
 
 
