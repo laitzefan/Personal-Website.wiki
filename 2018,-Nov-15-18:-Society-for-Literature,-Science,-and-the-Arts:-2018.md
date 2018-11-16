@@ -6,6 +6,7 @@
 # Society for Literature, Science, and the Arts
 ### <i>Toronto, Canada</i>
 
+
 <hr />
 <hr />
 
@@ -45,7 +46,6 @@
 # PANEL: Activism, Excess, and Neurality
 
 ## Sean Braune - "When the 'Subject' becomes 'Subject-of': A Fractal Ontology of Future Temporality and Cognition"
-
 - this paper rethinks contemporary theory of subjectivity
 - in fractal theory, beyond the single subject, thinking about the subject that goes beyond itself (without end)
 	- Nietzsche: the subject is multiplicity--cellular and molecular model of wholes
@@ -72,8 +72,8 @@
 	- memes as neuro-clusters?
 
 
-## Ellen Moll - "Machine Activists and Citizen Bots: Social Media Agencies and the Distribution of Knowledge Work"
 
+## Ellen Moll - "Machine Activists and Citizen Bots: Social Media Agencies and the Distribution of Knowledge Work"
 - what conversations about implicit assumptions are in play about agencies and subjectivities when it comes to bots?
 - theoretical framework: feminist technoscience, Nakamura, Haraway, etc.
 - regarding Twitter bots: activist Twitter bots participate in debates over politics and/or identity, not necessarily through direct action
@@ -93,19 +93,13 @@
 - the term "robot" comes from an idea of describing human labour; so to say that bots don't get to participate in the conversation reinforces the discrimination against other groups
 
 
+
 <hr />
 
 
 # PANEL: Vanishing Ladies: The Disembodied Woman in Digital Arts and Culture
 
 ## Mara Eagle - "Autoerotix"
-
-- 5 digital voices stringing lyrics of pop songs
-
-# PANEL: Vanishing Ladies: The Disembodied Woman in Digital Arts and Culture
-
-## Mara Eagle - "Autoerotix"
-
 - 5 digital voices stringing lyrics of pop songs
 - as there's a rally outside, we stood around the microphone to listen to this art piece
 	- apologies, it was also difficult to hear Eagle's discussion of her work
@@ -115,8 +109,7 @@
 
 
 ## Jasmine Idun Isdrake - "Digital Skin and Game Culture"
-
-- notes inherent racism of facial recognizing technologies
+- notes inherent racism of technologies, including facial recognizing tech
 - for instance, Isdrake has friends in Hong Kong who can unlock each other's phones bc the facial recognition technology reads their features as similarly Chinese
 - Isdrake discusses being neural diverse, whereas through dance, they were comfortable expressing themselves
 	- communicates with a computer through a magnet implanted into the finger--allows them to pause music, for instance
@@ -125,6 +118,7 @@
 
 
 ## Suzanne Kite - "Never Dance Without Singing: Digital Embodiment and Lakota Ontologies"
+- see more of Kite's research on her <a href="http://kitekitekitekite.com/">website</a>
 - discusses shift from being a violinist to a composer
 - interested in physicality of the relation of a rock in an art piece and music
 - Kite became interested in bringing the body into relation with the data--tactilization, where the body tries to listen to data and be it
@@ -160,10 +154,10 @@
 - also see this <a href="http://www.concordia.ca/cunews/main/stories/2018/08/13/youre-tempted-to-test-siris-boundaries-phd-student-hilary-bergen-explores-how-we-interact-with-digital-assistants.html">interview with Bergen</a> on her work
 
 
+
 # PANEL: Experiences with Social Media Simulation
 
 ## Tero Karppi - "Do you Mind: Facebook's Experiments with Emotion"
-
 - Facebook is boring, not much happening, yet we keep returning for happiness, or pursuit of happiness
 - describing FB's concrete attempt to target users' minds and emotions
 	- analyzing patterns for emotion detection
@@ -198,7 +192,6 @@
 # PANEL: Beyond Making 1
 
 ### Opening
-
 - Jentery Sayers opens the conference to discuss Debbie Chachra's publication on why she is not a maker, later revised to "Beyond Making"
 - Chachra notes the mobilization/decision-making of men, but the performance and labour by women
 	- there is an implicit toxicity of maker culture
@@ -206,7 +199,6 @@
 
 
 ## Matt Ratto - "Beyond Complicit"
-
 <i>- Gabby Resch (U Toronto) presenting on behalf of Matt Ratto</i>
 - what does it mean to be complicit when our design experiments find a home outside of academia?
 	- frames ideas by 1967 speech by McLuhan on first satellite transmission: "ended nature" when "earth becomes an art form and nature is over"
@@ -227,5 +219,48 @@
 
 
 ## Daniela K. Rosner - "Critical Fabulations: Reworking the Methods and Margins of Design"
+- rebuilding worlds through fabulatory practice, where fabulation is storytelling that blends real with imaginary
+- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
