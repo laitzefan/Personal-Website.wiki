@@ -265,7 +265,7 @@
 
 - not everything can be explained away by data
 	- relationship between the parts and how they come together, instead of the wholes themselves
-	- parthood doesn't permit causal vision or teleology
+	- doesn't permit causal vision or teleology
 	- refers to Kari Kraus' forthcoming text <i>Hopeful Monsters</i>
 - not a claim to be art, but not instruments either
 - pedagogically, not the pressure to be art, but like Rita Raley's tactical media, Marcel O'Gorman's necromedia
