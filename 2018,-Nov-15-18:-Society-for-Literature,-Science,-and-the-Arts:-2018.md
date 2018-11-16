@@ -154,6 +154,8 @@
 - also see this <a href="http://www.concordia.ca/cunews/main/stories/2018/08/13/youre-tempted-to-test-siris-boundaries-phd-student-hilary-bergen-explores-how-we-interact-with-digital-assistants.html">interview with Bergen</a> on her work
 
 
+<hr />
+
 
 # PANEL: Experiences with Social Media Simulation
 
@@ -218,6 +220,8 @@
 - final question: by encouraging data-driven world, esp for blind users, are we complicit of supporting smart city initiatives?
 
 
+@danielarosner refers to the history of NASA's core memory production, thinking of the "LOL" (little old lady) method of core memory weaving 
+
 ## Daniela K. Rosner - "Critical Fabulations: Reworking the Methods and Margins of Design"
 - rebuilding worlds through fabulatory practice, where fabulation is storytelling that blends real with imaginary
 - thinking of practice and pedagogy of design
@@ -268,44 +272,4 @@
 - not escapist in terms of getting outside of the work
 - not relying on assumption that you produce change through stuff
 - returning to Deb Chachra, this is about thinking of prototypes of irrational, rethinking "gendered capitalist venture of being a person who makes products"
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
