@@ -344,5 +344,55 @@ Printing, Virtual Reality, and Projected Environment"
 	- created a VR experience called "elsewhere" in which you encounter the printed images and are smaller than them
 - dolls in their many variations become described as "transversal media"
 	- why transversal instead of transmedia? Draws from Kinder and Henry Jenkins
-	- 
+
+
+## Jason Lajoie - "(Re-)Making Things Perfectly Queer: Queering Technology, Making Experiences"
+- used Bauer's notion of computational queerness to work through his own research
+- how to queer the logic of control
+- definitions of "controllers"
+	- Sheila Murphy on game controllers as structuring users' experience of software and hardware--out relationships with technology as a primary interface
+	- Bolter and Grusin on relation of video games and TV, where controllers refashion and magnify users' sense of control
+		- notes that they can indeed only provide a sense of control
+- thinks of "how to beat" and "how to win" guidebooks, and how games are often designed to be a bit impossible to fully figure out
+
+- controller needs two hands, maybe in the pose of prayer, and needs user to develop logic and skill around pressing buttons
+- configuration of this material hardware is profoundly experience in systems experience
+	- Lajoie refers to Nintendo-related injuries (seizures, hallucinations, psychological, ignoring bodily urges, tendonitis, muscular trauma)
+
+- rethinks this relationship of power in relation to Foucault
+	- but for Foucault, it was social and technical apparati
+- function of controllers in systems of power and productions of meaning
+- considers the Power Glove released by Nintendo in 1989
+	- "where you and the games are one"; idea of merging, interaction, hypermediacy through invisible control
+- only two sizes: small and large, and right handed, for two age groups
+
+- discusses the model for his own controller and then printed it out in 3D
+
+
+## Jack Halberstam response
+- way of getting out of mind and reminding that we're constantly in interaction with procedures and material/immaterial life that allow us to do certain things and disallow us to do other things
+
+- re Jason: say more about console and controller as a prosthetic; Jason's console is not an elegant prosthetics, but reveal the innards
+	- the prosthetic has been theorized in queer theory as a sexual extension, the "contrasexual"
+	- these are masturbatory: fidding, hand-oriented
+	- what are the gender politics of the prosthetics, what is its erotic potential of this kind of play (which can be very dangerous, as pointed out)
+	- and being pulled into systems that are unnavigatable (like certain levels in games)
+	- speak on control in the console: like Wendy Chun's referred control, or algorithmic systematized rhetoric?
+
+- re DB: making scholarship is important beyond just one person blathering, but really engaging with object world
+	- both can speak more about this engagement as a pedagogical project, and what/how we know differently
+	- collaborations were interesting, and question of when/where gender is: and <i>why</i> of gender?
+		- if there's no reason for gender code in these 3D models, so why are they gendered?
+		- what purpose is served; rather than making in this context, how can we unmake gender and why might it be advantageous?
+	- re: "they blink" project: why did figures have internal light in the nose?
+	- for dolls, are they going for human likeness? Thinking relative to CGI animals bc they don't have to be as realistic
+	- film <i>Ex Machina</i>, women being developed to feed, take care of, and pleasure guy
+		- so searching for women results for porno friends
+		- if Jason's moves towards prosthetic, does DB's move towards the pornographic?
+
+DB: inner light refers to inner power inside of each person
+	- how about thinking about collaboration instead of forcing and yelling at machines--forcing Alexa or Siri to do this thing
+
+Jason: definitely a personal object; was designed for his hand--an object file that can be tinkered in Tinker Cad
+	- started with the flat interface of the matrix, and is now trying to figure out how to turn it into a keyboard
 
