@@ -220,9 +220,54 @@
 
 ## Daniela K. Rosner - "Critical Fabulations: Reworking the Methods and Margins of Design"
 - rebuilding worlds through fabulatory practice, where fabulation is storytelling that blends real with imaginary
-- 
+- thinking of practice and pedagogy of design
+- Moon Machine mini-series is on NASA's core memory production: features womens passing needle through material constraints (magnets, machines) that reminds Rosner of weaving but also using machines
+	- called the LOL method ("little old lady")
+	- these are the women who wove the Apollo mission, creating info storage called core memory
+	- real contrast with huge rooms of 60s-era servers and machines
+	- as these couldn't fit in a rocket, had to think about putting that code info in a tiny space, without access to electricity, withstanding extreme temperatures and vibrations
+	- all had to be met by the weaving of cores
+- Rosner contrasts this process with the male-dominated Neil Armstrong narratives of the Apollo mission
+- as time went on, smaller and smaller instruments for weaving
+- reminds her of quilting, another process of women 
+
+- project: created an electronic quilt and also educated people to weave, revisiting stories while weaving together
+	- gave out of patch kits, and each kit became a square in a larger quilt
+	- @LOLweavers Twitter account tweeted the messages of these quilts
+
+- Rosner contacted Frederick Dill, who said she focused on threads/wires, whereas he focused on cores
+- notes the tie of gender with disembodied labour 
+- Lisa Nakamura: "Looking inside digital culture means both looking back in time to the roots of the computing industry and the specific material production practices that positioned race and gender as commodities in electronics factories. This labor is temporally hidden, within a very early period of digital computing history, and hidden spatially. We must look to locales and bodies that are not commonly associated with these technologies, in out of the way places, in order to see how race operates as key aspect of digital platform production"
 
 
+## Jentery Sayers - "From Making to Prototyping: Contexts for Historical, Speculative, and Materialist Work"
+- mentions MLab at U Vic, combining English, media theory, DH; emphasis on ethics
+- idea of prototyping as a method and line of inquiry for histories of technology/media
+- discusses Mary Jameson as a disabled researcher examining tech development in optical care
+	- Jameson did major work in prototyping between the 1920s-60s
+
+- pedagogical direction was premised on an idea that it would be good to argue with computers
+	- affect was palpable, but over time, considered low fidelity techniques
+	- paper-prototyping, for instance; Jentery currently has a course at UVic on <a href="https://jentery.github.io/508v4/">Paper Computers</a>
+	- e.g. having students look for patent documents, producing those prototypes in 3D later
+	- <b>shows relevance of speculative fiction in the work they may be doing--including non-majors like science/engineering to encourage them to read literature</b>
+
+- speculative design is about futures; a lot of it can be done about the past
+	- there are ghosts in the archive that we can address through prototyping, without romance of recovering it or inhabiting that past
+- pulls from Gothic Marxism: scepticism of the causal in terms of cause-and-effect
+	- questions epistemological privacy of vision: ghosts, things that can't be seen
+	- prototyping: what if prototypes could borrow on this Gothic Marxist tradition of being irrational, not necessarily producing things--instead of just knowing its application and mobilization
+	- how about disinterested or irrational prototypes: prototypes that don't invest in real follow-through
+
+- not everything can be explained away by data
+	- relationship between the parts and how they come together, instead of the wholes themselves
+	- parthood doesn't permit causal vision or teleology
+	- refers to Kari Kraus' forthcoming text <i>Hopeful Monsters</i>
+- not a claim to be art, but not instruments either
+- pedagogically, not the pressure to be art, but like Rita Raley's tactical media, Marcel O'Gorman's necromedia
+- not escapist in terms of getting outside of the work
+- not relying on assumption that you produce change through stuff
+- returning to Deb Chachra, this is about thinking of prototypes of irrational, rethinking "gendered capitalist venture of being a person who makes products"
 
 
 
