@@ -182,3 +182,40 @@
 - refers to massive-scale emotional contagion through social networks
 - while data from the collection is taken, it's the individual user who is targeted
 - also makes assumptions about "predictive likes" based on likes
+
+
+
+
+
+<hr />
+<hr />
+
+
+
+
+# November 16: DAY 2
+
+# PANEL: Beyond Making 1
+
+### Opening
+- Jentery Sayers opens the conference to discuss Debbie Chachra's publication on why she is not a maker, later revised to "Beyond Making"
+- Chachra notes the mobilization/decision-making of men, but the performance and labour by women
+	- there is an implicit toxicity of maker culture
+	- though she also notes the positive learning outcomes and advantages for maker students
+
+
+## Matt Ratto - "Beyond Complicit"
+- Gabby Resch presenting on behalf of Matt Ratto
+- what does it mean to be complicit when our design experiments find a home outside of academia?
+	- frames ideas by 1967 speech by McLuhan on first satellite transmission: "ended nature" when "earth becomes an art form and nature is over"
+	- idea of humans being complicit in design decisions that remove us from the natural
+	- complicity in sociotechnical world & desire to transform it
+- Johanna Drucker's three-fold task: study info graphics and how they operate; to understand how they de-naturalize increasingly familiar interface that has become habitual; and to consider how to serve humanistic agenda by thinking about ways to visualize interpretation
+
+- Lev Manovich on the anti-sublime of data visualization art
+	- data visualization artists aim at the opposite of Romantic sublime on phenomena and effects as un-representable and as something that goes beyond limits of senses and reason: to map such phenomena of representation whose scale is comparable to human perception and cognition
+- 
+
+
+
+
