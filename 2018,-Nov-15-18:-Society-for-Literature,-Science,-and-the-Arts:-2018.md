@@ -479,7 +479,7 @@ Looking at 4 sections:
 	- she was ahead of her time bc she was behind her time
 - poet John Ashbury describes colours of <i>Tender Buttons</i> to note poetry's lexicon and spatialization of the art
 - Stein is modeling her work on something else
-	- omnipresent colours; maybe modeling on the Magic Lantern Show, which is a narrated slideshow with slides with tricks (1670s era)--pre-technical
+	- omnipresent colours; maybe modeling on the Magic Lantern Show, which is a narrated slideshow with slides with tricks (1800s era)--pre-technical
 	- were not silent; always had narrators that make us think of the Show as embodied
 	- less dynamic than its offspring the cinema, but tiny lateral shifts in which one thing became another thing helped to explain what the repetitions were doing
 		- prismatic colour
