@@ -543,8 +543,54 @@ Looking at 4 sections:
 - art movement of unarchitecture to ask "why unbuilding"
 - transtheory on unmaking the body; new theories on transgenderism shouldn't be about making the right body that is placed back into the normalized system
 	- this is something that might be meant by unbuilding
+- transgender as architectural problem when we have to ask about building an extra bathroom, etc.
+	- if the problem is that men are attacking women, why are we talking about trans women attacking women?
+	- why don't we deal with problem of me attacking women? <i>*applause ensues*</i>
+- refers to Ayn Rand's <i>The Fountainhead</i> as a model of a few good men actually being better than other people	
+	- this system scripts a lot of our relations
+- refers to Louise Bourgeois's "Femme Maison," 1946 - 1947
+	- <b>women are the plasticity within gender, the material of making</b>
+	- <b>LF</b>: RETURN TO THIS MATERIALITY
+- gender is not just something that you live, but something you live in (house metaphor)
+- form of the bodily house: master bedroom, rooms around feeding and TV
+	- what if we thought about houses for people who are anonymous to each other, or friends, or random people with different needs?
+	- but real estate is doubling down on the family home
+- so even while we investigate gendering of digital architectures, can still look at physical architectures
+- Anarchitecture Group (1970 - 1977, NYC)
+	- decided to learn what they'd used in arch school to unbuild everything
+- refers to Paul Preciado's <i>Pornotopia</i>
+	- sex and power as represented in the Playboy Mansion
+	- effort to unbuild patriarchy; Preciado argues that patriarchy was rebuilt and remade through estate of Playboy
+- Audre Lorde has made the anarchitecture of feminism: "For the master's tools will never dismantle the master's house. They may allow us temporarily to beat him at his own game, but they will never enable us to bring about genuine change. And this fact is only threatening to those women who still define the master's house as their only source of support." -- Audre Lorde, 1984
+	- Halberstam proposes using this again in an age of #metoo
+- other examples:
+	- Grace Jones in 1979 puts out <i>Demolition Band</i>
+	- Gordon Matta Clark's "Splitting" (1974)
+		- theorizing the cut as way to "feel the growth of new margins" 
+		- surgical incision as "a cutting together apart"
+	- systems focus too much on plasticity
 
+- on "Splitting," Gordon Matta Clark in 1974 bought a foreclosed house in New Jersey
+	- promised prosperity did not come to pass; people had loans they couldn't afford
+	- buys this house for nothing and splits it in the middle
+		- splitting it is as hard as building it
+		- need to make the cut without collapsing the house, without killing the patient
+- Clark wants to make sure that things would collapse, but has to show what it means to bring something to the point of collapse
+	- to not make the house collapse, had an operation to make the house "fall open"
+	- re: his quote that "Nothing works," in fact, nothing is something, nothing does a particular kind of work--it's the cut
 
+- Robert J. Stoller's <i>Splitting</i>
+	- gender politics of unmaking
+	- Mrs. G diagnosed with sociopathic and violent tendencies, believed she had a penis
+	- diagnosed by Stoller as splitting, with reality and fantasy
+- prosthetic sexuality
+- diagnosed as dangerous "bc she is capable of splitting off her understanding of the world from socially normative narratives"
+	- she had wanted to abandon her family, so considered destructive
+	- as penis stands for social power so imagines her own penis
+	- s/he is the perfect trans* anarchitectural subject and a contrasexual who understands that power is prosthetic
+
+## Conclusion
+- 
 
 
 
