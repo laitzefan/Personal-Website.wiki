@@ -452,4 +452,52 @@ Looking at 4 sections:
 	- <b>LF</b>: I think of disembodiment of women's bodies panel that I attended on Day 1, as questions of access but also manipulations of the woman's body as being integral to body hacking/modification
 
 
+<hr />
+
+
+# PANEL: In/Sensed: Fleshing out the Electric Impulse
+
+# Monique Tschofen - "Gertrude Stein’s Cinematic Portraits of Thinking in Tender Buttons"
+- <i>title changed to "Gertrude Stein's Proto-Cinematic Portraits of Thinking"
+- bartleby.com has a free sample of <i>Tender Buttons</i>
+- <i>Tender Buttons</i> brings us into a domestic world of household things
+	- said she was trying to make portraits of things
+	- no poetic tradition: rhyme, meter, stanzas, etc.
+	- but colour words are used (primary colours and metallics) and concept words related to method (supposing, thinking, being certain)
+- Stein is a counter-philosopher of method, thinking with visual culture, a kind of new media theorist
+	- a very important art collector, hung out with Picasso, published her work with film, and even wrote film scripts
+- critics note her refusal to submit to the time-interval
+	- but not related to <i>Tender Buttons</i>
+
+- Stein + cinema argument:
+- she said of <i>Tender Buttons</i>, "I was doing what the cinema was doing ... I of course did not think of it in terms of the cinema, in fact I doubt whether at that time I had ever seen a cinema"
+- what was the cinema doing in 1914, when <i>Tender Buttons</i> was written?
+	- cinema was in transition: avant-garde did not yet exist; Eisenstein was studying engineering; Man Ray's work later in 1928
+- movies came out with keystone comedies, and adaptations of novels and short stories
+- <i>Tender Buttons</i> was before cinematic culture, so Stein was in fact way ahead of her time
+	- more Victorian, aligned with Dickens, and that made her radical
+	- she was ahead of her time bc she was behind her time
+- poet John Ashbury describes colours of <i>Tender Buttons</i> to note poetry's lexicon and spatialization of the art
+- Stein is modeling her work on something else
+	- omnipresent colours; maybe modeling on the Magic Lantern Show, which is a narrated slideshow with slides with tricks (1670s era)--pre-technical
+	- were not silent; always had narrators that make us think of the Show as embodied
+	- less dynamic than its offspring the cinema, but tiny lateral shifts in which one thing became another thing helped to explain what the repetitions were doing
+		- prismatic colour
+	- proto-cinematic way of seeing or picturing
+
+
+# Kelly Egan - "P:PULSING:G:P:PLEASURES:S:P:PRESENT:TENSED:D"
+- covers the first Lumiere brothers' Train Entering Station video
+- but there was a materiality to the machine, someone playing piano, cranking of the machine, etc.
+- liveness of the cinematic event; this topic is focused on by Egan through the projector as a live event
+- film can be understood as electric media, even when rooted in a mechanical footprint
+- argues that Bolter & Grusin's notion of remediation focuses on the figure and ignores the ground
+	- turns attention away from the medium and its liveness
+	- this is more for remediation of film than TV bc of lack of immediacy
+- liveness of projected image and light of projector mediates the TV image
+	- can think of film as an electric light medium if we consider how image is encoded
+
+
+
+
 
