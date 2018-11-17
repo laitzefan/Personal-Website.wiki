@@ -589,8 +589,41 @@ Looking at 4 sections:
 	- as penis stands for social power so imagines her own penis
 	- s/he is the perfect trans* anarchitectural subject and a contrasexual who understands that power is prosthetic
 
+- examples of queer work that are deeply anarchitectural
+- e.g. Castles' <i>Becoming an Image</i>, consciously building since age 13 through body building a masculine body for themselves
+	- female body but none of the morphology of woman; not hormonally nor surgically changed
+	- s/he's smashing clay in the dark with the body
+	- clay in its inertia exerts as much force on human as human does on the play
+		- clay is Bennett's vibrant matter
+- e.g. boychild/Wu Tsang who performs an apocalyptic, ruinous event
+	- imagines his own relationship with queerness as a dance with dying
+	- trying to show us the unbecoming of the world we are in
+
+## Bewilderment
+- arguing for bewilderment--holds concept of wild within it
+- what's an epistemology of bewilderment?
+	- refers to Branka Arsic - <i>Bird Relics: Grief and Vitalism in Thoreau</i>
+	- builds on crow epistemology from Thoreau
+	- large birds "hover and circle about in an irregular and straggling manner"
+	- not bc they are too stupid to fly with the wind rather than against it, but become they choose to fly into the very force that opposes them
+	- Arsic describing this as a way of thinking that "faces, in order to know, what blows it away"
+		- this is the epistemology: not being blown forward towards the making; Benjaminian facing the storm to be destroyed; facing the thing that will undo you
+		- crows are still up; it is a flying that is not flying
+- bewilderment is caught up in this logic: looks at meanings of terms amazement (lost in a maze), astonishment (knocked out by a stone), bewilder (be lost in a wild place)--all language of this crow epistemology
+
 ## Conclusion
+- looks at artist Ken Monkman's paintings as decolonial
+	- on decolonial urge to unmake things
+	- he has literally unpainted Canadian history
+- one painting depicts the signing of the treaty with elders around passing of a law
+	- he will then insert an trans* Native figure to unmake the story of Canada as it is told and continues to be told
 - 
+
+
+
+
+
+
 
 
 
