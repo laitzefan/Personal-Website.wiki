@@ -592,7 +592,7 @@ Looking at 4 sections:
 - examples of queer work that are deeply anarchitectural
 - e.g. Castles' <i>Becoming an Image</i>, consciously building since age 13 through body building a masculine body for themselves
 	- female body but none of the morphology of woman; not hormonally nor surgically changed
-	- s/he's smashing clay in the dark with the body
+	- he's smashing clay in the dark with the body
 	- clay in its inertia exerts as much force on human as human does on the play
 		- clay is Bennett's vibrant matter
 - e.g. boychild/Wu Tsang who performs an apocalyptic, ruinous event
@@ -627,20 +627,37 @@ Looking at 4 sections:
 	- refers to contemporary tensions: owners vs. temporary resident, people who stay put to seek value vs. people moving around
 
 
+# Q & A
+- Q: anarchitecture group and unbuilding: but feeling of what he was doing was building on history, recovery, reframing; there is a kind of building that we need a lot of
+	- bringing it back to what was already there, re-seeing it
+- A: trying to get away from notion of recovery
+	- what social media was is not what it is now, where platforms blend into each other and algorithms have actually changed without our knowledge
+	- big data said Trump wouldn't win, but the way that info is collected has changed so much in the interim
 
+- Q: terms of analogy between the 70s and contemporary radicalism?
+- A: they are not untouched, but here's this quote of Audre Lorde we use a lot--do we get the significance of it?
+	- it's actually a quote about white feminism
+	- what is this language she's using with dismantling the master's house that rhymes with anarchitecture?
+	- Gordon Matta Clark was originally accused of raping the house (as house is aligned with the female body)
+	- the 70s as a failure of the post-war promise: moment of deep insight on perils of housing market in future
+	- Clark kept buying up lots of land that no one else wanted
+		- real estate as a site of control and governance to pay more attention to
+	- 70s as beginning of boom-bust economy that we are suffering from now
 
+- Q: artist that used body building to unbuild and unbuilding whilst remaking in Monkman. Adherence to unbuilding, and are you happy with an argument on unbuilding that could rebuild binary?
+- A: Castles notes that you have to build the body to unbuild it
+	- for his body building competitions, only took in protein and dehydrate
+	- any project around building, there is a logic of unbuilding
+	- for non-binary: if so, aren't you set up in relationship with the binary? Not that it's not an interesting term to work with
+	- notice where the emphasis falls in the grammars we have inherited
 
-
-
-
-
-
-
-
-
-
-
-
-
+- Q: unmaking has a non-powerance. When talking about anarchism, that's the undoing of the political. But what kind of possibilities are there of the reconfiguration of a neutral governance? What's the spiritual dimension of anarchism?
+- A: for Clark house, asked to think differently about violence, that you cannot tiptoe around violence and empty the world
+	- but can direct violence through different avenues and embed it in different kinds of practice
+	- so it's not a non-violent project
+	- anarchy is good to think with; but not to just think about what would happen, because it would be a disaster. Already living through a disaster
+	- living with economy with no regulation
+	- set of conceptual projects have arisen in 20th C that ask: what would happen without the state?
+		- esp in South America, like Bolivia with possibility of Indigenous president
 
 
