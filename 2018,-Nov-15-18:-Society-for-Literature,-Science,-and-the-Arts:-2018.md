@@ -431,7 +431,7 @@ Looking at 4 sections:
 1. Corporatism
 	- looks at Beyond Burger phenomenon--meatless meat trend that Canada has invested $1 million into recently
 	- biohackers turned entrepreneurs
-	- refers to Josaih Zayner, who runs Odin, a company selling DIY CRISPR kits--becoming popular in science fairs
+	- refers to Josiah Zayner, who runs Odin, a company selling DIY CRISPR kits--becoming popular in science fairs
 	- injects CRISPR into his own body; argues that "people don't need to understand science in order to do science"
 		- <b>LF</b>: OH GOD NO
 	- attempts to hack his own genes have been unsuccessful so far, but lots of media attention
@@ -442,7 +442,7 @@ Looking at 4 sections:
 	- <i>Molecular Invasion</i> project--reverse-engineered plants that had bad reaction to pesticides, so died
 
 3. Environment (literally, politically)
-	- Natalie Jerem Jenko's (sp?) environmental health clinic, with people bringing in environmental concerns and leaving with a prescription of things they can do
+	- Natalie Jeremijenko's environmental health clinic, with people bringing in environmental concerns and leaving with a prescription of things they can do
 	- notes that main sources of pollution are beyond the individual, but reimagining people's response as "what can I do" is more powerful than apathy
 
 4. Body sovereignty
