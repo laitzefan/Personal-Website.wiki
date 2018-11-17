@@ -457,7 +457,7 @@ Looking at 4 sections:
 
 # PANEL: In/Sensed: Fleshing out the Electric Impulse
 
-# Monique Tschofen - "Gertrude Stein’s Cinematic Portraits of Thinking in Tender Buttons"
+## Monique Tschofen - "Gertrude Stein’s Cinematic Portraits of Thinking in Tender Buttons"
 - <i>title changed to "Gertrude Stein's Proto-Cinematic Portraits of Thinking"
 - bartleby.com has a free sample of <i>Tender Buttons</i>
 - <i>Tender Buttons</i> brings us into a domestic world of household things
@@ -486,7 +486,7 @@ Looking at 4 sections:
 	- proto-cinematic way of seeing or picturing
 
 
-# Kelly Egan - "P:PULSING:G:P:PLEASURES:S:P:PRESENT:TENSED:D"
+## Kelly Egan - "P:PULSING:G:P:PLEASURES:S:P:PRESENT:TENSED:D"
 - covers the first Lumiere brothers' Train Entering Station video
 - but there was a materiality to the machine, someone playing piano, cranking of the machine, etc.
 - liveness of the cinematic event; this topic is focused on by Egan through the projector as a live event
@@ -496,6 +496,44 @@ Looking at 4 sections:
 	- this is more for remediation of film than TV bc of lack of immediacy
 - liveness of projected image and light of projector mediates the TV image
 	- can think of film as an electric light medium if we consider how image is encoded
+
+
+<hr />
+
+
+# KEYNOTE: Jack Halberstam - "Bewilderment and Disorder, Or, Queerness after Nature"
+- project moves towards an epistemology of unmaking
+- punchline: living in a shitty world so had better figure out how to unmake it
+	- can't say how to unmake, but will refer to art projects deeply invested in unmaking
+
+- starts with <i>Wild Things</i> cartoon, monsters of wildness
+- "It's only from the destituent standpoint that one can grasp all that is incredibly constructive in the breakage." -- Invisible Committee, <i>Now</i> (2017)
+- project of "revive & restore" to reconstruct extinct species that argues that we should be putting money into this and plugging the creatures back into environment
+	- but the environment has destroyed
+	- what if we did have a science/tech that wasn't about making more things, but how to unmake things
+- what is making is the problem in the first place?
+
+## The Disorder of Things
+- refers to Foucault's <i>Order of Things</i>, that people were persuaded by 18th C narrative of nature as something to classify and know
+- in Halbertstam's <i>Wild Things</i>, if there is an order of things, there must be a disorder of things
+	- main way to access is through deep critique of the human
+- if disorder brings new materialist emphasis, then this is worthy of further investigation
+- how might we unmake the human?
+	- caught up in how we think of the world, the thing, subject, object in relation
+- Foucault quote: nature kills because it lives; post-god, "nature can no longer be good," so should look to nature for something else, like an untamed ontoogy
+- "an untamed ontology"
+	- Zakiyyah Iman Jackson - "Losing Manhood: Animality and Plasticity in the (Neo) Slave Narrative"
+	- Jackson: "humanization and captivity go hand in hand"
+	- Jackson refuses humanization that undoes slavery; slavery is a technology that produces a kind of human--one that is intent on building, making
+	- to push back to slavery as an early form of engineering as pointing out something in shaping the human that has innate violence
+- critique of the plasticity of the human
+- we're in a moment where "it goes wild"; we're in a world of object and things goes wild is part of frame of the contemporary
+	- what is the it that goes wild?
+
+
+
+
+
 
 
 
