@@ -529,6 +529,22 @@ Looking at 4 sections:
 - critique of the plasticity of the human
 - we're in a moment where "it goes wild"; we're in a world of object and things goes wild is part of frame of the contemporary
 	- what is the it that goes wild?
+- to destitute the university is to establish, at a distance, the places of research, of education and thought, that are more vibrant and more demanding than it is
+	- to destitute the law is to settle things by ourselves; to see law as mechanism that ensures certain forms of injustice persist
+	- to destitute medicine is to know what is good for us and what makes us sick
+	- to destitute the government is to make ourselves ungovernable. Who said anything about winning? Overcoming is everything
+
+## 1. Anarchitecture
+- going to pre-digital times, in the 70s' art movements
+- skyline of Toronto has changed so much in the last decade, bc capital is in the form of glass buildings that no one lives in
+	- massive wealth of the very few clutters up the city
+	- not problem of homelessness; problem of homefullness (small group of people with too many homes)
+	- but we still talk of a homeless problem; we should unbuild the rhetoric
+- art movement of unarchitecture to ask "why unbuilding"
+- transtheory on unmaking the body; new theories on transgenderism shouldn't be about making the right body that is placed back into the normalized system
+	- this is something that might be meant by unbuilding
+
+
 
 
 
