@@ -617,7 +617,17 @@ Looking at 4 sections:
 	- he has literally unpainted Canadian history
 - one painting depicts the signing of the treaty with elders around passing of a law
 	- he will then insert an trans* Native figure to unmake the story of Canada as it is told and continues to be told
-- 
+- Monkman studies western painting, pulls it into his own art, only to unmake it
+	- refuses to allow the Indigenous to be situated in the past and as using old tools
+	- totem tool and angel (cosmology and communication) but also telephone poll and helicopter
+- has a painting within painting showing Native person as only able to produce pictographs that are perceived of as primitive, but they are actually erotically painting a bound up cowboy (reversal)
+- <i>Cane and Abel</i> painting: genital architectures are mismatched (male torsos and female genitalia)
+	- everyone has differently assigned gender
+	- sibling rivalry represent contrasting attitudes to the land: one was a farmer and the other a settler
+	- refers to contemporary tensions: owners vs. temporary resident, people who stay put to seek value vs. people moving around
+
+
+
 
 
 
