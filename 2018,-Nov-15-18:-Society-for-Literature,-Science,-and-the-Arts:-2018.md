@@ -396,3 +396,60 @@ DB: inner light refers to inner power inside of each person
 Jason: definitely a personal object; was designed for his hand--an object file that can be tinkered in Tinker Cad
 	- started with the flat interface of the matrix, and is now trying to figure out how to turn it into a keyboard
 
+
+
+
+
+<hr />
+<hr />
+
+
+
+
+# November 17: DAY 3
+
+# PANEL: Posthuman Medicine
+
+## Efrat Gold & Mark Lipton
+
+### Mark Lipton opening
+- CRISPR Cas9--a small organism injected that can cut out pieces of DNA
+	- eugenics is a real possibility through this
+- drawn to this topic relative to epigenetics (passing genes from mother to child) because interested in trauma
+	- <b>LF</b>: is trauma congenital in the way of post-trauma?
+	- rates of child trauma are staggering; based on Johns Hopkins research, 1 in 6 children never feel safe, and 1 in 4 have witnessed abuse
+- don't claim to be scientists, but come to this as educationists
+- noticed that biohackers tend to be white men; don't take us in interesting places, so they turned to bioartists
+	- turning to bioartists to understand what's coming next
+
+### Efrat's talk
+- DIY science involvement is raising
+- progress in society is anything except movement through time; often occur in systems of oppression
+- what does gene modification mean in today's rather neo-fascist era
+
+Looking at 4 sections:
+1. Corporatism
+	- looks at Beyond Burger phenomenon--meatless meat trend that Canada has invested $1 million into recently
+	- biohackers turned entrepreneurs
+	- refers to Josaih Zayner, who runs Odin, a company selling DIY CRISPR kits--becoming popular in science fairs
+	- injects CRISPR into his own body; argues that "people don't need to understand science in order to do science"
+		- <b>LF</b>: OH GOD NO
+	- attempts to hack his own genes have been unsuccessful so far, but lots of media attention
+	- so who gets access?
+
+2. Art as resistance
+	- informing society through art
+	- <i>Molecular Invasion</i> project--reverse-engineered plants that had bad reaction to pesticides, so died
+
+3. Environment (literally, politically)
+	- Natalie Jerem Jenko's (sp?) environmental health clinic, with people bringing in environmental concerns and leaving with a prescription of things they can do
+	- notes that main sources of pollution are beyond the individual, but reimagining people's response as "what can I do" is more powerful than apathy
+
+4. Body sovereignty
+	- hacking the body is not a new practice for humanity (prosthetics, glasses, pacemakers, etc. accepted by medical community)
+	- should people have the right to modify their bodies in ways that are not officially sanctioned?
+	- balance between bodily agency and unforeseen consequences
+	- <b>LF</b>: I think of disembodiment of women's bodies panel that I attended on Day 1, as questions of access but also manipulations of the woman's body as being integral to body hacking/modification
+
+
+
