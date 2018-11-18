@@ -593,7 +593,7 @@ Looking at 4 sections:
 - e.g. Castles' <i>Becoming an Image</i>, consciously building since age 13 through body building a masculine body for themselves
 	- female body but none of the morphology of woman; not hormonally nor surgically changed
 	- he's smashing clay in the dark with the body
-	- clay in its inertia exerts as much force on human as human does on the play
+	- clay in its inertia exerts as much force on human as human does on the clay
 		- clay is Bennett's vibrant matter
 - e.g. boychild/Wu Tsang who performs an apocalyptic, ruinous event
 	- imagines his own relationship with queerness as a dance with dying
