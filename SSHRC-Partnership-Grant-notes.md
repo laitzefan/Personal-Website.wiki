@@ -5,7 +5,7 @@
 - top ask is 2.5 million over 5-7 years
 - first step was the Maker Faire conference grant
 
-<b>- letter of intent is due February 15 ***</b>
+<b>- letter of intent is due February 15</b>
 	- June will be told whether or not we're successful
 	- early September to re-meet and write again, for final application in October
 
@@ -55,6 +55,8 @@
 	- whole point of Concordia maker faire was to connect with community
 
 
+- normally expected that PIs will have other grants; not enough money here to sustain a regular research program
+	- so it's about how the money motivates the partnership
 
 
 
