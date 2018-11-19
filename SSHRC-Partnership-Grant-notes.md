@@ -124,7 +124,8 @@
 	- there isn't really any room for "spontaneity" or "risk"
 - someone notes the gendering of failure: girls saying they are failing bc they are stupid, boys saying the object is failing bc it's stupid
 
-
+# Smaller Groups
+- <i>I joined Media Archaeology</i>
 - first step was open brainstorming and representation
 - second step is justification and breaking up into 5 specific groups (design, media archaeology, social sciences, education + intersection)
 - Ann-Louise: which are these things are specific to maker culture as a study?
