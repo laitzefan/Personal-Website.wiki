@@ -96,7 +96,7 @@
 	- can we take Tomas'/others' articulation of this and weave it into larger narrative
 
 
-### Note: the partnership meeting is over and the rest of the day was open to conference participants, so not all of it goes towards forming the partnership grant application.
+## Note for Marcel: the partnership meeting is over and the rest of the day was open to conference participants, so not all of these notes below go towards forming the partnership grant application. For more additional relevant notes, see "Final Discussion" section at the end of this document.
 
 
 
@@ -217,7 +217,7 @@
 ## Research Questions
 - How do we talk about it? How do we want to talk about it?
 - How about speculative design?
-- What is our blue jeans?
+- What is our blue jeans? For an object-oriented question
 - Shift in monetary distribution and changes to maker culture and sustainability--what is the research question?
 - How do we make maker cultures sustainable? We make them into public institutions?
 - How do you document the community? There is no model
@@ -233,11 +233,86 @@
 	- but arguing for where makers matter most becomes a huge rush of tons of approaches (looks chaotic)
 	- new approach is looking at maker culture as the object, not smart cities
 
+
 - consider Deborah Chachra's <i>Why I'm Not a Maker</i> and then its <i>Beyond Making</i> as well as Jack Halberstam's notion of unmaking in a state of crisis
 
 
+# Final Discussion
+- come together to discuss: what makes maker studies? Why would we do such a thing?
+
+## Collapse + Resilience group
+- conceptualize research into making in contexts of collapse (institutional, infrastructural) and sustainability
+- relationship between collapse and making: strategies of resilience and bricolage and making do with what is at hand are useful strategies as we think about possible futures
+	- committments about the future, imagining how the future will play out
+- smoothing curve of collapse of no resources/war to come to terms of future where we live with diminished resources
+- can we imagine sustainable, longterm practices?
+	- bugout mentality (leave when you can) vs. bunker mentality (stay!)
+	- contexts independent vs. dependent making
+	- general principles of making vs. specific instances
+- framework for resilient futures through making
+	- four corners: narratives, challenges, materialities, and practices
+	- should be able to hold in all research locations that are collaborating
+	- asking what there narratives of their future, what are tools/techniques, environmental pressures, what are things that are difficult, problems being solved, materialities underlying this (access, raw materials, tech infrastructure, supply and distribution)
+
+- so what are we gonna make?
+	- doing context swaps between different communities--give underresourced communities all these resources and tell privileged community that they can't spend any money
+	- what arguments made: when talking about sustainability, it's about future, but pushback from public is that people are uncomfortable relinquishing comfort, in future with less things and convenience
+	- can we use context switches to make an argument for preserving life in a context of scarcity and not having these resources?
+	- bells and whistles of maker culture need not require sacrifice or excess of resources for quality of life
+- what would be happening in context switch is an environment switch ($4 solution to billion-dollar problem and vice versa)
+	- in North America, maybe those problems would immediately be given a million dollars
+	- scarcity presents opportunity in this case; in condition of scarcity, you are a maker or you don't survive
+
+- Bart Q: a lot hinging on growth curve; what's the boundary there?
+	- A: collapse and informatics community has data to show that the curve would lead to destruction
+	- we either find our way to smooth transition or we don't survive
+	- <b>treat scarcity as a resource for design rather than as a restriction on development</b>
+	- scarcity is a predictor of making
+- Lynn: ideally, making and co-creating instead of observing people and writing reports on them
+	- what strategies emerge from watching these actual practices?
+
+- stretch the idea of scarcity, putting pressure on it: making for survival vs. making musical instruments
 
 
+## Diversity, Inclusion, Tackling Big Problems group
+- talked about how space itself impacts inclusion
+- different kinds of spaces you can go in, what's a neutral space, unsafe space, disappearing public space
+- potential to collaborate with unusual allies
+- how to get people to go to a space?
+- connecting to issues such as climate change, poverty, water scarcity--notions of the "glocal"
+- accessibility of language; questions of tone and jargon
+
+- Bart: Is the kitchen a maker space? What are the outer limits of maker spaces?
+- Karen T: does making make the space? How do we take maker attitudes into different spaces, maker-based history learning?
+- is the kitchen not a maker space bc it's for women?
+
+- <b>LF</b>: in relation to group 1, what's the possible future direction that this group is moving towards? And of course I do not mean this in a determinist way
+- Jess: sharing knowledge, making spaces more accessible is future-looking
+	- adding possibility of child care to maker spaces, what doesn't work in the past--these are questions of the future
+	- connecting maker spaces through shared knowledge and experiences
+
+- Bart: it's the distinction I'm after; this isn't about maker culture for sociolology, it's about making being subsumed under everyday practices
+	- also what is distinction of production vs. consumption in a consumer society? And what is resistance to this?
+	- Bart's kitchen idea is the difference between the public vs. private? Is there such thing as a private maker space if maker spaces are about moving stuff out into the public?
+
+- Jess: their discussion was a lot about cultures and practices instead of space
 
 
+## Global Circulation & Infrastructure Group
+- What is our method? What is the object and how do we assert what is makery?
+	- partly what we're talking about is discursive.
+- but this can't be just about discourse; has to be about what we're gonna make, how we're going to make it
+- one attempt: speculative design/design fiction, a public institution for making if making didn't belong in the kitchen, museum, library--what would the public institution of making look like?
+	- it's a class utopian experiment from which we can learn
+- what is our research problem? We all agree that sustainability is a problem, so that's not a research problem
+- is there a new kind of maker subject, especially in relation to classrooms?
+- <b>POSSIBLE FUTURES/DESIGN FICTION</b>
+
+- Darren: what we still need is a framework that allows us to have that discussion. What is the stakes for person X to claim whether or not something is a maker space?
+	- HOW TO DEVELOP DESCRIPTIVE METHOD OF ASSESSING THESE THINGS?
+- Bart: this is a heuristic that enables conversation
+	- would like to look at practices instead
+	- once active analytical will is picked up, can be developed and moulded
+
+- Darren: sharing is complex when it comes to labs, but labs are about deciding which parts are shared with public and which things you decide to hide
 
