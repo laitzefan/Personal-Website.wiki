@@ -61,64 +61,39 @@
 - co-applicant pool has to match built narrative
 	- today, will be working through exercises to generate thematics
 
+# Conversation
 - Darren Wershler: things will shift over the course of a 5-year project, but a good opportunity to circulate for self and students
 	- bring students to classes, give papers, take residencies--and students bring ideas with them
 - Bart: added point that it depends on grant culture you're used to; the narrative of a PG is broader and more abstract
 	- the things we start with may not be what we end with
 
-
 - Lynn Hughes Q: will there be opportunity to structure between inside and outside through series of Faires (not Maker Faire brand, but our brand), where we try to make something that is a proposition of mixed other thing
-- Bart A: has worked well for Concordia to have a maker faire
-- Tomas D.: opportunity to have a cohesive maker movement that isn't branded
-- 
+- Bart A: has worked well for Concordia to have a Maker Faire
+- Tomas D: opportunity to have a cohesive maker movement that isn't branded and isn't about perfection
+- Bart: originally had MIT Press as a partner interested in publishing experimental texts
+- Lynn: facilitate maker conversation outside us, so if we have an event, that we also produce conversation across those people that feeds back to us (the outside version of what we're talking about amongst ourselves)
+- Garnet Hertz: Ottawa organizes Maker Faires; maybe MF licensing is/is not loose
 
+- Bart: needs to be about: "There's a phenomenon, why does it matter? And it's not about money."
 
+- Josh Tanenbaum: can we do maker culture without traps of STEM culture, 3D printing, making as a mode of thought, without playing into technoutopian and technocratic dream of building our ways out of our current problems
+- Darren: PGs are almost inward-looking, but always thoroughly professional
+	- if this thing had a public face (using venues that are available to us, to public, like bus shelters, churches, lobbies, etc.) to build community work, that would be a notable difference
+	- very easy to say we're not going to do the flashy stuff, but should not retreat from material practices as they are in the world
+	- where's the sweet spot between not going the route of Arduinos and kits, and retreating into fan zines?
+- Josh: moving away from fetishization; can we take maker conceptualization and move it around different objects?
+- Bart: first time around, tried to discuss social economy, but it doesn't work; legitimacy rests on having an economist or business school as part of the grant
+	- epistemologically, it's a different territory; have to make case clear or else it sounds like we're talking about nothing
 
+- Sylvia: alternative maker cultures is to think about global supply chain networks
+	- network of students traveling across, then becomes more do-able as circulation
+- Bart: keep thinking in this way, of anchor project in which everyone can have their own thing
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- Tomas: can we propose detaching making from objects themselves?
+	- maker culture has to do with industry/innovation esp. in Latin American countries; products always created somewhere else, so trying to push making in smaller- and medium-sized companies
+	- so maker culture task-centered and resource-centered, not user-centered (users come later in design)
+- Bart: at the end of the day, will be about case studies of each little group--but within larger narrative, again
+	- can we take Tomas'/others' articulation of this and weave it into larger narrative
 
 
 
