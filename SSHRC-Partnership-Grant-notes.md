@@ -96,4 +96,37 @@
 	- can we take Tomas'/others' articulation of this and weave it into larger narrative
 
 
+<hr />
+
+
+# Brainstorming Activity & Group Discussion
+- for brainstorming activity, Darren asks about common methodology among social sciences, media archaeology, design, and education
+	- different arguments around a single object?
+- design is an underpinning thing
+- have tons of contributions in education in particular
+- Bart is paying attention to the elements on the lines
+- is there anything surprising?
+	- Ann-Louise Davidson mentions that none of her education students ended up never attending the maker events, though they were very enthusiastic and collaborative with her
+	- not a place for kids in their opinion; need to allow them to think they can be successful in STEAM
+	- question of how to make them feel welcome
+	- Tomas: education is not just for kids; elders, technophobics, etc.
+		- there is something in industry in making about diversity, empowerment, labour
+		- makers are not just for fun, but also deal with economic development
+- link between education and design: how can exciting things happen in programs where there isn't great policy?
+- possibility for emergence/surprise as impactful for society, esp relative to uncertain/unknown AI paradigms
+	- rethinking data
+- sustainability: China in relation to makers, Lynn has been worrying about orders of circuit boards from China
+- Lai-Tze on behalf of Marcel O'Gorman and CML: failure as not being appropriated from Beckett as failing better
+	- non-causal but trial-and-error process
+	- Marcel's term for this in practice is "crapentry"
+- description of things as movements; what is the friction where making meets institution--there is no ministry of making; also speaks to cultural policy where policy meets institution that become sites of tension
+- we also don't like the word failure though ... bc we all have to fail--but not good in education or in grant language
+	- there isn't really any room for "spontaneity" or "risk"
+- someone notes the gendering of failure: girls saying they are failing bc they are stupid, boys saying the object is failing bc it's stupid
+
+
+- first step was open brainstorming and representation
+- second step is justification and breaking up into 5 specific groups (design, media archaeology, social sciences, education + intersection)
+- Ann-Louise: which are these things are specific to maker culture as a study?
+
 
