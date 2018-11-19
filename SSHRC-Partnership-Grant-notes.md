@@ -1,11 +1,12 @@
 # Concordia University, November 19, 2018
 
 # Background
+- <i>Bart Simon leads conversation</i>
 - applied for this three years ago, partnerships between academic groups, but also community and industry
 - top ask is 2.5 million over 5-7 years
 - first step was the Maker Faire conference grant
 
-- <b>letter of intent is due February 15</b>
+- <u>letter of intent is due February 15</u>
 	- will be told in June whether or not we're successful for next stage
 	- early September to re-meet and write again, for final application in October
 
@@ -16,7 +17,7 @@
 - to get this grant, need 35% of 2.5 million in matching ($875k over 2-5 years) in cash or in-kind contributions
 	- have started to leverage research centres and infrastructure capacity (already funded in-kind or with funding by universities and labs)
 	- so inviting people with labs, and also bc don't want to use grants to meet at conferences all the time
-	- <b>interested in student mobility</b>, moving students through network--which is easier when there are set places to go
+	- <u>interested in student mobility</u>, moving students through network--which is easier when there are set places to go
 		- easier to raise money for student mobility in Canada than other places
 		- but students are generally not well-funded; so we do at least give them richer experiences
 	- geographical hubs; looking for partners that have critical mass in a location
@@ -25,7 +26,7 @@
 - to build the matching, have to think about institutions ($250-300k of the $800k)
 	- there are also non-academic partners, where contributions aren't about money, but in-kind (like hosting students to do fieldwork)
 - anything that isn't government money already is matching (so can't contribute CRC or SSHRC funds; but postdocs count)
-	- <b>LF idea: MITACS POSTDOCS AT CML</b>
+	- <u>LF idea: MITACS POSTDOCS AT CML</u>
 - we can use each other's grants to leverage the fund, but need to coordinate this
 	- don't have to make matching in first year, but by year three ($875k pledged)
 - EU and CAD money typically stay where they are; but EU grants will accept CAD grants as input and vice versa
@@ -60,10 +61,55 @@
 - co-applicant pool has to match built narrative
 	- today, will be working through exercises to generate thematics
 
-- Darren: things will shift over the course of a 5-year project, but a good opportunity to circulate for self and students
+- Darren Wershler: things will shift over the course of a 5-year project, but a good opportunity to circulate for self and students
 	- bring students to classes, give papers, take residencies--and students bring ideas with them
 - Bart: added point that it depends on grant culture you're used to; the narrative of a PG is broader and more abstract
 	- the things we start with may not be what we end with
+
+
+- Lynn Hughes Q: will there be opportunity to structure between inside and outside through series of Faires (not Maker Faire brand, but our brand), where we try to make something that is a proposition of mixed other thing
+- Bart A: has worked well for Concordia to have a maker faire
+- Tomas D.: opportunity to have a cohesive maker movement that isn't branded
+- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
