@@ -96,7 +96,13 @@
 	- can we take Tomas'/others' articulation of this and weave it into larger narrative
 
 
+### Note: the partnership meeting is over and the rest of the day was open to conference participants, so not all of it goes towards forming the partnership grant application.
+
+
+
 <hr />
+<hr />
+
 
 
 # Brainstorming Activity & Group Discussion
@@ -127,7 +133,111 @@
 # Smaller Groups
 - <i>I joined Media Archaeology</i>
 - first step was open brainstorming and representation
-- second step is justification and breaking up into 5 specific groups (design, media archaeology, social sciences, education + intersection)
+- second step is justification and breaking up into 4 specific groups (design, media archaeology, social sciences, education)
+	- will break off again after lunch into intersections
 - Ann-Louise: which are these things are specific to maker culture as a study?
+- what should maker cultures exist? What elements are sticky to that, and what are so ubiqitous as to not adhere to that?
+
+
+<hr />
+
+
+# Global Circulation & Infrastructure Group
+- off-shoot of Media Archaeology group
+- Daniel Miller is an anthropologist of material culture (worked on blue jeans for a grant where he studied the global circulation of jeans, political and cultural economies of jeans)
+	- had students all over the world feeding this project on jeans
+	- Bart calls this project "big anthropology," as these circuits are so large, they're too big for one person to follow
+- in a maker culture class, Bart would pick an object and follow the lines it took to get to this place/time and tell this story
+- Sylvia on collapse: thinking about phenomena of collapse, breakdowns, moments of friction
+	- Jasmine: while dealing with Syrian refugees, had a space in Sweden that became a social network and new family for refugees
+	- also things in space for making, using Skype to call people--this is a kind of crisis that maker culture can speak to
+	- maker spaces as new ways of mediating
+- follow the object thesis, looking at interfaces, Shenzhen's borders (economic or nation-states borders)
+	- people, objects, etc.
+	- <b>LF</b>: but this is where collaboration works--thinking about mobility, access, expertise, etc.
+- maker spaces as moments in network of global production and circulation
+- Shenzhen on producing circuit boards; global network of expertise allows these circulations to continue
+	- national regulatory environment has been changing this
+	- ex. Trump and China's altered trade deals that make prices go up and circulation difficult because of tarrifs
+	- these kinds of systems (of circulation) are fascinating
+	- difference between everyday practice and regulated, professional practice
+
+- global circulation problem: how to develop this without economic determinism?
+	- can we tackle issues of scale without political economy?
+- looking at practices, objects, and humans in circulation
+	- <b>LF</b>: humans and human practices in relation to objects?
+	- Darren: thinking about it in terms of technique, which is also circulated; can think about chains of operation that are hardened in discussion or circulation
+- what circulates?: money, objects, disease, ideology
+- Bart: so then why should we be priviledging maker spaces?
+	- and his term is maker cultures; why are maker spaces the privileged spaces of maker spaces?
+- LF: distinction between maker culture as a brand vs. critical making
+- DIY vs. maker culture? Bart: not necessarily different, no such field really
+	- there's no such thing as journal of maker culture--and do we even need one?
+	- Darren: these are just alternative ways of telling the story; critical making is also a brand, also something with investments
+		- how do we even talk about it? How do we <i>want</i> to talk about it?
+		- <b>LF</b>: it's discourse in application; applied discourse
+- are applied media theory or critical making too academic??
+- we need a configuration of people and things with a productive 
+- deconstruct the absolute locality of maker practices; it's not just you and your maker kit
+
+- Bart: what will the designer do? What would Garnet do, for instance, in terms of circulation?
+	- questions of circulation and scale matter to the classroom
+- <b>LF</b>: my own approach has been to make students smarter than "smart"--training in a way that answers calls for a job, but also addressing that their jobs will become obsolete through AI and machine learning
+- Bart: how can you have 21st C skills argument without humanities raining on the parade?
+	- typically the humanities' job to say cost of 21st C skills is "... yeah"
+	- education people are fighting their own battle against the formal education system
+	- and then the humanities
+	- somewhere in there is the production of <u>the reflexive maker</u>
+- each tale becomes more nuanced; so education people would become more nuanced in their training
+
+- someone notes that this is a natural fit for libraries
+	- Bart notes that the institution rebels as much as schools do, as institution of librarians is not built for maker cultures
+- how about speculative design?? Propose a new breed of public institution: not library, school, museum, etc.
+	- <b>LF</b>: I think this is too ambitious for a grant proposal, but maybe as a final outcome for ourselves (not to be shared with grant)
+	- what does it mean to have public institutions?
+	- others would argue that institutionalizing, structuring would be bad, and we should just have a million types that do it themselves
+- <b>LF</b>: I note Jentery Sayer's SLSA 2018 talk on his course on "Paper Computers," as maker culture without computers--it's more about prototyping from archived patents
+	- a kind of speculative design
+
+- Bart: maker culture isn't capitalism run rampant, or else it would be more populat
+	- maker + culture seems paradoxical, that's why it's interesting to Bart
+	- messing and modding with tools give people the chance to not buy your stuff
+	- sown the seeds of its own destruction: people realize make media-branded stuff is not any different or better than make media-branded stuff
+- Darren: part of the project will be about writing that history, discursive and institutional history
+	- transmedia, as example, comes out of fan culture, but it's a business model about extracting free labour from your audience
+	- someone has to sit down and talk about that contradiction
+- Bart: not convinced about the dying of maker space, even if they keep changing names
+- Jasmine: but there will be a shift of monetary distribution, so how would that be sustainable?
+	- Bart: how to turn that into our research question? Vast amount of literature is about making in the classroom, and after that it's sort of sociological (not full blown ethnography) about maker spaces
+	- standard narrative: cool space full of possibility and utopia
+- Darren: what makes the word "maker" work is that people will fight about what it means
+- Jasmine: and also a problem of collaboration, also involves collaboration as a merging of skills
+- "Why we make?" Will end up with essentialist question--one answer is "because we are human"
+
+## Research Questions
+- How do we talk about it? How do we want to talk about it?
+- How about speculative design?
+- What is our blue jeans?
+- Shift in monetary distribution and changes to maker culture and sustainability--what is the research question?
+- How do we make maker cultures sustainable? We make them into public institutions?
+- How do you document the community? There is no model
+	- but we can learn from other models of documentation
+	- without writing about talking about making
+- How do we identify a maker space? (Darren and Lab Book) Should be supple enough to include kitchens, libraries, etc.
+	- one way to test is design speculation approach. What would this thing look like?
+	- how do we develop a method for talking about making spaces? Making maker spaces?
+- Maybe the smart city model?
+	- one of weaknesses of the grant originally was that there was no social problem addressed
+	- health- and enviro-hackathons have been made
+		- health makers and environmental makers are a distinct culture
+	- but arguing for where makers matter most becomes a huge rush of tons of approaches (looks chaotic)
+	- new approach is looking at maker culture as the object, not smart cities
+
+- consider Deborah Chachra's <i>Why I'm Not a Maker</i> and then its <i>Beyond Making</i> as well as Jack Halberstam's notion of unmaking in a state of crisis
+
+
+
+
+
 
 
