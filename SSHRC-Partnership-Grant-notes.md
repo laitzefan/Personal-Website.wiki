@@ -5,8 +5,8 @@
 - top ask is 2.5 million over 5-7 years
 - first step was the Maker Faire conference grant
 
-<b>- letter of intent is due February 15</b>
-	- June will be told whether or not we're successful
+- <b>letter of intent is due February 15</b>
+	- will be told in June whether or not we're successful for next stage
 	- early September to re-meet and write again, for final application in October
 
 # Some Early Objectives
@@ -54,9 +54,23 @@
 	- in the past, have won these grants bc we've successfully pitched an intermediate space, meaningful conversation
 	- whole point of Concordia maker faire was to connect with community
 
-
 - normally expected that PIs will have other grants; not enough money here to sustain a regular research program
 	- so it's about how the money motivates the partnership
+	- there must be a coherent narrative; won't work if it's lots of micro projects
+- co-applicant pool has to match built narrative
+	- today, will be working through exercises to generate thematics
+
+- Darren: things will shift over the course of a 5-year project, but a good opportunity to circulate for self and students
+	- bring students to classes, give papers, take residencies--and students bring ideas with them
+- Bart: added point that it depends on grant culture you're used to; the narrative of a PG is broader and more abstract
+	- the things we start with may not be what we end with
+
+
+
+
+
+
+
 
 
 
