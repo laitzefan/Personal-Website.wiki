@@ -540,7 +540,7 @@ Looking at 4 sections:
 	- this is something that might be meant by unbuilding
 - transgender as architectural problem when we have to ask about building an extra bathroom, etc.
 	- if the problem is that men are attacking women, why are we talking about trans women attacking women?
-	- why don't we deal with problem of me attacking women? <i>*applause ensues*</i>
+	- why don't we deal with problem of men attacking women? <i>*applause ensues*</i>
 - refers to Ayn Rand's <i>The Fountainhead</i> as a model of a few good men actually being better than other people	
 	- this system scripts a lot of our relations
 - refers to Louise Bourgeois's "Femme Maison," 1946 - 1947
