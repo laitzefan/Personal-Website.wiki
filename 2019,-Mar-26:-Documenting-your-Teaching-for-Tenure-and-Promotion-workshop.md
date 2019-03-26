@@ -47,6 +47,7 @@ Assessment of Teaching:
 	- brief summary of details on individual courses taught
 	- favourable statistics through ... see photo:
 <img src="https://user-images.githubusercontent.com/23364064/55016932-1d960280-4fc6-11e9-9bc8-dcc604057e06.jpg" width=500px height=350px>
+	
 	- to demonstrate he was consistently good; above department overall average
 
 - (1/2 page):
