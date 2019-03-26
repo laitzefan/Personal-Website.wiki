@@ -46,7 +46,7 @@ Assessment of Teaching:
 - teaching experience (1/5 page)
 	- brief summary of details on individual courses taught
 	- favourable statistics through ... see photo:
-<img src="https://user-images.githubusercontent.com/23364064/55016737-bb3d0200-4fc5-11e9-919b-f5717014a745.jpg" width=500px height=350px data-rotate="90">
+<img src="https://user-images.githubusercontent.com/23364064/55016932-1d960280-4fc6-11e9-9bc8-dcc604057e06.jpg" width=500px height=350px>
 	- to demonstrate he was consistently good; above department overall average
 
 - (1/2 page):
