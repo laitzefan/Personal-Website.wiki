@@ -1,6 +1,7 @@
 # Documenting your Teaching for Tenure and Promotion
 
 ## INTRO
+
 Assessment of Teaching:
 - teaching competence and effectiveness
 - classroom performance (peer evaluation, dossier as self-study, student perceptions through surveys)
@@ -100,7 +101,43 @@ Assessment of Teaching:
 
 
 # KATIE LAST NAME?
+
 - in her field, 3-page limit for research, teaching, and service
+- specify for courses: required/elective course
+- her dept has peer-review evaluations, but didn't get to choose who did it (senior faculty)
+- open with your approach to teaching; who you are, what matters most, what's your passion, what is your objective
+	- is it working community, high-level conceptual design, etc.
+
+- be mindful there will be unfamiliar readers: provost, external readers, etc.
+
+- include any profiling in the press, through university, etc.
+- if evaluation scores got better, that's something <i>good</i> to highlight
+	- do compare with departmental leverages if you can
+	- size of courses, any new courses you've developed
+
+- explain any gaps: if you had a tenure, pre-tenure sabbatical, any kind of leave
+	- also include this in your CV
+
+- demonstrating continual development (important to UW)
+	- take advantage of professional development workshops; list yourself as a continual participant
+
+- are there any initiatives that you've championed in the dept?
+	- how many students you've completed
+	- maybe an example of your success or innovation; for Katie, 4th year capstone project that she developed (project-based consulting-style course)
+
+- in research statement, you're trying to communicate that you're a world-class scholar, but:
+- in teaching statement, you want to see that you're training world-class scholars as well
+
+- when considering your reviewers, think about who you respect (have these people been posting on social media), does this align with your philosophy?
+
+
+
+
+<hr />
+
+
+
+## TREVOR HOLMES
+
+- a really thick dossier isn't great
 - 
-
-
