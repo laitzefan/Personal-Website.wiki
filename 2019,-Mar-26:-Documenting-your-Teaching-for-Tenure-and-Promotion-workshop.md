@@ -45,10 +45,9 @@ Assessment of Teaching:
 
 - teaching experience (1/5 page)
 	- brief summary of details on individual courses taught
-	- favourable statistics through ... see photo:
+	- favourable statistics to demonstrate he was consistently good; above department overall average
 <img src="https://user-images.githubusercontent.com/23364064/55016932-1d960280-4fc6-11e9-9bc8-dcc604057e06.jpg" width=500px height=350px>
 	
-	- to demonstrate he was consistently good; above department overall average
 
 - (1/2 page):
 	- brief summary of teaching style/approach/strategy
@@ -68,7 +67,7 @@ Assessment of Teaching:
 	- outstanding thesis award
 	- employment following graduation
 
-- candidate's reserach statement: section on "Future research" that emphasizes roles of students (0.5 page)
+- candidate's research statement: section on "Future research" that emphasizes roles of students (0.5 page)
 	- highlighting students' contributions in his own publications
 
 
