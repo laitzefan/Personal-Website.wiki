@@ -152,16 +152,16 @@ Assessment of Teaching:
 
 # Q & A
 
-Q: letters of support from students? Did you actively accumulate?
-A Brian: sometimes asked, sometimes they offered after he supported them in some way
+- Q: letters of support from students? Did you actively accumulate?
+- A Brian: sometimes asked, sometimes they offered after he supported them in some way
 
-Q Katie: guest lectures, professional teaching, etc. but there's no evaluation; how to incorporate that kind of teaching?
-A: can do this while making a tie back into the classroom
+- Q: guest lectures, professional teaching, etc. but there's no evaluation; how to incorporate that kind of teaching?
+- A Katie: can do this while making a tie back into the classroom
 
-[Laurie, who works in tenure & promotion for UW]: give reasons why students might not be viewed as favourably: maybe you're teaching a core math course wherein people aren't as enthusiastic
+- [Laurie, who works in tenure & promotion for UW]: give reasons why students might not be viewed as favourably: maybe you're teaching a core math course wherein people aren't as enthusiastic
 	- so you can mention your strategies moving forward for teaching huge classes or core courses, etc.
 
-Q: can you list accomplishments at a prior university
-A: your whole career will be taken into consideration; previous experience makes you who you are now--and this is something to emphasize in your teaching statement/philosophy, how it's informed your practice here
+- Q: can you list accomplishments at a prior university
+- A: your whole career will be taken into consideration; previous experience makes you who you are now--and this is something to emphasize in your teaching statement/philosophy, how it's informed your practice here
 	- typically, you can say what you've done at UW
 
