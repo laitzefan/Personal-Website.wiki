@@ -140,4 +140,28 @@ Assessment of Teaching:
 ## TREVOR HOLMES
 
 - a really thick dossier isn't great
-- 
+- offer narrative examples: tried offering all notes (students didn't come), no notes (students angry), and found that partial notes worked best
+	- and saw that "clarity of explainations" score made up
+	- cited scholarly literature on the value of partial notes
+
+
+
+<hr />
+
+
+
+# Q & A
+
+Q: letters of support from students? Did you actively accumulate?
+A Brian: sometimes asked, sometimes they offered after he supported them in some way
+
+Q Katie: guest lectures, professional teaching, etc. but there's no evaluation; how to incorporate that kind of teaching?
+A: can do this while making a tie back into the classroom
+
+[Laurie, who works in tenure & promotion for UW]: give reasons why students might not be viewed as favourably: maybe you're teaching a core math course wherein people aren't as enthusiastic
+	- so you can mention your strategies moving forward for teaching huge classes or core courses, etc.
+
+Q: can you list accomplishments at a prior university
+A: your whole career will be taken into consideration; previous experience makes you who you are now--and this is something to emphasize in your teaching statement/philosophy, how it's informed your practice here
+	- typically, you can say what you've done at UW
+
