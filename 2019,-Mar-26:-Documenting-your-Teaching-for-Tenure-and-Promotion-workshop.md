@@ -1,11 +1,10 @@
 # Documenting your Teaching for Tenure and Promotion
 
 ## INTRO
-
 Assessment of Teaching:
-	- teaching competence and effectiveness
-	- classroom performance (peer evaluation, dossier as self-study, student perceptions through surveys)
-	- breadth of teaching (beyond classroom, clinical supervisions, grad student meetings)
+- teaching competence and effectiveness
+- classroom performance (peer evaluation, dossier as self-study, student perceptions through surveys)
+- breadth of teaching (beyond classroom, clinical supervisions, grad student meetings)
 
 
 <hr />
@@ -39,8 +38,8 @@ Assessment of Teaching:
 
 - teaching statement divided into 3 sections:
 	- overview: summary of major accomplishments
-	- # of courses taught (highlight core courses key to curriculum for students to graduate, and new courses)
-	- # of theses students completed
+	- number of courses taught (highlight core courses key to curriculum for students to graduate, and new courses)
+	- number of theses students completed
 	- awards
 
 - teaching experience (1/5 page)
