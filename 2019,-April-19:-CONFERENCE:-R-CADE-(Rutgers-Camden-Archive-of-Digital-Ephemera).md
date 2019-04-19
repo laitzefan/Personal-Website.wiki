@@ -185,4 +185,4 @@
 	- prescriptive logic of kits make them comparable to heterotopias; also compares to Foucault's prescribed knowledge
 - describes assembly and maintenance as flexible opportunities instead of how-to instructions
 - compares heterotopic aspects of trash cinema, extended to queer trash cinema
-
+- negotiates "making queer devices or making straight trash"
