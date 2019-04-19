@@ -29,6 +29,34 @@
 
 - <b>Amelia</b>: what is the status of a broken printer and why should we care?
 	- focuses on libraries (bc that's where most of the broken ones are)
-- did site visits to makerspaces and asked them for their trash to see what failed
-	- allowed them to reverse engineer certain objects
+- did site visits to maker spaces and asked them for their trash to see what failed
 
+- <b>Daniel</b>: on standardizing trash
+- covers organizational systems for equipment bits and bobs (as in handy stores) for how the standards are actually built into the object
+	- and how is this different from 3D printing?
+	- Q; is the standard embodied inside the material or is somehow outside?
+		- filament has standard dimensions and doesn't necessarily work with other sizes and machines as another material like PVC would
+- for 3D trash that gets used for recycled projects, there is often no homogeneity
+	- in other spaces, such as hardware stores, trash looks different: it can be small scraps of wood
+- how about thinking of personalization instead of standardization?
+	- printing, remixing, sharing, combining, and re-purposing certain 3D trash
+
+<b>Casey</b>: <i>I ran out to take a phone call</i>
+
+
+
+
+<hr />
+
+
+
+
+
+# Trash, For Every Occasion
+## Steven R. Hammer, Greg Sieber, Patrick Williams, Jason Luther
+
+- waste from greeting cards: 6.5 billion purchased per year
+- as with many specific and individualized objects, these become very difficult to recycle or reuse
+- also considers the politics and "cost of music": music players (record players for the audio market and its accompanying vocabulary) that are now culturally obsolete
+	- finds a way to repurpose vinyl records and record player needles, pressing records back for other purposes
+	- demonstrates a hand-cranked grammophone
