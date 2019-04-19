@@ -72,7 +72,17 @@
 - explores the ritual of turning compost into gold by adding worms to his compost
 	- describes collaborating with the worms, transforming matter through sheer will
 
-- <b>Greg</b>:
+- <b>Steven</b>: what is noise, what is trash, what is dirt?
+	- background: interested in exploring the relations of sound over time and developing rituals of what sound is
+- describes ritualistic practices of cleaning and managing filth, including habit of covering furniture in plastic, etc.: "living spaces in which you don't live"
+- explores the ritual of turning compost into gold by adding worms to his compost
+	- describes collaborating with the worms, transforming matter through sheer will
+
+- <b>Greg</b>: working with plants, considering how they could offer biometric data that could be computationally processed to 
+	- makes one think about the plant's intrinsic states of being
+- offers a demonstration of the music that results from data taken every Sunday
+
+
 
 
 
