@@ -59,4 +59,21 @@
 - as with many specific and individualized objects, these become very difficult to recycle or reuse
 - also considers the politics and "cost of music": music players (record players for the audio market and its accompanying vocabulary) that are now culturally obsolete
 	- finds a way to repurpose vinyl records and record player needles, pressing records back for other purposes
-	- demonstrates a hand-cranked grammophone
+	- demonstrates a hand-cranked gramophone
+
+- <b>Patrick</b>: explores a newspaper digitization project to consider the effect of pollution in local newspapers (local to Philadelphia)
+	- specifically: "Delaware river" + pollution, trash, contamination, and garbage
+	- looks for cultural attitudes on this topic
+- considers combined digital and analogue archival of these papers in order to trace historical change through digital analytical methods
+
+- <b>Steven</b>: what is noise, what is trash, what is dirt?
+	- background: interested in exploring the relations of sound over time and developing rituals of what sound is
+- describes ritualistic practices of cleaning and managing filth, including habit of covering furniture in plastic, etc.: "living spaces in which you don't live"
+- explores the ritual of turning compost into gold by adding worms to his compost
+	- describes collaborating with the worms, transforming matter through sheer will
+
+- <b>Greg</b>:
+
+
+
+<hr />
