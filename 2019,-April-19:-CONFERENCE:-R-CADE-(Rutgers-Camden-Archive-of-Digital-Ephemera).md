@@ -171,4 +171,18 @@
 - autobiographical element of cell phones: material trace of a time in people's lives
 - an unintentional autobiographical project
 
+- <b>Meg</b>: compares archaeological analysis of ancient burying rituals to the burying ritual of the burial CAFKA project
+- mediates the resulting 3D trash from the coffins as well
+- example of building a wooden casket for burying a fish
+- overarching problem: responsibly recycling dead devices
+	- but the average citizen can't seem to part with their dead devices anyway
+- describes the process of giving eulogies for the cell phones as "bizarre"
+
+- <b>Jason</b>: describes the post-mortem of the CML as we moved from Gaukel to Communitech
+- took us weeks to downsize the lab
+- uses his own 3D printed game controller as an example as how to inquire into the environmental implications of making
+	- keeps the garbage as an anti-kit and critiques them for what they are trying to do with production
+	- prescriptive logic of kits make them comparable to heterotopias; also compares to Foucault's prescribed knowledge
+- describes assembly and maintenance as flexible opportunities instead of how-to instructions
+- compares heterotopic aspects of trash cinema, extended to queer trash cinema
 
