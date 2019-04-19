@@ -123,3 +123,27 @@
 	- the US outsourced to the Philippines, which has an entire industry focusing on international labour services: PEZA: Philippine Economic Zone Authority
 	- focusing on info tech in recent years, they are soliciting information labour, including call centres 
 	- given that call centres in North America have off hours (bc people are asleep), commercial content moderation in the Philippines is ideal to outsource so that work can be done 24/7
+
+
+
+
+
+
+<hr />
+
+
+
+
+
+# Trashgames Workshop
+## Stephanie Boluk and Patrick LeMieux
+
+- celebrating making games with whatever you have
+
+- hands-on workshop on Flickgame.org
+
+- can't take notes but will post my results
+
+- Boluk and LeMieux's accompanying document: <a href="http://patrick-lemieux.com/temp/Boluk_LeMieux-1001_Trashgames.pdf">http://patrick-lemieux.com/temp/Boluk_LeMieux-1001_Trashgames.pdf</a>
+
+
