@@ -146,4 +146,29 @@
 
 - Boluk and LeMieux's accompanying document: <a href="http://patrick-lemieux.com/temp/Boluk_LeMieux-1001_Trashgames.pdf">http://patrick-lemieux.com/temp/Boluk_LeMieux-1001_Trashgames.pdf</a>
 
+<u>My games (built within ten minutes ...)</u>
+- <a href="https://laitzefan.itch.io/rocky-scene">Scene from Rocky</a>
+- <a href="https://laitzefan.itch.io/starbucks-shame-game">Starbucks Shame Game</a>
+
+
+
+
+
+<hr />
+
+
+
+
+# Infrastructures and Rituals of Trash
+## Lai-Tze Fan, Phil Miletic, Jason Lajoie, and Meg Honsberger
+
+<i>I went first ...</i>
+
+- <b>Phil</b>: contextualizes throwing away object as ritual
+- describes the funeral process of cell phones in the CAFKA project
+- describes the lack of success because of people's lack of interest in giving up their phones, even when they were no longer used
+	- unexplained reasoning of keeping phones with unaccessible data or for which we don't have chargers
+- autobiographical element of cell phones: material trace of a time in people's lives
+- an unintentional autobiographical project
+
 
