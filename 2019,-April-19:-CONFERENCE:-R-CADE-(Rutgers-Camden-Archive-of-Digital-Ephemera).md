@@ -87,3 +87,39 @@
 
 
 <hr />
+
+
+
+
+
+# KEYNOTE: "Sarah T. Roberts - "Taking out the Digital Trash: Commercial Content Moderation and the Social Media Landscape"
+
+- considers content regulation and moderation
+- inquired in interdisciplinary fields about people in the periphery of social consequences of computing and digital life
+	- contextualizes this in relation to her background in places in Minnesota and Iowa
+	- came across a call for outsourcing to Iowa from a company called "Caleris"--rhetoric around outsourcing to a trusted group, within one's own nation, to white labourers
+		- slogan: "outsource to Iowa, not India"
+	- ad. articles describe it as "best combination of technology, people & locations"
+
+- what is commercial content moderation?
+	- she looked for terms of service, community guidelines, etc. for evidence of deletion
+	- Caleris wouldn't speak to her
+
+- ended up speaking to content moderation workers in Silicon Valley tech companies who were disillusioned by the nature of their work
+	- this kind of work is frequently outsourced
+	- <b>LF</b>: worth considering how these jobs are replaced by automated bots--and the problematic results
+
+- problematizes that the job sector to be in is the tech sector
+	- Q: what is the story of the downside that nobody told us about?
+	- thinking about the digitization of life and the human and infrastructural labour that must be in place to maintain that
+
+- re: manufacturing era of America: the information society arose out of the desire to get people out of the assembly factory, to get them out of physical labour
+	- and into the managerial work, the dissemination of information
+	- the rise of the technical and scientific class
+	- the idea was that it was going to give us more leisure time
+
+- world is re-organized into social economic zones--zones that are in a country but that are also extra-state because they don't feed back into state-level resources
+	- <b>for example, like Shenzhen and the Philippines</b>
+	- the US outsourced to the Philippines, which has an entire industry focusing on international labour services: PEZA: Philippine Economic Zone Authority
+	- focusing on info tech in recent years, they are soliciting information labour, including call centres 
+	- given that call centres in North America have off hours (bc people are asleep), commercial content moderation in the Philippines is ideal to outsource so that work can be done 24/7
