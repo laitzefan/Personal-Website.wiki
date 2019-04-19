@@ -13,5 +13,11 @@
 # PANEL: "The Printer is Broken: Investigating 3D Waste"
 ## Amelia Acker, Casey Boyle, Daniel Carter, Erin Riley
 
-- notes
+- Daniel: discusses the problem of failed 3D prints and what to do with the leftovers
+
+- Erin: discusses a digital fabrication space as a place for teachers to bring hands-on work to their curriculum
+	- what do youth learn from digital fabcrication?
+	- considers application in elementary schools that are working with 3D printers
+	- difficulty with broken machinery, lowered resources, infrastructural problem solving
+
 
