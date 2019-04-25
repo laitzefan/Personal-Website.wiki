@@ -1,4 +1,4 @@
-# Text/Sound/Performance
+# Text/Sound/Performance: Making in Canadian Space
 
 
 <hr />
