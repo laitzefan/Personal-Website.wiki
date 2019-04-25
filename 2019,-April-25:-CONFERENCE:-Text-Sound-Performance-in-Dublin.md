@@ -32,7 +32,8 @@
 
 
 
-# Masterclass with Derek Beaulieu: 
+# Masterclass with Derek Beaulieu: "Seeing is Reading: The Weight of Visual Text"
+
 - starts class with a manifesto: Bruce Mao's "An Incomplete Manifesto for Growth"
 	1. allow events to change you; you have to be willing to grow, which is something than something that happens to you bc you produce it, you live it
 	2. forget about "good"; good is a known quantity; growth is not necesarily good, but a series of unlit recesses; process is more important than outcome; joy is the engine of growth
@@ -69,7 +70,6 @@
 - also uses the example Gallimaufy: hand-printed bronze on diecut paper
 	- honeycomb texture of paper varies when pulled
 	- creates illusory effect when reading, being out of focus unless the reader re-positions
-
 
 
 
