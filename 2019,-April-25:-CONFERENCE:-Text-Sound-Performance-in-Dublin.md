@@ -6,7 +6,7 @@
 
 ## DAY 1: April 25
 
-# PANEL: Shares in Pataphysiccs are Up Side Down
+# PANEL: Shares in Pataphysics are Up Side Down
 
 ## Steve McCaffery, “Circumstantial Evidence: bp Nichol, Edward Dorn, Alfred Jarry and the Pataphysical origins of the North American Wild West Poem”
 
