@@ -1,1 +1,93 @@
 # Text/Sound/Performance
+
+
+<hr />
+<hr />
+
+## DAY 1: April 25
+
+# PANEL: Shares in Pataphysiccs are Up Side Down
+
+## Steve McCaffery, “Circumstantial Evidence: bp Nichol, Edward Dorn, Alfred Jarry and the Pataphysical origins of the North American Wild West Poem”
+
+- pataphysics as the law that governs particularities rather than regulars
+    - starts off with discussing Dorn's poem "Wild West"
+- Dorn’s poem influenced both Ondaatje and Nicol, who then both influenced pataphysics
+- Nichol’s notation based on a material poetics, with mediation of the surface
+- “There is no-tation”—something that is erasing itself even as I point to it
+
+- another influence on Nichol than Jarry: Domal’s work on atmospherics
+
+- the unworkable palindrome as "the patindrome"
+	- example: where Dick is short for Richard and kid's dick is shorter
+	- palindrome of dick and kid is phonetic only; acoustic surplus value occurs through its being made palindrome
+	- it is at the interface among eye, ear, and mouth to see pataphysical aspect
+
+
+
+
+<hr />
+
+
+
+
+
+# Masterclass with Derek Beaulieu: 
+- starts class with a manifesto: Bruce Mao's "An Incomplete Manifesto for Growth"
+	1. allow events to change you; you have to be willing to grow, which is something than something that happens to you bc you produce it, you live it
+	2. forget about "good"; good is a known quantity; growth is not necesarily good, but a series of unlit recesses; process is more important than outcome; joy is the engine of growth
+	3. allow yourself the fun of failure
+	4. capture accidents
+	5. studio is a place of study
+	6. allow yourself to drift aimlessly
+	7. harvest ideas, edit applications; applications benefit from critical rigor
+	8. keep moving; market has a tendency to define success; resist it
+	9. don't be cool; cool is conservative fear dressed in black
+	10. collaborate
+	11. [] allow space for ideas you haven't had yet and the ideas of others
+	12. work the metaphor for every object and what it could stand for
+	13. today is the child of yesterday and the parent of tomorrow; what you do today creates your tomorrow
+	14. avoid software; the problem with software is that everyone has it
+	15. creativity is not device-dependent
+
+
+
+<hr />
+
+
+
+# PANEL: "Words that Dance"
+
+## Linda Carreiro, “Choreogrammatics: words that move us”
+- hand-pulled paper made out of existing pieces, including Derrida's _Writing and Difference_
+- choreographics as a theory of meaning-making about how words can open up and destabilize in conjunction with the participant's movement
+	- shakes prescribed meanings of words, allowing for more diverse interpretations
+- the piece _Relay_ suspends scroll over the ceiling, handing over to the floor
+	- a relay race of words emerge, as words can be read like a score
+	- necessitates reader's movement in order to be read
+	- rhythm is therefore also changed in relation to reading interventions; most people adopted "calm, rhythmic stride"
+- also uses the example Gallimaufy: hand-printed bronze on diecut paper
+	- honeycomb texture of paper varies when pulled
+	- creates illusory effect when reading, being out of focus unless the reader re-positions
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
