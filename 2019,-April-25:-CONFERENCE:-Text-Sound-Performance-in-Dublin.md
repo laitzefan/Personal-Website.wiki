@@ -67,10 +67,25 @@
 	- a relay race of words emerge, as words can be read like a score
 	- necessitates reader's movement in order to be read
 	- rhythm is therefore also changed in relation to reading interventions; most people adopted "calm, rhythmic stride"
-- also uses the example Gallimaufy: hand-printed bronze on diecut paper
+- also uses the example _Gallimaufy_: hand-printed bronze on diecut paper
 	- honeycomb texture of paper varies when pulled
 	- creates illusory effect when reading, being out of focus unless the reader re-positions
+- Carreiro's text _foggy grey cloud of words_ -- monologue is hand-printed on cotton paper and then torn into strip
+	- constituents of reading rather than binding the text to some pre-authoritative structure of reading/meaning
 
+
+## DOUBLE PAPER: "Sound and Movement from the Archives: Spanish Dance and Canadian Poetics"
+
+### Emily Christina Murphy, “Settler Flamencas: Genealogies of Spanish Dance and English-Language Poetics”
+### Katherine McLeod, “Making Shadows with Recorded Sound: A Response to Gwendolyn MacEwen’s Audio Archives”
+
+- background: Barbara Beck ("Conchita Triana") as a student of Elisa Lopez, teacher of Spanish dance
+- Murphy attempted to return to approaching movement as a research and creative practice
+- McLeod looked at Gwendolyn MacEwan's audio archives on CBC Radio's _Anthology_ called "G.M. Introduces"
+	- fourth program investigates the duende dance (flamenco guitar)
+- collaboration is based on connection between Anglophone poetics and its cultural imagination of flamenco dance
+	- why do Anglo Canadians in particular look to Spain for cultural imagination?
+- Spanish monikers often used for Canadian dancers who practiced Spanish dance
 
 
 
