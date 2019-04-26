@@ -128,11 +128,50 @@
 	- this exploration denotes a "performance of possibility"
 - "needing the Otherness of Spanish"
 	- <b>LF</b>: potentially problematic understanding of other language in terms of the strange or the uncanny, especialy in relation to gender
+	- <b>LF</b>: this is especially on my mind following M. Burkett's integration of Judith Butler, as Butler's theory of violent language describes speaking on behalf of others
 
 
+## Stephen Cain, “Circular, Cyclic Avebury”: Marlatt, McCaffery & Nichol’s Notation of the Neolithic”
+- changed title: "Decolonizing the Canadian Long(ish) Travel Poem: Marlatt, Nichol & McCaffery"
+- will be examining the longish travel poem (1950s Canada until pomo turn in the late 1970s) 
+- more than travel, this genre repeats the theme that the new locale isn't attractive and is more useful for teaching the poet something about "himself"
+- offers a chronological list of examples of poems, choosing to hone in on connections among Marlatt, McCaffery, and Nichol
+	- <i>In England Now that Spring</i> (1979) and <i>How Hug a Stone</i> (1983)
+	- the former is a collaborative effort between McCaffery and Nichol--one of the first instances of a collab. travel poem in Canada
+	- Clint Burnham has read such a collaborative effort as being homosocial--a queer writing effort--especially against the hyperhetero context of writing at the time
+- describes McCaffery's erasure process of a Wordsworth poem
+	- in the meanwhile, has modernized the poem, now seeming more like a WCWilliams poem
+	- though to what degree does McCaffery's own British background and education obscure his reading of a Wordsworth poem and his long British tradition out of which it may be impossible to escape
+
+- vs. Daphne Marlatt's <i>How Hug a Stone</i> -- the only instance of a single woman writing a travel poem with a child, Kit
+	- very different experience due to the care of a consistenly sickly child
+	- poetic and spiritual experience interrupted by this presence
+- Marlatt avoids going to London for most the trip, but ends by going to London--contrasting the colonial mind, involving Kit, who always brings North American pop culture with him (compares English culture and tradition with Star Wars and Alien, always undercutting her experience)
+	- decolonial moment of rejecting the dark hole of England
 
 
+## Sean Braune, “Textus Nullius in the Decolonial Poetics of Jordan Abel”
+- changed title: "<i>Textus Nullius</i> in Decolonial and Appropriative Poetics"
+- started out as a paper with Fenn Stewart, with the other half (Fenn's half) about Liz Howard
 
+- explores Jordan Abel and Natalie Czech's decolonial practices by carving out colonial texts to resituate textuality
+- Abel mines source texts, especially ones related to observations and representations of Indigeneity
+	- decolonial appropriation
+- deterritorializes these texts, reterritorializing in new contexts that register language a different kind of material
+	- recognizes the violence in Europeans' entitlement to the land (<i>terra nullius</i>) where the land was inhabited by people who were not Christian, not "civilized"
+
+- ontology of the land: what there is, what exists in a landscape
+	- while not seeing people who are really there
+	- terra nullius treat the lands through a racist legal fiction to render territories legally "empty" and therefore open for colonial settlement and development (see Glen Sean Coulthard)
+- if Abel practices visual metaphor between text and land, then his word can be read as a textus nullius--uninhabited text, relying on its foundational connection to a counter, source text
+- describes terra nullius as itself already textus nullius, as it is land on which to be written by others
+- terra is land that is uncoded, that provides resources seen as raw materials
+	- vs. textus, which is clearly coded
+- settler colonial apparatus as itself raw materials that can be used to reformulate textual forms
+- Braune describes reading Abel as an act of mapping, in which text itself becomes similar to a land form
+
+- Natalie Czech's work also harvests text from seemingly low-brow capitalist texts, where a textual conscious arises through pop culture
+- carves out of an ecological text "Eclipse at Sunrise"
 
 
 
