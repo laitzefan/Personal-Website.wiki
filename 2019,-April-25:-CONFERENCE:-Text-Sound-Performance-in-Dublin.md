@@ -1,5 +1,6 @@
 # Text/Sound/Performance: Making in Canadian Space
 
+<b>LF</b> — side notes by Lai-Tze Fan
 
 <hr />
 <hr />
@@ -110,14 +111,23 @@
 ## Anne Quéma, “‘Fulgurations in my own tongue’: Soundscapes in O Resplandor”
 - discussion of a Romanian elegii by Paul Celan
 - politics of translation towards O Resplandor
-- demonstrates collaborative translation: Celan translated by Elisa Sampedrin, then a series of other interconnected translations -- "a mesh of words, an echo chamber of sounds"
+- demonstrates collaborative translation: Celan translated by Elisa Sampedrin, then a series of other interconnected translations -- "a mesh of words, an echo chamber of sounds," "of babbling and babbling"
 	- translation process that takes into account what words look and sound like
 	- shows difference between direct translations vs. sound-based translation
+- trans-alation as the time it takes for the ear, eye, and mouth to get used to another language
 
 
-
-
-
+## Matthew Burkett, “The Passaggio as Process/Site in Erin Moure’s Plurilingual Poetry”
+- examines Erin Moure's use of multiple languages in the same poem
+- passaggio is a problem zone for the singer where vocal quality isn't clearly articulated nor blended
+	- it connects while also differentiating
+	- a new technique to imitate one of the two voices in order to smoothly translate
+	- vocal quality becomes aware of its own discernable points
+- passaggio possesses spatial and corporeal marking in the chest and head
+- "portable transition" with potential that is not just limited to language, especially in the practice of Erin Moure
+	- this exploration denotes a "performance of possibility"
+- "needing the Otherness of Spanish"
+	- <b>LF</b>: potentially problematic understanding of other language in terms of the strange or the uncanny, especialy in relation to gender
 
 
 
