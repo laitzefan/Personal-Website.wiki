@@ -85,10 +85,34 @@
 	- fourth program investigates the duende dance (flamenco guitar)
 - collaboration is based on connection between Anglophone poetics and its cultural imagination of flamenco dance
 	- why do Anglo Canadians in particular look to Spain for cultural imagination?
+	
 - Spanish monikers often used for Canadian dancers who practiced Spanish dance
+- Murphy discusses Spanish-ization of dancers in connection with Orientalism and blackface--modern-era cultural and racial appropriation and stereotypes
+- MacEwan describe the talent of Spanish poet Federico García Lorca in relation to background and culture: "they are blood ... they are bone ..."
+	- the duende becomes the poetic voice recorded
+	- what complicates her reading is that MacEwan only looked at male poetics
+	
+- Q: is there room to investigate movement poetics even with settler bodies"?
 
 
 
+
+<hr />
+<hr />
+
+
+
+
+## DAY 1: April 25
+
+# PANEL: Sonic Masks
+
+## Anne Quéma, “‘Fulgurations in my own tongue’: Soundscapes in O Resplandor”
+- discussion of a Romanian elegii by Paul Celan
+- politics of translation towards O Resplandor
+- demonstrates collaborative translation: Celan translated by Elisa Sampedrin, then a series of other interconnected translations -- "a mesh of words, an echo chamber of sounds"
+	- translation process that takes into account what words look and sound like
+	- shows difference between direct translations vs. sound-based translation
 
 
 
