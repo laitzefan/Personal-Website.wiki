@@ -176,6 +176,29 @@
 
 
 
+<hr />
+
+
+
+
+# PANEL: Transcoding I
+
+- Michael F. Bergmann - "Theatre in TheatAR: Explorations of Augmented Reality in Theatrical Performance"
+- development of this work was based on design needs in theatre production
+- to showcase the design in relation to environment, scale models attempt to represent the performance venue
+- proposes an AR experience to better visualize the potential design and the space in which a work will be performed
+	- instead of re-designing a world through rendered sketches, why not incorporating images into an existing world?
+	- discusses similar approaches using VR as a design and communication tool, but points out high level of reality sickness associated with VR
+	- 11% of participants experienced reality sickness in an existing pilot
+	- AR is much more affordable and accessible--much more so than VR
+	- avoids level of abstraction that disengages VR users
+- you can see things in real scale in relation to existing objects in your surrounding
+- proposes using Unity to develop TheatAR, especially for existing AR software that can be customized
+- can also augment a theatre performance for the audience, allowing audience members to experience parallel storytelling arcs, offering more complex and varied narratives
+	- potentially addresses problem of linearity or contrasting views in live performance as well as storytelling
+	- calls this "simultaneous storytelling"
+	
+
 
 
 
