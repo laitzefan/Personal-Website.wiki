@@ -245,4 +245,14 @@
 # Brent Lee, “Thunder and Lightning: Relating Sonic and Visual Gestures in Multimedia Performance” 
 - interested in "performance, sound, text" more than text, sound, performance
 - plays video of an artist playing two different instruments: glockenspiel and crotales
+- discusses sonic and visual gestures as they are difficult to separate into individual strands
+- tam tam/video gesture as an attempt at synchresis--"the spontaneous and irrestible weld produced between a particular auditory phenomenon and visual phenomenon when they occur at the same time"
+	- Michel Chion
+- was originally an installation in Québec, allowing the audience to come up and strike the tam tam to make the video appear
+- discusses existing project "This is an important message for Julie Wade," based on found sounds: automated msgs through phone recordings that he saved over several years to track their changes
+	- discusses the colour and tone of the messages
 
+
+
+# Lai-Tze Fan, “Readwriting RERITES: Deformance as Writing Backwards”
+<i>It’s meeee.</i>
