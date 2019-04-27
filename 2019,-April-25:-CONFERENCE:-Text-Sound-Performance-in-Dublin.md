@@ -220,3 +220,29 @@
 - "there is no difference between the code of a book and the way it's made" (LF: need to double check; D&G quote)
 
 - all the work in the book is based on web-based projects over a period of 4 years, turned into live performance that came to the page
+	- talks us through process that she goes through as she's revising a performance script
+	- discusses varying grammars of English vs. Java Script
+	- what does a computer need to read; what are these varying ways of reading; how can a book give us a glimpse into some of that process?
+- JS includes a lot of instructions like stage instructions; prompts and actions that aren't intended to end up on the stage
+	- bc "print forces us to make decisions"
+	- <b>LF</b>: love this metaphor of Java and performance!
+- also describes the failure of translation from English-based code to poetic French translations--how to negotiate this in comparative literature and comparative media?
+
+
+# Mairéad Byrne, “Voice and Corpus in David Jhave Johnston’s Rerites (2019)”
+- Bryne discusses Jhave's project <i>Rerites</i>
+- describes the data-based analysis that she went through in order to understand what Jhave might be interested in for poetic themes
+	- "he likes months, days, seasons, and honours the times of the day"
+- as the final edited version is much shorter than the original corpus, Bryne argues: "With a 80% rejection rate, selection becomes poetics"
+- beautiful poetic performance in response to Jhave's work
+- "light" as the most frequent verb, but Bryne notes Jhave's preference for nouns over verbs (LF: I make a similar observation)
+	- "nearly half the time he encounters the word light, he takes it"
+- makes comparisons to existing poets, but also classic texts such as <i>Hamlet</i>
+	- use of "she" and "her" in both <i>ReRites</i> and <i>Hamlet</i> allows the two texts to be mapped together very well
+- plays a video of Jhave reading aloud: <i>Re</i>ading<i>Rites</i>
+
+
+# Brent Lee, “Thunder and Lightning: Relating Sonic and Visual Gestures in Multimedia Performance” 
+- interested in "performance, sound, text" more than text, sound, performance
+- plays video of an artist playing two different instruments: glockenspiel and crotales
+
