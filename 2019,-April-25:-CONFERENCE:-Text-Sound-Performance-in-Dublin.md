@@ -218,5 +218,5 @@
 	- translation as a major part of her compositional process
 	- book not as example of translation, but as a "snapshot of ongoing process of glitch, slippage, ellipsis"
 - "there is no difference between the code of a book and the way it's made" (LF: need to double check; D&G quote)
+
 - all the work in the book is based on web-based projects over a period of 4 years, turned into live performance that came to the page
-	- 
