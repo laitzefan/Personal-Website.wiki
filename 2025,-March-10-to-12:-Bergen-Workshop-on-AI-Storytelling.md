@@ -40,11 +40,17 @@
 - when you use the word "story," it's about intimacy, immediacy, interaction
 	- vs. when you use the word "narrative," which connotes any ideological bias
 
+![signal-2025-03-10-070545_003](https://github.com/user-attachments/assets/942d3caf-485e-44a2-9eec-3e0a5b1d8978)
+
+
 - "Men are like this; for example, my husband blablabla." This kind of circular storytelling also circulates a universal truth or moral stance
 	- is further amplified by social media
 	- what is the function of evaluation in storytelling? Hwo does that create experientiality?
 		- example: Donald Trump retelling the assassination attempt and likening his saving to being due to God
 	- evaluative part needs to be there, even a simple curse word in the right place
+
+![signal-2025-03-10-070545_008](https://github.com/user-attachments/assets/8b4201e9-c6ce-41df-9f5d-9ff0f75c0b4d)
+
 
 - storytelling economy undermines certain things: 
 	- complex, multilinear, non-human-scale phenomena are untellable -- LF: Morton on hyperobjects?
@@ -53,6 +59,8 @@
 
 ### Viral Exemplum: Afterlife of story of personal experience on social media (Makela et al 2021)
 
+![signal-2025-03-10-070545_004](https://github.com/user-attachments/assets/3de2ee81-2027-4f70-9489-2bc6066dd91b)
+
 - shareability - if Pekka were a drug user, it would thwart the story
 - replicability (you need it to be retellable from most perspectives, Pekka's school bullying narrative lacks social class relations to have to relate to)
 - scalability - individual kid goes to social welfare scale
@@ -60,13 +68,24 @@
 
 
 ### Takeaways
+
+![signal-2025-03-10-070545_005](https://github.com/user-attachments/assets/288447e1-ca6c-4693-85be-b153acc9422e)
+![signal-2025-03-10-070545_006](https://github.com/user-attachments/assets/4b4392b3-386d-4f57-9dd3-5207168f3b8c)
+
 - masterplots often take the form of clickbait, which encapsulates the whole story
 	- headline alone can contain a story; if you want to contain a story in a headline, you need to use a masterplot
 	- very economic, very communitatively rewarding
 - counternarratives create masternarrative through the act of countering
 
+![signal-2025-03-10-070545_007](https://github.com/user-attachments/assets/5f64e1d9-5201-4365-885c-2bf6fffde290)
+
+
 - Jimmie moment - complete polarization, only two types of Jimmie moments
 
+![signal-2025-03-10-070545_009](https://github.com/user-attachments/assets/aaa9d5a4-0575-438a-a747-b3f25e5e2669)
+![signal-2025-03-10-070545_010](https://github.com/user-attachments/assets/b305bb5c-3b6c-4606-a6f0-89c402173cd2)
+
+![signal-2025-03-10-070545_011](https://github.com/user-attachments/assets/4e130248-3866-408f-aeca-0652658d6933)
 
 
 ## Storytelling of Maria's presentation
