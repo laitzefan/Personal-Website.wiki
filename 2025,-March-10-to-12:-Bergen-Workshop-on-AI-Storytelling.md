@@ -105,27 +105,14 @@
 
 ## Nina Begus (UC Berkeley) - "Experimental narratives: A comparison of human crowdsourced storytelling and AI storytelling"
 
+- does experiment with two prompts designed for humans, not machines, based on Pygmalian myth:
+	- 1. human makes artificial human and falls in love with it.
+	- 2. human makes artificial human and another human falls in love with it.
 
+- acknowledges generic nature of these prompts
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- Cloze method: give model a passage and mask some parts; if the model can fill it in, it was trained on that passage and may have memorized it
+	- Google: "What is Cloze Procedure? Cloze procedure is a technique in which words are deleted from a passage according to a word-count formula or various other criteria. The passage is presented to students, who insert words as they read to complete and construct meaning from the text."
+	- <a href="https://en.wikipedia.org/wiki/Cloze_test">https://en.wikipedia.org/wiki/Cloze_test</a>
 
 
