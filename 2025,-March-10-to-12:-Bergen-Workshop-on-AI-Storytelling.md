@@ -65,15 +65,39 @@
 
 
 
-
-
-
-Storytelling of Maria's presentation
+## Storytelling of Maria's presentation
 1. Pekka example -- breaks down the wildfire effect of the story, effectiveness of the story to make people band together, and theorizes the techniques of this phenomenon as one example of a larger issue of a compelling story (as a narrative device, then explaining its negative use in social media, politics, etc.)
 
 2. Quickly theorizes the virality of this story in viral exemplum
 
 3. Immediately uses other examples: clickbait headlines, Sweden's Jimmie moments, babushkas throwing tomatoes/cucumbers at drones in Ukraine
+
+
+
+
+<hr/>
+
+
+
+
+## Nina Begus (UC Berkeley) - "Experimental narratives: A comparison of human crowdsourced storytelling and AI storytelling"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
