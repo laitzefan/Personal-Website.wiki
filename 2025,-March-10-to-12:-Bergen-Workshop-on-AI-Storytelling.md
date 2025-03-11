@@ -32,6 +32,9 @@
 		- "ok so maybe this story isn't true, but there are so many other Pekkas in the world blabla; we need to take phones from kids, then phones from adults, lol"
 	- establishing moral normativity on experientiality and representativeness
 
+- story economy:
+![IMG_4098](https://github.com/user-attachments/assets/953ecca0-d69a-463b-b1db-6fd14dff4dbd)
+
 
 ![signal-2025-03-10-070545_002](https://github.com/user-attachments/assets/3cfb428d-291d-4d34-8af7-80fda7205d70)
 
